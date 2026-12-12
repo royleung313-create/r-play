@@ -30,7 +30,15 @@
     FAVS: 'rplay_favorites_v1',
     VISITED: 'rplay_visited_v1',
     PLAN: 'rplay_weekend_plan_v1',
-    REPORTS: 'rplay_user_reports_v1'
+    REPORTS: 'rplay_user_reports_v1',
+    GH_PAT: 'rplay_gh_pat_v1'
+  };
+
+  const GH_CONFIG = {
+    owner: 'royleung313-create',
+    repo: 'r-play',
+    workflow: 'daily-crawl.yml',
+    branch: 'main'
   };
 
   // Application State
@@ -774,7 +782,20 @@
     $('#mapLocateBtn').classList.remove('lifted');
   }
 
-  // ---------- GPS Geolocation ----------
+  // ---------- GPS Geolocation (Toggleable On/Off) ----------
+  function clearUserLocation() {
+    state.userLocation = null;
+    $('#gpsDot').classList.remove('active');
+    $('#gpsHeaderBtn').classList.remove('active');
+    $('#gpsHeaderText').textContent = '定位附近';
+    if (state.map && state.userMarker) {
+      state.map.removeLayer(state.userMarker);
+      state.userMarker = null;
+    }
+    showToast('已關閉附近定位');
+    renderCurrentTab();
+  }
+
   function locateUser(centerMap = false) {
     if (!navigator.geolocation) {
       showToast('你嘅瀏覽器唔支援定位功能');
@@ -788,9 +809,10 @@
           lng: pos.coords.longitude
         };
         $('#gpsDot').classList.add('active');
-        $('#gpsHeaderText').textContent = '已定位附近';
-        showToast('📍 已更新你嘅位置，按距離由近至遠排列');
-        renderListView();
+        $('#gpsHeaderBtn').classList.add('active');
+        $('#gpsHeaderText').textContent = '已定位 ✕';
+        showToast('📍 已更新位置（再按一下可關閉定位）');
+        renderCurrentTab();
         if (state.map) {
           drawUserLocationOnMap();
           if (centerMap) {
@@ -799,6 +821,8 @@
         }
       },
       () => {
+        $('#gpsDot').classList.remove('active');
+        $('#gpsHeaderBtn').classList.remove('active');
         $('#gpsHeaderText').textContent = '定位附近';
         showToast('未能取得定位權限，可喺「篩選」手動揀 18 區');
       },
@@ -1226,9 +1250,15 @@
     window.open(`https://wa.me/?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
   }
 
-  // ---------- Hidden Admin Monitor (3 Rapid Taps on Top-Left R! Logo) ----------
+  // ---------- Hidden Admin Monitor (Stealth 3-Tap OR 1.5s Long-Press) ----------
   let logoTapCount = 0;
   let logoTapTimer = null;
+  let crawlPollTimer = null;
+  let crawlUiState = {
+    busy: false,
+    message: '',
+    showTokenForm: false
+  };
 
   function handleLogoTap() {
     logoTapCount++;
@@ -1240,12 +1270,150 @@
       return;
     }
 
+    // Intentionally do nothing on 1-2 taps so the logo stays completely stealth
     logoTapTimer = setTimeout(() => {
-      if (logoTapCount < 3) {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
       logoTapCount = 0;
     }, 1500);
+  }
+
+  function getSavedGhPat() {
+    try {
+      return (localStorage.getItem(LS_KEYS.GH_PAT) || '').trim();
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function setSavedGhPat(token) {
+    try {
+      if (token) localStorage.setItem(LS_KEYS.GH_PAT, token.trim());
+      else localStorage.removeItem(LS_KEYS.GH_PAT);
+    } catch (e) {}
+  }
+
+  function stopCrawlPolling() {
+    if (crawlPollTimer) {
+      clearInterval(crawlPollTimer);
+      crawlPollTimer = null;
+    }
+  }
+
+  function updateAdminCrawlStatusUi(msgHtml, busy) {
+    crawlUiState.message = msgHtml;
+    if (typeof busy === 'boolean') crawlUiState.busy = busy;
+    const logEl = $('#adminCrawlLog');
+    if (logEl) {
+      logEl.innerHTML = msgHtml;
+      logEl.classList.toggle('hidden', !msgHtml);
+    }
+    const btn = $('#adminTriggerCrawlBtn');
+    if (btn) {
+      btn.disabled = crawlUiState.busy;
+      btn.innerHTML = crawlUiState.busy ? '⏳ 爬蟲執行中...' : '🚀 一鍵立即重爬';
+    }
+  }
+
+  async function refreshLiveDataFromServer(silent = false) {
+    await loadData();
+    renderCurrentTab();
+    if (!$('#adminModalBackdrop').classList.contains('hidden')) {
+      openAdminMonitor();
+    }
+    if (!silent) showToast('🔄 已重新載入最新活動資料');
+  }
+
+  async function triggerGitHubCrawl() {
+    const token = getSavedGhPat();
+    if (!token) {
+      crawlUiState.showTokenForm = true;
+      openAdminMonitor();
+      showToast('請先輸入本機 GitHub Token');
+      return;
+    }
+
+    stopCrawlPolling();
+    const triggerTimeMs = Date.now();
+    updateAdminCrawlStatusUi('🚀 正在向 GitHub Actions 發送重爬指令...', true);
+
+    try {
+      const dispatchUrl = `https://api.github.com/repos/${GH_CONFIG.owner}/${GH_CONFIG.repo}/actions/workflows/${GH_CONFIG.workflow}/dispatches`;
+      const res = await fetch(dispatchUrl, {
+        method: 'POST',
+        headers: {
+          Accept: 'application/vnd.github+json',
+          Authorization: `Bearer ${token}`,
+          'X-GitHub-Api-Version': '2022-11-28',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ ref: GH_CONFIG.branch })
+      });
+
+      if (res.status === 204 || res.ok) {
+        updateAdminCrawlStatusUi('✅ 已觸發重爬！GitHub Actions 正在排隊啟動（約需 45–90 秒，可留喺呢頁睇進度或直接關閉）。', true);
+        startCrawlStatusPolling(token, triggerTimeMs);
+      } else if (res.status === 401 || res.status === 403) {
+        updateAdminCrawlStatusUi(`❌ 權限不足 (HTTP ${res.status})：請確認 Token 未過期，且已勾選 <strong>r-play → Actions: Read and write</strong>。`, false);
+      } else {
+        const errText = await res.text().catch(() => '');
+        updateAdminCrawlStatusUi(`❌ 觸發失敗 (HTTP ${res.status})：${escapeHtml(errText.slice(0, 120))}`, false);
+      }
+    } catch (err) {
+      updateAdminCrawlStatusUi(`❌ 網絡連線錯誤：${escapeHtml(err.message || String(err))}`, false);
+    }
+  }
+
+  function startCrawlStatusPolling(token, triggerTimeMs) {
+    stopCrawlPolling();
+    let ticks = 0;
+
+    const checkRun = async () => {
+      ticks++;
+      if (ticks > 30) {
+        stopCrawlPolling();
+        updateAdminCrawlStatusUi('⏱️ 監察超時，請按「刷新資料」查看最新結果。', false);
+        return;
+      }
+
+      try {
+        const runsUrl = `https://api.github.com/repos/${GH_CONFIG.owner}/${GH_CONFIG.repo}/actions/workflows/${GH_CONFIG.workflow}/runs?per_page=1&_t=${Date.now()}`;
+        const res = await fetch(runsUrl, {
+          headers: {
+            Accept: 'application/vnd.github+json',
+            Authorization: `Bearer ${token}`,
+            'X-GitHub-Api-Version': '2022-11-28'
+          }
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        const run = (data.workflow_runs || [])[0];
+        if (!run) return;
+
+        const createdMs = new Date(run.created_at).getTime();
+        if (createdMs < triggerTimeMs - 15000) {
+          updateAdminCrawlStatusUi(`⏳ GitHub Actions 正在排隊啟動新任務...（第 ${ticks} 次檢查）`, true);
+          return;
+        }
+
+        if (run.status === 'queued' || run.status === 'waiting') {
+          updateAdminCrawlStatusUi(`⏳ 任務 #${run.run_number} 排隊中...`, true);
+        } else if (run.status === 'in_progress') {
+          updateAdminCrawlStatusUi(`🕷️ 任務 #${run.run_number} 執行中：正在爬蟲、AI 清洗同更新 JSON...`, true);
+        } else if (run.status === 'completed') {
+          stopCrawlPolling();
+          if (run.conclusion === 'success') {
+            updateAdminCrawlStatusUi(`✅ 任務 #${run.run_number} 爬蟲完成！正等待 Cloudflare Pages 自動發佈（約 25 秒後自動刷新）...`, false);
+            setTimeout(() => {
+              refreshLiveDataFromServer(false);
+            }, 25000);
+          } else {
+            updateAdminCrawlStatusUi(`⚠️ 任務 #${run.run_number} 結束（狀態：${escapeHtml(run.conclusion || 'failed')}），請去 GitHub Actions 查看記錄。`, false);
+          }
+        }
+      } catch (e) {}
+    };
+
+    crawlPollTimer = setInterval(checkRun, 8000);
+    setTimeout(checkRun, 4500);
   }
 
   function statusBadge(st) {
@@ -1259,6 +1427,8 @@
     const s = state.statusData || LOCAL_FILE_FALLBACK_STATUS;
     const ai = s.ai_pipeline || {};
     const sources = s.sources || [];
+    const savedPat = getSavedGhPat();
+    const showForm = !savedPat || crawlUiState.showTokenForm;
 
     const reportsHtml =
       state.reports.length === 0
@@ -1274,7 +1444,48 @@
             )
             .join('');
 
+    const crawlControlHtml = showForm
+      ? `
+        <div style="font-size:12px;color:#A1A1AA;line-height:1.5;">
+          貼上只限 <code style="color:#FDE047;">r-play</code>（<strong>Actions: Read and write</strong>）嘅 GitHub Token，之後即可喺呢度一按重爬（只存於本機瀏覽器，絕不上傳 GitHub）。
+        </div>
+        <input
+          type="password"
+          id="adminGhPatInput"
+          class="admin-token-input"
+          placeholder="貼上 github_pat_... 或 ghp_..."
+          value="${escapeHtml(savedPat)}"
+          autocomplete="off"
+        />
+        <div class="admin-action-row">
+          <button type="button" id="adminSavePatBtn" class="admin-crawl-btn">💾 儲存本機金鑰</button>
+          ${savedPat ? '<button type="button" id="adminCancelPatBtn" class="admin-sub-btn">取消</button>' : ''}
+        </div>
+      `
+      : `
+        <div class="admin-action-row">
+          <button type="button" id="adminTriggerCrawlBtn" class="admin-crawl-btn" ${crawlUiState.busy ? 'disabled' : ''}>
+            ${crawlUiState.busy ? '⏳ 爬蟲執行中...' : '🚀 一鍵立即重爬'}
+          </button>
+          <button type="button" id="adminReloadDataBtn" class="admin-sub-btn">🔄 刷新資料</button>
+        </div>
+        <div id="adminCrawlLog" class="admin-crawl-log ${crawlUiState.message ? '' : 'hidden'}">${crawlUiState.message}</div>
+        <div class="admin-tiny-links">
+          <span>🔑 本機 Token 已綁定（${escapeHtml(savedPat.slice(0, 8))}•••）</span>
+          <span>
+            <button type="button" id="adminEditPatBtn" class="admin-link-btn">更換</button>
+            ·
+            <button type="button" id="adminClearPatBtn" class="admin-link-btn" style="color:#F87171;">清除</button>
+          </span>
+        </div>
+      `;
+
     $('#adminContent').innerHTML = `
+      <div class="admin-card">
+        <h4>⚡ 手動控制中心（免開 GitHub）</h4>
+        ${crawlControlHtml}
+      </div>
+
       <div class="admin-card">
         <h4>📡 系統排程與資料概覽</h4>
         <div class="admin-kv"><span>運作模式</span><span>${escapeHtml(s.system_mode || 'PRODUCTION')}</span></div>
@@ -1328,6 +1539,61 @@
         ${reportsHtml}
       </div>
     `;
+
+    // Bind admin crawl controls
+    const saveBtn = $('#adminSavePatBtn');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', () => {
+        const val = ($('#adminGhPatInput')?.value || '').trim();
+        if (!val) {
+          showToast('請貼上有效嘅 GitHub Token');
+          return;
+        }
+        setSavedGhPat(val);
+        crawlUiState.showTokenForm = false;
+        showToast('🔑 已安全儲存於本機裝置');
+        openAdminMonitor();
+      });
+    }
+
+    const cancelBtn = $('#adminCancelPatBtn');
+    if (cancelBtn) {
+      cancelBtn.addEventListener('click', () => {
+        crawlUiState.showTokenForm = false;
+        openAdminMonitor();
+      });
+    }
+
+    const triggerBtn = $('#adminTriggerCrawlBtn');
+    if (triggerBtn) {
+      triggerBtn.addEventListener('click', triggerGitHubCrawl);
+    }
+
+    const reloadBtn = $('#adminReloadDataBtn');
+    if (reloadBtn) {
+      reloadBtn.addEventListener('click', () => refreshLiveDataFromServer(false));
+    }
+
+    const editBtn = $('#adminEditPatBtn');
+    if (editBtn) {
+      editBtn.addEventListener('click', () => {
+        crawlUiState.showTokenForm = true;
+        openAdminMonitor();
+      });
+    }
+
+    const clearBtn = $('#adminClearPatBtn');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        stopCrawlPolling();
+        setSavedGhPat('');
+        crawlUiState.message = '';
+        crawlUiState.busy = false;
+        crawlUiState.showTokenForm = true;
+        showToast('已清除本機 GitHub Token');
+        openAdminMonitor();
+      });
+    }
 
     $('#adminModalBackdrop').classList.remove('hidden');
   }
@@ -1413,16 +1679,13 @@
 
     const startLongPress = () => {
       longPressTriggered = false;
-      logoBtn.classList.add('pressing');
       clearTimeout(longPressTimer);
       longPressTimer = setTimeout(() => {
         longPressTriggered = true;
-        logoBtn.classList.remove('pressing');
         openAdminMonitor();
       }, 1500);
     };
     const cancelLongPress = () => {
-      logoBtn.classList.remove('pressing');
       clearTimeout(longPressTimer);
     };
 
@@ -1457,7 +1720,13 @@
     });
 
     // GPS Buttons
-    $('#gpsHeaderBtn').addEventListener('click', () => locateUser(state.currentView === 'map'));
+    $('#gpsHeaderBtn').addEventListener('click', () => {
+      if (state.userLocation) {
+        clearUserLocation();
+      } else {
+        locateUser(state.currentView === 'map');
+      }
+    });
     $('#mapLocateBtn').addEventListener('click', () => locateUser(true));
 
     // Search Box (instant fuzzy search)

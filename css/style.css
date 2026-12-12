@@ -105,14 +105,12 @@ body.mode-map .main-content {
   background: transparent;
   border: none;
   padding: 2px 6px 2px 0;
-  cursor: pointer;
+  cursor: default;
+  outline: none;
   text-align: left;
   user-select: none;
   -webkit-user-select: none;
-}
-
-.brand-btn:active {
-  transform: scale(0.97);
+  -webkit-touch-callout: none;
 }
 
 .brand-logo-img {
@@ -216,7 +214,14 @@ body.mode-map .main-content {
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  max-width: 150px;
+  max-width: 165px;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.gps-chip-btn.active {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+  color: #15803D;
 }
 
 .gps-chip-btn span:last-child {
@@ -1638,11 +1643,7 @@ button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
   touch-action: manipulation;
 }
 
-.brand-btn.pressing {
-  transform: scale(0.92);
-  opacity: 0.85;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
+/* Stealth logo: intentionally zero movement on tap/hold */
 
 .btn-book-article {
   width: 100%;
@@ -1726,4 +1727,94 @@ button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
 .open-badge-closed {
   background: #F4F4F5;
   color: #71717A;
+}
+
+
+/* =========================================================
+   STEP 6: SECRET MONITOR ONE-CLICK CRAWL CONTROLS
+   ========================================================= */
+.admin-action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.admin-crawl-btn {
+  flex: 1;
+  border: none;
+  border-radius: 11px;
+  padding: 11px 12px;
+  background: var(--r-red);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.admin-crawl-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.admin-sub-btn {
+  border: 1px solid #3F3F46;
+  border-radius: 11px;
+  padding: 10px 12px;
+  background: #27272A;
+  color: #E4E4E7;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.admin-token-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #3F3F46;
+  background: #09090B;
+  color: #F4F4F5;
+  font-size: 16px !important; /* Anti-iOS-zoom */
+  outline: none;
+  margin-top: 6px;
+}
+
+.admin-token-input:focus {
+  border-color: #38BDF8;
+}
+
+.admin-crawl-log {
+  margin-top: 9px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: #09090B;
+  border: 1px solid #27272A;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #CBD5E1;
+}
+
+.admin-tiny-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: #A1A1AA;
+}
+
+.admin-link-btn {
+  border: none;
+  background: transparent;
+  color: #38BDF8;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
 }
