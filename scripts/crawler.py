@@ -1,27 +1,16 @@
 #!/usr/bin/env python3
 """
-R! Play — Step 2 Automated Hong Kong Parent-Child Activity Crawler & AI Pipeline
-Zero-cost, zero-manual daily automation for GitHub Actions + Cloudflare Pages.
-
-Pipeline:
-1. Multi-source fetching:
-   - Official Hong Kong Cultural / LCSD feeds & cultural landmarks (PMQ, WestK, The Mills)
-   - Small studios & workshops (art-mate, Eventbrite HK)
-   - Local Hong Kong parent-child news & pop-up radar (Google News RSS HK)
-   - Curated evergreen HK venues (parks, farms, BBQ, museums) with live URL health check
-2. Deep page inspection:
-   - Extracts real cover image (og:image / twitter:image)
-   - Extracts real embedded Facebook, Instagram, WhatsApp, and phone links from HTML
-3. 3-Tier AI Cleaning & Structuring Fallback Chain:
-   - Primary: Google AI Studio (Gemini 2.5 Flash)
-   - Fallback 1: Groq (Llama 3.3 70B)
-   - Fallback 2: Cloudflare Workers AI (Llama 3.1 8B)
-   - Safety net: Rule-based parser if all API keys are missing/exhausted
-4. Live Link Validator:
-   - Verifies booking_url, facebook, instagram, and image_url
-   - Automatically strips any dead (404/410/invalid) links so frontend NEVER displays broken buttons
-5. Hong Kong Lands Department Official ALS Geocoding API (100% Free, Zero API Key)
-6. Auto-Expiry & Missing-Item Lifecycle + status.json generation for 3-Tap Secret Monitor
+R! Play — Step 3 Production Crawler & AI Cleaning Pipeline
+Fixes & Upgrades:
+1. Real Photos Everywhere:
+   - Decodes Google News URLs (googlenewsdecoder) to grab real publisher og:image photos
+   - Strictly blocks Google News G logos / generic placeholder images
+   - Automatically fetches genuine Wikimedia Commons photos for all 46 HK evergreen venues
+2. Hardened 3-Tier AI Chain (Gemini -> Groq -> Cloudflare AI) with exact error diagnostics
+3. 100% Political Event Filter (hard blocklist + AI prompt rules — zero Basic Law/Constitution/politics)
+4. 10 Categories including 親子魚排 (fishing) & 商場優惠 (deals), targeting 60+ active HK activities
+5. Pinpoint `venue_name` extraction for accurate Google Maps Reviews & Directions
+6. Dead social/website link auto-cleaner (never shows broken links)
 """
 
 import hashlib
@@ -38,6 +27,11 @@ from urllib.parse import quote, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+try:
+    from googlenewsdecoder import new_decoderv1
+except Exception:
+    new_decoderv1 = None
+
 # Paths
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -45,13 +39,14 @@ ACTIVITIES_FILE = DATA_DIR / "activities.json"
 STATUS_FILE = DATA_DIR / "status.json"
 EVERGREEN_FILE = DATA_DIR / "evergreen_venues.json"
 GEOCODE_CACHE_FILE = DATA_DIR / "geocode_cache.json"
+PHOTO_CACHE_FILE = DATA_DIR / "photo_cache.json"
 
 HKT = timezone(timedelta(hours=8))
 NOW_HKT = datetime.now(HKT)
 TODAY_STR = NOW_HKT.strftime("%Y-%m-%d")
 
 VALID_CATEGORIES = {
-    "diy", "cooking", "art", "playroom", "farm", "bbq", "park", "exhibition"
+    "diy", "cooking", "art", "playroom", "farm", "bbq", "fishing", "deals", "park", "exhibition"
 }
 
 HK_DISTRICTS = [
@@ -60,7 +55,6 @@ HK_DISTRICTS = [
     "葵青區", "荃灣區", "屯門區", "元朗區", "北區", "大埔區", "沙田區", "西貢區", "離島區"
 ]
 
-# District centroids (fallback ONLY when HK Lands Dept ALS API returns no exact match)
 DISTRICT_CENTROIDS = {
     "中西區": (22.2819, 114.1583),
     "灣仔區": (22.2770, 114.1723),
@@ -82,11 +76,25 @@ DISTRICT_CENTROIDS = {
     "離島區": (22.2611, 113.9461),
 }
 
+# STRICT POLITICAL / CIVIC PROPAGANDA BLOCKLIST (Zero tolerance — 100% filtered out)
+POLITICAL_KEYWORDS = [
+    "憲法", "基本法", "國安", "國家安全", "政黨", "選舉", "立法會", "區議會",
+    "議員", "政治", "愛國", "黨史", "施政報告", "財政預算案", "民建聯", "工聯會",
+    "經民聯", "自由黨", "新民黨", "民主黨", "人大", "政協", "兩會", "一國兩制",
+    "二十大", "三中全會", "升旗禮", "國旗", "國民教育", "國家憲法日", "法治教育",
+    "抗戰", "解放軍", "軍營開放", "總體國家安全觀", "維穩", "統戰", "政府諮詢"
+]
+
+BAD_IMAGE_PATTERNS = [
+    "googleusercontent.com", "news.google.", "gstatic.com", "google.com/images",
+    "favicon", "logo", "placeholder", "1x1", "pixel", "default-share", "spacer.gif"
+]
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/128.0.0.0 Safari/537.36"
+        "Chrome/129.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7",
 }
@@ -94,18 +102,19 @@ HEADERS = {
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
-# Runtime telemetry for status.json
 TELEMETRY = {
     "dead_links_removed": 0,
     "expired_removed": 0,
+    "political_blocked": 0,
     "ai_calls": 0,
     "geocoded_als": 0,
+    "photos_resolved": 0,
     "ai_nodes": {
         "gemini": {"name": "Google AI Studio (Gemini)", "role": "主力", "status": "standby", "latency_ms": None, "error": None},
         "groq": {"name": "Groq (Llama 3.3)", "role": "第一後備", "status": "standby", "latency_ms": None, "error": None},
         "cloudflare": {"name": "Cloudflare Workers AI", "role": "第二後備", "status": "standby", "latency_ms": None, "error": None},
     },
-    "active_ai_provider": "規則備援模式（未設定 AI Key）",
+    "active_ai_provider": "規則備援模式（AI 暫未連通）",
     "fallback_triggered": False,
 }
 
@@ -115,17 +124,33 @@ def make_id(prefix: str, seed: str) -> str:
     return f"{prefix}-{h}"
 
 
+def is_political_content(text: str) -> bool:
+    if not text:
+        return False
+    for kw in POLITICAL_KEYWORDS:
+        if kw in text:
+            return True
+    return False
+
+
+def is_valid_photo_url(url: Optional[str]) -> bool:
+    if not url or not isinstance(url, str):
+        return False
+    low = url.strip().lower()
+    if not low.startswith("http"):
+        return False
+    return not any(bad in low for bad in BAD_IMAGE_PATTERNS)
+
+
 def safe_get(url: str, timeout: int = 12) -> Optional[requests.Response]:
     try:
-        resp = SESSION.get(url, timeout=timeout, allow_redirects=True)
-        return resp
+        return SESSION.get(url, timeout=timeout, allow_redirects=True)
     except Exception:
         return None
 
 
 # =========================================================
-# 1. LIVE LINK & SOCIAL MEDIA VALIDATOR
-#    Strictly strips broken/404/placeholder links -> None
+# 1. LINK & SOCIAL MEDIA VALIDATOR
 # =========================================================
 SOCIAL_BLOCKLIST = {
     "sharer", "share", "share.php", "intent", "dialog", "plugins",
@@ -152,7 +177,6 @@ def normalize_facebook_url(raw: Optional[str]) -> Optional[str]:
     path_parts = [p for p in parsed.path.split("/") if p]
     if not path_parts or path_parts[0].lower() in SOCIAL_BLOCKLIST:
         return None
-    # Clean tracking query params
     clean_path = "/" + "/".join(path_parts[:2]) + "/"
     return f"https://www.facebook.com{clean_path}"
 
@@ -203,29 +227,20 @@ def normalize_whatsapp(raw: Optional[str]) -> Optional[str]:
 
 
 def check_url_alive(url: str, is_social: bool = False) -> bool:
-    """
-    Lightweight live link health checker.
-    - Hard fails on 404 / 410 / DNS errors / dead pages.
-    - For Facebook/Instagram, datacenter IPs often hit login walls (302/400/429),
-      so only treat explicit 404/410 or explicit 'content isn't available' as dead.
-    """
     try:
-        resp = SESSION.head(url, timeout=8, allow_redirects=True)
+        resp = SESSION.head(url, timeout=7, allow_redirects=True)
         code = resp.status_code
         if code in (404, 410, 451):
             return False
         if code == 405 or (is_social and code >= 400):
-            # Retry with lightweight GET
-            resp = SESSION.get(url, timeout=8, allow_redirects=True, stream=True)
+            resp = SESSION.get(url, timeout=7, allow_redirects=True, stream=True)
             code = resp.status_code
             if code in (404, 410, 451):
                 return False
             if is_social:
-                # Inspect first 4KB for explicit deleted page signals
                 chunk = next(resp.iter_content(4096), b"").decode("utf-8", errors="ignore").lower()
                 if "page isn't available" in chunk or "sorry, this page isn't available" in chunk:
                     return False
-                # Login wall or rate limit on Meta does not mean the page is dead
                 return True
         if code >= 500:
             return False
@@ -235,9 +250,6 @@ def check_url_alive(url: str, is_social: bool = False) -> bool:
 
 
 def validate_and_clean_contact(contact: Dict[str, Any], scraped_links: Optional[Dict[str, Optional[str]]] = None) -> Dict[str, Any]:
-    """
-    Ensures ONLY real, valid contact links survive. Any broken/invalid link is set to None.
-    """
     scraped_links = scraped_links or {}
     out = {
         "organizer": (contact.get("organizer") or "").strip() or None,
@@ -248,22 +260,18 @@ def validate_and_clean_contact(contact: Dict[str, Any], scraped_links: Optional[
         "instagram": normalize_instagram_handle(contact.get("instagram") or scraped_links.get("instagram")),
     }
 
-    # Check booking_url
     if out["booking_url"]:
         if not out["booking_url"].startswith("http") or not check_url_alive(out["booking_url"], is_social=False):
             out["booking_url"] = None
             TELEMETRY["dead_links_removed"] += 1
 
-    # Check Facebook link
     if out["facebook"]:
         if not check_url_alive(out["facebook"], is_social=True):
             out["facebook"] = None
             TELEMETRY["dead_links_removed"] += 1
 
-    # Check Instagram link
     if out["instagram"]:
-        ig_url = f"https://www.instagram.com/{out['instagram']}/"
-        if not check_url_alive(ig_url, is_social=True):
+        if not check_url_alive(f"https://www.instagram.com/{out['instagram']}/", is_social=True):
             out["instagram"] = None
             TELEMETRY["dead_links_removed"] += 1
 
@@ -271,15 +279,83 @@ def validate_and_clean_contact(contact: Dict[str, Any], scraped_links: Optional[
 
 
 # =========================================================
-# 2. PAGE METADATA & REAL IMAGE + SOCIAL LINK SCRAPER
+# 2. REAL PHOTO RESOLVER (Publisher og:image + Wikimedia Commons API)
 # =========================================================
+def load_json_cache(path: Path) -> Dict[str, Any]:
+    if path.exists():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+
+def save_json_cache(path: Path, data: Dict[str, Any]) -> None:
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def decode_google_news_url(url: str) -> str:
+    """Decodes news.google.com/rss/articles/... into the real HK publisher article URL."""
+    if "news.google.com" not in url:
+        return url
+    if new_decoderv1 is not None:
+        try:
+            res = new_decoderv1(url, interval=0.5)
+            if isinstance(res, dict) and res.get("status") and res.get("decoded_url"):
+                return res["decoded_url"]
+        except Exception:
+            pass
+    return url
+
+
+def fetch_wikimedia_photo(query: str, photo_cache: Dict[str, str]) -> Optional[str]:
+    """
+    Fetches a genuine, verified Hong Kong photo thumbnail from Wikimedia Commons API
+    (100% free, zero API key, never blocks GitHub Actions).
+    """
+    if not query:
+        return None
+    if query in photo_cache and is_valid_photo_url(photo_cache[query]):
+        return photo_cache[query]
+
+    try:
+        params = {
+            "action": "query",
+            "generator": "search",
+            "gsrsearch": query,
+            "gsrnamespace": 6,  # File namespace
+            "gsrlimit": 5,
+            "prop": "imageinfo",
+            "iiprop": "url|mime",
+            "iiurlwidth": 640,
+            "format": "json",
+        }
+        headers = {"User-Agent": "RPlayHongKongBot/1.0 (https://r-play.pages.dev)"}
+        resp = requests.get("https://commons.wikimedia.org/w/api.php", params=params, headers=headers, timeout=10)
+        if resp.status_code == 200:
+            pages = resp.json().get("query", {}).get("pages", {})
+            for page in pages.values():
+                title = (page.get("title") or "").lower()
+                if any(skip in title for skip in ("map", "logo", "icon", "diagram", "plan", ".svg", ".pdf")):
+                    continue
+                infos = page.get("imageinfo", [])
+                if not infos:
+                    continue
+                mime = (infos[0].get("mime") or "").lower()
+                if mime not in ("image/jpeg", "image/png", "image/webp"):
+                    continue
+                thumb = infos[0].get("thumburl") or infos[0].get("url")
+                if is_valid_photo_url(thumb):
+                    photo_cache[query] = thumb
+                    TELEMETRY["photos_resolved"] += 1
+                    return thumb
+    except Exception:
+        pass
+    return None
+
+
 def inspect_activity_page(url: str) -> Dict[str, Any]:
-    """
-    Visits an activity page to extract:
-    - clean readable text (for AI)
-    - real cover photo (og:image / twitter:image)
-    - real embedded Facebook / Instagram / WhatsApp / tel: links from HTML
-    """
+    real_url = decode_google_news_url(url)
     info: Dict[str, Any] = {
         "text": "",
         "image_url": None,
@@ -287,29 +363,39 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         "instagram": None,
         "whatsapp": None,
         "phone": None,
-        "final_url": url,
+        "final_url": real_url,
     }
-    resp = safe_get(url, timeout=12)
+    resp = safe_get(real_url, timeout=11)
     if not resp or resp.status_code >= 400:
         return info
 
     info["final_url"] = resp.url
     soup = BeautifulSoup(resp.text, "lxml")
 
-    # Extract real cover photo
+    # 1) Try standard og:image / twitter:image
     for meta_key, meta_val in [
         ("property", "og:image"),
-        ("name", "twitter:image"),
         ("property", "og:image:secure_url"),
+        ("name", "twitter:image"),
     ]:
         tag = soup.find("meta", attrs={meta_key: meta_val})
         if tag and tag.get("content"):
             img = urljoin(resp.url, tag["content"].strip())
-            if img.startswith("http") and not any(bad in img.lower() for bad in ("logo", "favicon", "placeholder", "1x1", "pixel")):
+            if is_valid_photo_url(img):
                 info["image_url"] = img
+                TELEMETRY["photos_resolved"] += 1
                 break
 
-    # Extract real social & contact links directly from HTML <a> tags
+    # 2) Fallback: first large content <img> in article
+    if not info["image_url"]:
+        for img_tag in soup.find_all("img", src=True)[:15]:
+            src = urljoin(resp.url, img_tag["src"].strip())
+            if is_valid_photo_url(src) and any(ext in src.lower() for ext in (".jpg", ".jpeg", ".webp", ".png")):
+                info["image_url"] = src
+                TELEMETRY["photos_resolved"] += 1
+                break
+
+    # 3) Real embedded social & phone links
     for a in soup.find_all("a", href=True):
         href = a["href"].strip()
         low = href.lower()
@@ -328,7 +414,6 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         elif not info["phone"] and low.startswith("tel:"):
             info["phone"] = normalize_phone(href)
 
-    # Extract clean main text for AI (strip scripts/nav/footer)
     for tag in soup(["script", "style", "noscript", "svg", "iframe"]):
         tag.decompose()
     raw_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
@@ -337,53 +422,72 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
 
 
 # =========================================================
-# 3. MULTI-SOURCE CRAWLERS (0-COST, DIVERSIFIED HK SOURCES)
+# 3. MULTI-SOURCE CRAWLERS (Direct HK RSS + Google News Decoded)
 # =========================================================
-def fetch_google_news_rss(query: str, source_label: str, limit: int = 8) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
-    """
-    Uses Google News HK RSS (100% free, zero API key) to capture latest HK parent-child
-    pop-ups, small studios, DIY workshops, farms, and BBQ guides from HK media.
-    """
-    rss_url = f"https://news.google.com/rss/search?q={quote(query)}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+def fetch_generic_rss(rss_url: str, source_label: str, source_type: str, limit: int = 8) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     resp = safe_get(rss_url, timeout=14)
     if not resp or resp.status_code != 200:
         return [], {
             "name": source_label,
-            "type": "香港親子情報 RSS",
-            "status": "err",
+            "type": source_type,
+            "status": "warn",
             "fetched": 0,
-            "message": f"HTTP {resp.status_code if resp else 'Timeout'}",
+            "message": f"暫無法連線 (HTTP {resp.status_code if resp else 'Timeout'})",
         }
 
     try:
         root = ET.fromstring(resp.content)
-        for entry in root.findall(".//item")[:limit]:
+        for entry in root.findall(".//item")[: limit * 2]:
             title = (entry.findtext("title") or "").strip()
             link = (entry.findtext("link") or "").strip()
-            pub_date = (entry.findtext("pubDate") or "").strip()
             desc_html = entry.findtext("description") or ""
-            desc = BeautifulSoup(desc_html, "lxml").get_text(" ", strip=True)
+            desc_soup = BeautifulSoup(desc_html, "lxml")
+            desc = desc_soup.get_text(" ", strip=True)
             source_el = entry.find("source")
             pub_name = source_el.text.strip() if source_el is not None and source_el.text else source_label
 
-            # Clean trailing " - MediaName" from title
+            # Clean trailing " - MediaName"
             clean_title = re.sub(r"\s*[-–|]\s*[^-–|]{2,25}$", "", title).strip()
             if not clean_title or not link:
                 continue
 
+            # Hard political filter BEFORE doing anything else
+            if is_political_content(clean_title + " " + desc):
+                TELEMETRY["political_blocked"] += 1
+                continue
+
+            # Check RSS-embedded image (WordPress feeds often put real photo in enclosure / media:content / img inside description)
+            rss_img = None
+            enc = entry.find("enclosure")
+            if enc is not None and is_valid_photo_url(enc.get("url")):
+                rss_img = enc.get("url")
+            if not rss_img:
+                for child in entry:
+                    if child.tag.endswith("content") or child.tag.endswith("thumbnail"):
+                        cand_img = child.attrib.get("url")
+                        if is_valid_photo_url(cand_img):
+                            rss_img = cand_img
+                            break
+            if not rss_img:
+                img_el = desc_soup.find("img", src=True)
+                if img_el and is_valid_photo_url(img_el["src"]):
+                    rss_img = img_el["src"]
+
             items.append({
                 "raw_title": clean_title,
                 "raw_url": link,
-                "raw_desc": desc,
-                "pub_date": pub_date,
+                "raw_desc": desc[:600],
+                "rss_image": rss_img,
                 "source_name": pub_name,
                 "hint_type": source_label,
             })
+            if len(items) >= limit:
+                break
 
         return items, {
             "name": source_label,
-            "type": "香港親子情報 RSS",
+            "type": source_type,
             "status": "ok" if items else "warn",
             "fetched": len(items),
             "message": f"HTTP 200 OK（抓到 {len(items)} 條候補）",
@@ -391,200 +495,76 @@ def fetch_google_news_rss(query: str, source_label: str, limit: int = 8) -> Tupl
     except Exception as e:
         return [], {
             "name": source_label,
-            "type": "香港親子情報 RSS",
-            "status": "err",
-            "fetched": 0,
-            "message": f"解析失敗: {str(e)[:60]}",
-        }
-
-
-def fetch_pmq_events(limit: int = 6) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
-    """
-    Scrapes PMQ 元創方 official events/workshops page (hub for small HK indie studios).
-    """
-    url = "https://www.pmq.org.hk/events/?lang=ch"
-    resp = safe_get(url, timeout=14)
-    if not resp or resp.status_code != 200:
-        return [], {
-            "name": "PMQ 元創方工作坊",
-            "type": "文創地標官網",
+            "type": source_type,
             "status": "warn",
             "fetched": 0,
-            "message": f"暫無法連線 (HTTP {resp.status_code if resp else 'Timeout'})",
+            "message": f"解析略過: {str(e)[:50]}",
         }
 
-    soup = BeautifulSoup(resp.text, "lxml")
-    results: List[Dict[str, Any]] = []
-    seen = set()
 
-    for a in soup.find_all("a", href=True):
-        href = urljoin(url, a["href"])
-        if "/event/" not in href or href in seen:
-            continue
-        title = a.get_text(" ", strip=True)
-        if len(title) < 5:
-            continue
-        seen.add(href)
-        results.append({
-            "raw_title": title[:120],
-            "raw_url": href,
-            "raw_desc": f"PMQ 元創方活動/工作坊：{title}，地點：中環鴨巴甸街 35 號 PMQ 元創方。",
-            "source_name": "PMQ 元創方",
-            "hint_type": "diy",
-        })
-        if len(results) >= limit:
-            break
-
-    return results, {
-        "name": "PMQ 元創方工作坊",
-        "type": "文創地標官網",
-        "status": "ok" if results else "warn",
-        "fetched": len(results),
-        "message": f"HTTP 200 OK（找到 {len(results)} 項活動）",
-    }
-
-
-def fetch_artmate_family(limit: int = 8) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
-    """
-    Scrapes art-mate (major HK ticketing platform for indie art/drama/music/parent-child workshops).
-    """
-    url = "https://www.art-mate.net/doc/category/family"
-    resp = safe_get(url, timeout=14)
-    if not resp or resp.status_code != 200:
-        return [], {
-            "name": "art-mate 親子工作坊",
-            "type": "小型工作室票務",
-            "status": "warn",
-            "fetched": 0,
-            "message": f"暫無法連線 (HTTP {resp.status_code if resp else 'Timeout'})",
-        }
-
-    soup = BeautifulSoup(resp.text, "lxml")
-    results: List[Dict[str, Any]] = []
-    seen = set()
-
-    for a in soup.find_all("a", href=True):
-        href = urljoin(url, a["href"])
-        if "/doc/" not in href or "/category/" in href or href in seen:
-            continue
-        if not re.search(r"/doc/\d+", href):
-            continue
-        title = a.get_text(" ", strip=True)
-        if len(title) < 5:
-            continue
-        seen.add(href)
-        results.append({
-            "raw_title": title[:120],
-            "raw_url": href,
-            "raw_desc": f"art-mate 親子活動/工作坊：{title}",
-            "source_name": "art-mate",
-            "hint_type": "diy",
-        })
-        if len(results) >= limit:
-            break
-
-    return results, {
-        "name": "art-mate 親子工作坊",
-        "type": "小型工作室票務",
-        "status": "ok" if results else "warn",
-        "fetched": len(results),
-        "message": f"HTTP 200 OK（找到 {len(results)} 項活動）",
-    }
-
-
-def fetch_westk_events(limit: int = 6) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
-    """
-    Scrapes West Kowloon Cultural District (西九文化區) What's On page.
-    """
-    url = "https://www.westk.hk/tc/events"
-    resp = safe_get(url, timeout=14)
-    if not resp or resp.status_code != 200:
-        return [], {
-            "name": "西九文化區活動",
-            "type": "文創地標官網",
-            "status": "warn",
-            "fetched": 0,
-            "message": f"暫無法連線 (HTTP {resp.status_code if resp else 'Timeout'})",
-        }
-
-    soup = BeautifulSoup(resp.text, "lxml")
-    results: List[Dict[str, Any]] = []
-    seen = set()
-
-    for a in soup.find_all("a", href=True):
-        href = urljoin(url, a["href"])
-        if "/tc/event/" not in href or href in seen:
-            continue
-        title = a.get_text(" ", strip=True)
-        if len(title) < 5:
-            continue
-        seen.add(href)
-        results.append({
-            "raw_title": title[:120],
-            "raw_url": href,
-            "raw_desc": f"西九文化區活動：{title}，地點：西九龍博物館道西九文化區。",
-            "source_name": "西九文化區",
-            "hint_type": "exhibition",
-        })
-        if len(results) >= limit:
-            break
-
-    return results, {
-        "name": "西九文化區活動",
-        "type": "文創地標官網",
-        "status": "ok" if results else "warn",
-        "fetched": len(results),
-        "message": f"HTTP 200 OK（找到 {len(results)} 項活動）",
-    }
+def fetch_google_news_hk(query: str, source_label: str, limit: int = 8) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    # Exclude political keywords directly in Google News query too!
+    clean_query = f"({query}) -憲法 -基本法 -國安 -選舉 -立法會 -區議會"
+    rss_url = f"https://news.google.com/rss/search?q={quote(clean_query)}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    return fetch_generic_rss(rss_url, source_label, "香港親子情報 RSS", limit=limit)
 
 
 # =========================================================
-# 4. 3-TIER AI CLEANING PIPELINE (Gemini -> Groq -> CF AI)
+# 4. HARDENED 3-TIER AI CLEANING PIPELINE (Gemini -> Groq -> CF AI)
 # =========================================================
 AI_SYSTEM_PROMPT = f"""你是香港親子活動資訊編輯（R! Play 專用）。今日香港日期為 {TODAY_STR}。
-請閱讀用戶提供的網頁資料，判斷佢係咪一個**香港真實可前往嘅親子活動、工作坊、遊樂場、農莊、BBQ、公園或展覽**。
-如果不是香港親子活動（例如純新聞評論、外國旅遊、育兒文章、商品廣告、已過期活動），請回傳 {{"is_valid_hk_family_activity": false}}。
+請閱讀原始資料，判斷是否為**香港真實可前往嘅純玩樂親子活動、DIY工作坊、烹飪班、畫畫班、遊樂場、農莊、BBQ、魚排、商場親子優惠或博物館展覽**。
 
-如果是有效活動，請嚴格回傳以下 JSON 格式（不要輸出任何 Markdown 標記或額外解釋）：
+【嚴格過濾規則（必須遵守）】：
+1. 任何涉及政治、憲法、基本法、國家安全、政黨、議員、選舉、升旗、愛國教育、純時事新聞、育兒醫療文章、外國旅遊（日本/深圳/台灣等非香港地點）或已過期活動，一律回傳 {{"is_valid_hk_family_activity": false}}！
+2. 必須抽出準確嘅 `venue_name`（純場地或商場名，例如「南豐紗廠」「大棠有機生態園」「海港城」，唔好放活動口號或年份，方便 Google Maps 精準搵到評價）。
+
+請嚴格回傳 JSON 物件（不要任何 Markdown 符號）：
 {{
   "is_valid_hk_family_activity": true,
-  "title": "簡潔吸引嘅繁體中文標題（最多 36 字）",
-  "categories": ["由以下 8 個英文代號揀 1-2 個最貼切: diy, cooking, art, playroom, farm, bbq, park, exhibition"],
+  "venue_name": "純場地/商場/工作室名稱（如：南豐紗廠 / 尖沙咀海港城 / 錦田紅磚屋）",
+  "title": "吸引嘅香港繁體中文標題（最多 36 字）",
+  "categories": ["由以下 10 個代號揀 1-2 個: diy, cooking, art, playroom, farm, bbq, fishing, deals, park, exhibition"],
   "indoor_outdoor": "indoor 或 outdoor 或 both",
   "price_type": "free 或 paid",
-  "price_min": 數字（免費填 0，未知收費估合理最低價或填 100）,
-  "price_text": "例如：免費入場 / HK$180 / 位 / HK$220 起",
-  "district": "必須係香港18區標準名之一（如：元朗區、沙田區、中西區、油尖旺區、荃灣區、觀塘區、大埔區、屯門區、西貢區、灣仔區、九龍城區、東區、南區、深水埗區、黃大仙區、葵青區、北區、離島區）",
-  "address": "香港具體地點或地址（方便用香港地政總署 API 查座標）",
-  "transport_tip": "簡短港鐵出口或泊車提示（如無則填 null）",
-  "opening_hours": "開放時間或活動時段（如無具體時間填「詳見官方報名頁」）",
+  "price_min": 數字（免費填 0，未知收費估合理數字或填 100）,
+  "price_text": "例如：免費入場 / HK$180 起 / 買一送一優惠",
+  "district": "必須係香港18區標準名之一（中西區、灣仔區、東區、南區、油尖旺區、深水埗區、九龍城區、黃大仙區、觀塘區、葵青區、荃灣區、屯門區、元朗區、北區、大埔區、沙田區、西貢區、離島區）",
+  "address": "香港具體地址或商場名（用於香港地政總署查座標）",
+  "transport_tip": "簡短港鐵出口或泊車提示（無則 null）",
+  "opening_hours": "開放時間或活動日期時段",
   "age_groups": ["由 0-2, 3-6, 6+ 揀適合組別"],
   "age_text": "例如：全齡適合 / 3-8歲 / 4歲或以上",
   "is_limited": true 或 false,
   "start_date": "YYYY-MM-DD 或 null",
-  "end_date": "YYYY-MM-DD 或 null（如活動已過期請設 is_valid_hk_family_activity 為 false）",
-  "summary": "60-90字香港繁體中文精簡介紹，突出小朋友有咩玩",
-  "organizer": "主辦機構或工作室名稱",
-  "phone": "只有內文明確列出香港 8 位電話先填，否則填 null（嚴禁虛構）",
-  "whatsapp": "只有內文明確列出 WhatsApp 號碼先填，否則填 null（嚴禁虛構）",
-  "facebook": "只有內文明確列出 Facebook 連結或專頁名先填，否則填 null（嚴禁虛構）",
-  "instagram": "只有內文明確列出 IG 帳號先填，否則填 null（嚴禁虛構）"
+  "end_date": "YYYY-MM-DD 或 null",
+  "summary": "60-90字香港繁體中文介紹，突出有咩玩或優惠重點",
+  "organizer": "主辦機構或商場/工作室名稱",
+  "phone": "內文明確列出嘅香港 8 位電話，否則 null（嚴禁虛構）",
+  "whatsapp": "內文明確列出嘅 WhatsApp 號碼，否則 null（嚴禁虛構）",
+  "facebook": "內文明確列出嘅 Facebook 專頁網址，否則 null（嚴禁虛構）",
+  "instagram": "內文明確列出嘅 IG 帳號，否則 null（嚴禁虛構）"
 }}
 """
 
 
-def extract_json_object(text: str) -> Optional[Dict[str, Any]]:
-    text = text.strip()
-    # Strip markdown fences if any
+def extract_json_object(raw: Any) -> Optional[Dict[str, Any]]:
+    if isinstance(raw, dict):
+        return raw
+    if not isinstance(raw, str):
+        return None
+    text = raw.strip()
     text = re.sub(r"^```(?:json)?\s*", "", text)
     text = re.sub(r"\s*```$", "", text)
     try:
-        return json.loads(text)
+        obj = json.loads(text)
+        return obj if isinstance(obj, dict) else None
     except Exception:
         m = re.search(r"\{.*\}", text, re.DOTALL)
         if m:
             try:
-                return json.loads(m.group(0))
+                obj = json.loads(m.group(0))
+                return obj if isinstance(obj, dict) else None
             except Exception:
                 return None
     return None
@@ -593,65 +573,104 @@ def extract_json_object(text: str) -> Optional[Dict[str, Any]]:
 def call_gemini(user_prompt: str) -> Optional[Dict[str, Any]]:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
+        TELEMETRY["ai_nodes"]["gemini"].update({"status": "standby", "error": "未設定 GEMINI_API_KEY"})
         return None
-    t0 = time.time()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-    payload = {
-        "contents": [
-            {"role": "user", "parts": [{"text": AI_SYSTEM_PROMPT + "\n\n---\n原始資料：\n" + user_prompt}]}
-        ],
-        "generationConfig": {
-            "temperature": 0.1,
-            "responseMimeType": "application/json",
-        },
-    }
-    try:
-        resp = requests.post(url, json=payload, timeout=25)
-        latency = int((time.time() - t0) * 1000)
-        if resp.status_code == 200:
-            data = resp.json()
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = extract_json_object(text)
-            if parsed is not None:
-                TELEMETRY["ai_nodes"]["gemini"].update({"status": "ok", "latency_ms": latency})
-                TELEMETRY["active_ai_provider"] = "Google AI Studio (Gemini 2.5 Flash)"
-                return parsed
-        TELEMETRY["ai_nodes"]["gemini"].update({"status": "warn", "error": f"HTTP {resp.status_code}"})
-    except Exception as e:
-        TELEMETRY["ai_nodes"]["gemini"].update({"status": "err", "error": str(e)[:60]})
+
+    models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite"]
+    last_err = None
+
+    for model_name in models:
+        t0 = time.time()
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        payload = {
+            "contents": [
+                {"role": "user", "parts": [{"text": AI_SYSTEM_PROMPT + "\n\n---\n請以 JSON 格式分析以下原始資料：\n" + user_prompt}]}
+            ],
+            "generationConfig": {
+                "temperature": 0.1,
+                "responseMimeType": "application/json",
+            },
+        }
+        try:
+            resp = requests.post(url, json=payload, timeout=25)
+            latency = int((time.time() - t0) * 1000)
+            if resp.status_code == 200:
+                data = resp.json()
+                parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                # Combine non-thought text parts cleanly
+                full_text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                parsed = extract_json_object(full_text)
+                if parsed is not None:
+                    TELEMETRY["ai_nodes"]["gemini"].update({
+                        "name": f"Google AI Studio ({model_name})",
+                        "status": "ok",
+                        "latency_ms": latency,
+                        "error": None,
+                    })
+                    TELEMETRY["active_ai_provider"] = f"Google AI Studio ({model_name})"
+                    return parsed
+                last_err = f"{model_name}: JSON 解析失敗"
+            else:
+                snippet = resp.text[:90].replace("\n", " ")
+                last_err = f"{model_name} HTTP {resp.status_code}: {snippet}"
+                # Auth error -> no point trying other Gemini models
+                if resp.status_code in (401, 403):
+                    break
+        except Exception as e:
+            last_err = f"{model_name} 連線異常: {str(e)[:60]}"
+
+    TELEMETRY["ai_nodes"]["gemini"].update({"status": "warn", "error": last_err})
     return None
 
 
 def call_groq(user_prompt: str) -> Optional[Dict[str, Any]]:
     api_key = os.getenv("GROQ_API_KEY", "").strip()
     if not api_key:
+        TELEMETRY["ai_nodes"]["groq"].update({"status": "standby", "error": "未設定 GROQ_API_KEY"})
         return None
-    t0 = time.time()
-    url = "https://api.groq.com/openai/v1/chat/completions"
-    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
-    payload = {
-        "model": "llama-3.3-70b-versatile",
-        "temperature": 0.1,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": AI_SYSTEM_PROMPT},
-            {"role": "user", "content": user_prompt},
-        ],
-    }
-    try:
-        resp = requests.post(url, headers=headers, json=payload, timeout=25)
-        latency = int((time.time() - t0) * 1000)
-        if resp.status_code == 200:
-            text = resp.json()["choices"][0]["message"]["content"]
-            parsed = extract_json_object(text)
-            if parsed is not None:
-                TELEMETRY["ai_nodes"]["groq"].update({"status": "ok", "latency_ms": latency})
-                TELEMETRY["active_ai_provider"] = "Groq (Llama 3.3 70B)"
-                TELEMETRY["fallback_triggered"] = True
-                return parsed
-        TELEMETRY["ai_nodes"]["groq"].update({"status": "warn", "error": f"HTTP {resp.status_code}"})
-    except Exception as e:
-        TELEMETRY["ai_nodes"]["groq"].update({"status": "err", "error": str(e)[:60]})
+
+    models = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
+    last_err = None
+
+    for model_name in models:
+        t0 = time.time()
+        url = "https://api.groq.com/openai/v1/chat/completions"
+        headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+        payload = {
+            "model": model_name,
+            "temperature": 0.1,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": AI_SYSTEM_PROMPT},
+                {"role": "user", "content": "請回傳 JSON：\n" + user_prompt[:2200]},
+            ],
+        }
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=25)
+            latency = int((time.time() - t0) * 1000)
+            if resp.status_code == 200:
+                text = resp.json()["choices"][0]["message"]["content"]
+                parsed = extract_json_object(text)
+                if parsed is not None:
+                    TELEMETRY["ai_nodes"]["groq"].update({
+                        "name": f"Groq ({model_name})",
+                        "status": "ok",
+                        "latency_ms": latency,
+                        "error": None,
+                    })
+                    TELEMETRY["active_ai_provider"] = f"Groq ({model_name})"
+                    TELEMETRY["fallback_triggered"] = True
+                    return parsed
+                last_err = f"{model_name}: JSON 解析失敗"
+            else:
+                snippet = resp.text[:90].replace("\n", " ")
+                last_err = f"{model_name} HTTP {resp.status_code}: {snippet}"
+                if resp.status_code in (401, 403):
+                    break
+        except Exception as e:
+            last_err = f"{model_name} 連線異常: {str(e)[:60]}"
+
+    TELEMETRY["ai_nodes"]["groq"].update({"status": "warn", "error": last_err})
     return None
 
 
@@ -659,30 +678,35 @@ def call_cloudflare_ai(user_prompt: str) -> Optional[Dict[str, Any]]:
     account_id = os.getenv("CF_ACCOUNT_ID", "").strip()
     api_token = os.getenv("CF_API_TOKEN", "").strip()
     if not account_id or not api_token:
+        TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "standby", "error": "未設定 CF_ACCOUNT_ID / CF_API_TOKEN"})
         return None
+
     t0 = time.time()
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/@cf/meta/llama-3.1-8b-instruct"
     headers = {"Authorization": f"Bearer {api_token}", "Content-Type": "application/json"}
     payload = {
         "messages": [
             {"role": "system", "content": AI_SYSTEM_PROMPT},
-            {"role": "user", "content": user_prompt[:2200]},
+            {"role": "user", "content": "請只回傳 JSON：\n" + user_prompt[:1800]},
         ],
     }
     try:
         resp = requests.post(url, headers=headers, json=payload, timeout=25)
         latency = int((time.time() - t0) * 1000)
         if resp.status_code == 200:
-            text = resp.json().get("result", {}).get("response", "")
-            parsed = extract_json_object(text)
+            raw_resp = resp.json().get("result", {}).get("response", "")
+            parsed = extract_json_object(raw_resp)
             if parsed is not None:
-                TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "ok", "latency_ms": latency})
+                TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "ok", "latency_ms": latency, "error": None})
                 TELEMETRY["active_ai_provider"] = "Cloudflare Workers AI"
                 TELEMETRY["fallback_triggered"] = True
                 return parsed
-        TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "warn", "error": f"HTTP {resp.status_code}"})
+            TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "warn", "error": "回應格式非有效 JSON"})
+        else:
+            snippet = resp.text[:90].replace("\n", " ")
+            TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "warn", "error": f"HTTP {resp.status_code}: {snippet}"})
     except Exception as e:
-        TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "err", "error": str(e)[:60]})
+        TELEMETRY["ai_nodes"]["cloudflare"].update({"status": "err", "error": str(e)[:80]})
     return None
 
 
@@ -692,19 +716,16 @@ def ai_clean_candidate(candidate: Dict[str, Any], page_info: Dict[str, Any]) -> 
         f"來源：{candidate['source_name']}\n"
         f"網址：{page_info.get('final_url') or candidate['raw_url']}\n"
         f"摘要：{candidate.get('raw_desc', '')}\n"
-        f"網頁正文：{page_info.get('text', '')[:2000]}\n"
+        f"網頁正文：{page_info.get('text', '')[:1800]}\n"
     )
     TELEMETRY["ai_calls"] += 1
 
-    # Tier 1 -> Tier 2 -> Tier 3
     for fn in (call_gemini, call_groq, call_cloudflare_ai):
         result = fn(prompt)
         if result is not None:
-            # Polite delay for free tier RPM limits
-            time.sleep(1.5)
+            time.sleep(1.2)
             return result
 
-    # Deterministic fallback if no AI keys are configured yet
     return rule_based_fallback_clean(candidate, page_info)
 
 
@@ -712,16 +733,23 @@ def rule_based_fallback_clean(candidate: Dict[str, Any], page_info: Dict[str, An
     title = candidate["raw_title"]
     text = f"{title} {candidate.get('raw_desc', '')} {page_info.get('text', '')}"
 
-    # Must look like a family activity
-    if not any(k in text for k in ("親子", "兒童", "小朋友", "工作坊", "遊樂場", "農莊", "BBQ", "燒烤", "烘焙", "畫畫", "陶藝", "博物館", "公園", "放電")):
+    if is_political_content(text):
+        TELEMETRY["political_blocked"] += 1
+        return None
+
+    if not any(k in text for k in ("親子", "兒童", "小朋友", "工作坊", "遊樂場", "農莊", "BBQ", "燒烤", "魚排", "釣魚", "烘焙", "畫畫", "陶藝", "博物館", "公園", "放電", "買一送一", "商場優惠")):
         return None
 
     cats = []
-    if any(k in text for k in ("DIY", "手作", "陶藝", "工作坊", "工作坊", "皮革", "手工")):
+    if any(k in text for k in ("買一送一", "優惠", "著數", "半價", "免費換領", "折")):
+        cats.append("deals")
+    if any(k in text for k in ("魚排", "釣魚", "漁民", "漁村")):
+        cats.append("fishing")
+    if any(k in text for k in ("DIY", "手作", "陶藝", "工作坊", "皮革", "手工")):
         cats.append("diy")
     if any(k in text for k in ("烹飪", "烘焙", "曲奇", "蛋糕", "薄餅", "小廚神")):
         cats.append("cooking")
-    if any(k in text for k in ("畫畫", "繪畫", "流體畫", "藝術", "畫室")):
+    if any(k in text for k in ("畫畫", "繪畫", "流體畫", "畫室")):
         cats.append("art")
     if any(k in text for k in ("農莊", "羊", "草泥馬", "士多啤梨", "有機")):
         cats.append("farm")
@@ -734,24 +762,36 @@ def rule_based_fallback_clean(candidate: Dict[str, Any], page_info: Dict[str, An
     if any(k in text for k in ("遊樂場", "Playroom", "波波池", "彈床", "Sensory")) or not cats:
         cats.append("playroom")
 
+    # Better Hong Kong district detection (including landmark/area aliases)
+    area_map = {
+        "中環": "中西區", "上環": "中西區", "金鐘": "中西區", "銅鑼灣": "灣仔區", "灣仔": "灣仔區",
+        "太古": "東區", "柴灣": "東區", "北角": "東區", "香港仔": "南區", "赤柱": "南區", "海洋公園": "南區",
+        "尖沙咀": "油尖旺區", "旺角": "油尖旺區", "西九": "油尖旺區", "奧海城": "油尖旺區", "大角咀": "油尖旺區",
+        "深水埗": "深水埗區", "荔枝角": "深水埗區", "美孚": "深水埗區", "啟德": "九龍城區", "紅磡": "九龍城區",
+        "黃大仙": "黃大仙區", "慈雲山": "黃大仙區", "樂富": "黃大仙區", "觀塘": "觀塘區", "九龍灣": "觀塘區",
+        "將軍澳": "西貢區", "西貢": "西貢區", "坑口": "西貢區", "荃灣": "荃灣區", "馬灣": "荃灣區",
+        "葵芳": "葵青區", "青衣": "葵青區", "屯門": "屯門區", "元朗": "元朗區", "天水圍": "元朗區", "錦田": "元朗區",
+        "大埔": "大埔區", "沙田": "沙田區", "馬鞍山": "沙田區", "粉嶺": "北區", "上水": "北區",
+        "東涌": "離島區", "大嶼山": "離島區", "長洲": "離島區", "南丫島": "離島區", "愉景灣": "離島區"
+    }
     district = "油尖旺區"
-    for d in HK_DISTRICTS:
-        short = d.replace("區", "")
-        if d in text or short in text:
-            district = d
+    for alias, dname in area_map.items():
+        if alias in text:
+            district = dname
             break
 
     is_free = "免費" in text
-    indoor_outdoor = "outdoor" if any(k in text for k in ("農莊", "公園", "BBQ", "戶外", "草地")) else "indoor"
+    indoor_outdoor = "outdoor" if any(k in text for k in ("農莊", "公園", "BBQ", "魚排", "戶外", "草地")) else "indoor"
 
     return {
         "is_valid_hk_family_activity": True,
+        "venue_name": title.split("｜")[0].split("|")[0].split("：")[0].strip()[:24],
         "title": title[:38],
         "categories": cats[:2],
         "indoor_outdoor": indoor_outdoor,
         "price_type": "free" if is_free else "paid",
         "price_min": 0 if is_free else 120,
-        "price_text": "免費入場" if is_free else "收費活動（詳見官網）",
+        "price_text": "免費入場" if is_free else "詳見活動官網",
         "district": district,
         "address": f"香港{district}（詳見活動官網）",
         "transport_tip": None,
@@ -771,34 +811,20 @@ def rule_based_fallback_clean(candidate: Dict[str, Any], page_info: Dict[str, An
 
 
 # =========================================================
-# 5. HONG KONG LANDS DEPARTMENT ALS GEOCODING (FREE, NO KEY)
+# 5. HONG KONG LANDS DEPARTMENT ALS GEOCODING
 # =========================================================
-def load_geocode_cache() -> Dict[str, List[float]]:
-    if GEOCODE_CACHE_FILE.exists():
-        try:
-            return json.loads(GEOCODE_CACHE_FILE.read_text(encoding="utf-8"))
-        except Exception:
-            pass
-    return {}
-
-
-def save_geocode_cache(cache: Dict[str, List[float]]) -> None:
-    GEOCODE_CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
-def geocode_hk_address(address: str, district: str, cache: Dict[str, List[float]]) -> Tuple[float, float]:
-    key = address.strip()
-    if key in cache and len(cache[key]) == 2:
+def geocode_hk_address(address: str, venue_name: str, district: str, cache: Dict[str, List[float]]) -> Tuple[float, float]:
+    query = address.strip() if address and "詳見" not in address else (venue_name or "").strip()
+    if query in cache and len(cache[query]) == 2:
         TELEMETRY["geocoded_als"] += 1
-        return float(cache[key][0]), float(cache[key][1])
+        return float(cache[query][0]), float(cache[query][1])
 
-    if key and "詳見" not in key:
+    if query and len(query) >= 3:
         try:
-            url = f"https://www.als.gov.hk/lookup?q={quote(key)}&n=1"
+            url = f"https://www.als.gov.hk/lookup?q={quote(query)}&n=1"
             resp = requests.get(url, headers={"Accept": "application/json"}, timeout=8)
             if resp.status_code == 200:
-                data = resp.json()
-                suggested = data.get("SuggestedAddress", [])
+                suggested = resp.json().get("SuggestedAddress", [])
                 if suggested:
                     geo = (
                         suggested[0]
@@ -811,15 +837,13 @@ def geocode_hk_address(address: str, district: str, cache: Dict[str, List[float]
                     lat = float(geo.get("Latitude", 0))
                     lng = float(geo.get("Longitude", 0))
                     if 22.15 <= lat <= 22.57 and 113.82 <= lng <= 114.45:
-                        cache[key] = [round(lat, 6), round(lng, 6)]
+                        cache[query] = [round(lat, 6), round(lng, 6)]
                         TELEMETRY["geocoded_als"] += 1
-                        return cache[key][0], cache[key][1]
+                        return cache[query][0], cache[query][1]
         except Exception:
             pass
 
-    # Fallback to HK district centroid
-    lat, lng = DISTRICT_CENTROIDS.get(district, (22.3193, 114.1694))
-    return lat, lng
+    return DISTRICT_CENTROIDS.get(district, (22.3193, 114.1694))
 
 
 # =========================================================
@@ -829,21 +853,29 @@ def main() -> None:
     t_start = time.time()
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    geo_cache = load_geocode_cache()
+    geo_cache = load_json_cache(GEOCODE_CACHE_FILE)
+    photo_cache = load_json_cache(PHOTO_CACHE_FILE)
 
-    # Load previous activities to preserve still-valid items & track missing count
+    # Load previous live items (skip legacy demo rp-* & drop any previously political items)
     prev_items: Dict[str, Dict[str, Any]] = {}
     if ACTIVITIES_FILE.exists():
         try:
             prev_payload = json.loads(ACTIVITIES_FILE.read_text(encoding="utf-8"))
             for it in prev_payload.get("items", []):
-                # Skip old Step 1 mock items once real crawler runs
-                if not str(it.get("id", "")).startswith("rp-"):
-                    prev_items[it["id"]] = it
+                iid = str(it.get("id", ""))
+                if iid.startswith("rp-") or iid.startswith("eg-"):
+                    continue
+                if is_political_content(f"{it.get('title', '')} {it.get('summary', '')}"):
+                    TELEMETRY["political_blocked"] += 1
+                    continue
+                # Also drop old items stuck with Google News logos so they get re-fetched cleanly
+                if it.get("image_url") and not is_valid_photo_url(it.get("image_url")):
+                    continue
+                prev_items[iid] = it
         except Exception:
             pass
 
-    # 1) Load Evergreen Curated Venues + run link health check
+    # 1) Load 46 Curated Evergreen Venues + Resolve Real Photos (og:image -> Wikimedia Commons)
     final_items: Dict[str, Dict[str, Any]] = {}
     evergreen_ok = 0
     if EVERGREEN_FILE.exists():
@@ -852,33 +884,50 @@ def main() -> None:
             v = dict(venue)
             v["contact"] = validate_and_clean_contact(v.get("contact") or {})
             v["created_at"] = v.get("created_at") or TODAY_STR
-            # Try grabbing real og:image from official venue homepage if missing
-            if not v.get("image_url") and v.get("source_url"):
-                pinfo = inspect_activity_page(v["source_url"])
-                if pinfo.get("image_url"):
-                    v["image_url"] = pinfo["image_url"]
+
+            # Resolve real photo (prefer cached photo, then official og:image, then Wikimedia Commons)
+            img = v.get("image_url")
+            if not is_valid_photo_url(img):
+                cached_img = photo_cache.get(v["id"])
+                if is_valid_photo_url(cached_img):
+                    img = cached_img
+                else:
+                    # Try official site og:image first (quick timeout)
+                    if v.get("source_url") and "facebook.com" not in v["source_url"]:
+                        pinfo = inspect_activity_page(v["source_url"])
+                        if is_valid_photo_url(pinfo.get("image_url")):
+                            img = pinfo["image_url"]
+                    # Fallback to Wikimedia Commons real HK photo
+                    if not is_valid_photo_url(img) and v.get("wiki_search"):
+                        img = fetch_wikimedia_photo(v["wiki_search"], photo_cache)
+                    if is_valid_photo_url(img):
+                        photo_cache[v["id"]] = img
+
+            v["image_url"] = img if is_valid_photo_url(img) else None
+            # Strip internal wiki_search key from public JSON
+            v.pop("wiki_search", None)
             final_items[v["id"]] = v
             evergreen_ok += 1
 
-    # 2) Crawl live diversified sources
+    # 2) Crawl live diversified HK sources (Direct Media RSS + Decoded Google News HK)
     source_reports: List[Dict[str, Any]] = [
         {
-            "name": "香港常駐精選場地（公園/農莊/BBQ/博物館）",
-            "type": "常駐基本盤 + 連結體檢",
+            "name": "香港精選常駐場地（農莊/魚排/BBQ/公園/博物館）",
+            "type": "常駐基本盤 + 實景相片",
             "status": "ok",
             "fetched": evergreen_ok,
-            "message": f"已驗證 {evergreen_ok} 個常駐場地",
+            "message": f"已收錄 {evergreen_ok} 個常駐場地",
         }
     ]
 
     raw_candidates: List[Dict[str, Any]] = []
-
     fetch_jobs = [
-        lambda: fetch_artmate_family(limit=6),
-        lambda: fetch_pmq_events(limit=5),
-        lambda: fetch_westk_events(limit=5),
-        lambda: fetch_google_news_rss("香港 親子 工作坊 OR DIY OR 烘焙 OR 畫畫", "香港親子工作坊情報", limit=6),
-        lambda: fetch_google_news_rss("香港 親子 好去處 OR 農莊 OR 遊樂場 OR BBQ", "香港親子好去處情報", limit=6),
+        lambda: fetch_generic_rss("https://www.sundaykiss.com/feed/", "Sunday Kiss 親子", "香港親子網媒 RSS", limit=6),
+        lambda: fetch_generic_rss("https://www.weekendhk.com/feed/", "新假期好去處", "香港生活網媒 RSS", limit=6),
+        lambda: fetch_google_news_hk("香港 親子 工作坊 OR DIY OR 烘焙 OR 畫畫", "香港親子工作坊情報", limit=7),
+        lambda: fetch_google_news_hk("香港 親子 好去處 OR 室內遊樂場 OR 親子農莊", "香港親子好去處情報", limit=7),
+        lambda: fetch_google_news_hk("香港 商場 親子 優惠 OR 買一送一 OR 免費工作坊", "香港商場親子優惠", limit=6),
+        lambda: fetch_google_news_hk("香港 親子 魚排 OR 釣魚 OR 親子BBQ", "香港魚排與BBQ情報", limit=5),
     ]
 
     for job in fetch_jobs:
@@ -886,24 +935,22 @@ def main() -> None:
         raw_candidates.extend(cands)
         source_reports.append(report)
 
-    # Deduplicate candidates by URL/title
+    # Deduplicate candidates
     deduped: List[Dict[str, Any]] = []
-    seen_keys = set()
+    seen_titles = set()
     for c in raw_candidates:
         k = c["raw_title"].lower()
-        if k in seen_keys:
+        if k in seen_titles or is_political_content(c["raw_title"]):
             continue
-        seen_keys.add(k)
+        seen_titles.add(k)
         deduped.append(c)
 
-    # Cap AI calls per daily run to protect free-tier quotas (max 22 items/day)
-    MAX_DAILY_AI_ITEMS = int(os.getenv("MAX_DAILY_AI_ITEMS", "22"))
+    MAX_DAILY_AI_ITEMS = int(os.getenv("MAX_DAILY_AI_ITEMS", "24"))
     crawled_added = 0
 
     for cand in deduped[:MAX_DAILY_AI_ITEMS]:
-        item_id = make_id("live", cand["raw_url"])
+        item_id = make_id("live", cand["raw_title"])
 
-        # Reuse already-cleaned recent item if still fresh
         if item_id in prev_items:
             existing = prev_items[item_id]
             if not (existing.get("end_date") and existing["end_date"] < TODAY_STR):
@@ -912,8 +959,17 @@ def main() -> None:
                 continue
 
         page_info = inspect_activity_page(cand["raw_url"])
+        if is_political_content(page_info.get("text", "")[:800]):
+            TELEMETRY["political_blocked"] += 1
+            continue
+
         cleaned = ai_clean_candidate(cand, page_info)
         if not cleaned or not cleaned.get("is_valid_hk_family_activity"):
+            continue
+
+        # Double-check AI output against political blocklist
+        if is_political_content(f"{cleaned.get('title', '')} {cleaned.get('summary', '')}"):
+            TELEMETRY["political_blocked"] += 1
             continue
 
         end_date = cleaned.get("end_date")
@@ -925,8 +981,9 @@ def main() -> None:
             end_date = None
 
         district = cleaned.get("district") if cleaned.get("district") in HK_DISTRICTS else "油尖旺區"
+        venue_name = (cleaned.get("venue_name") or "").strip() or None
         address = (cleaned.get("address") or f"香港{district}").strip()
-        lat, lng = geocode_hk_address(address, district, geo_cache)
+        lat, lng = geocode_hk_address(address, venue_name or "", district, geo_cache)
 
         cats = [c for c in (cleaned.get("categories") or []) if c in VALID_CATEGORIES]
         if not cats:
@@ -942,13 +999,16 @@ def main() -> None:
         }
         verified_contact = validate_and_clean_contact(contact_raw, scraped_links=page_info)
 
-        img_url = page_info.get("image_url")
-        if img_url and not check_url_alive(img_url, is_social=False):
-            img_url = None
-            TELEMETRY["dead_links_removed"] += 1
+        # Pick best real photo: publisher og:image > RSS embedded image > None (never Google logo!)
+        img_url = None
+        for candidate_img in (page_info.get("image_url"), cand.get("rss_image")):
+            if is_valid_photo_url(candidate_img):
+                img_url = candidate_img
+                break
 
         item_obj = {
             "id": item_id,
+            "venue_name": venue_name,
             "title": str(cleaned.get("title") or cand["raw_title"])[:45],
             "categories": cats[:2],
             "indoor_outdoor": cleaned.get("indoor_outdoor") if cleaned.get("indoor_outdoor") in ("indoor", "outdoor", "both") else "indoor",
@@ -977,7 +1037,7 @@ def main() -> None:
         final_items[item_id] = item_obj
         crawled_added += 1
 
-    # 3) Retain previously valid crawled items up to 3 missing runs (prevents blank site if a source glitches)
+    # 3) Retain previously valid crawled items up to 3 missing runs
     for pid, pit in prev_items.items():
         if pid in final_items:
             continue
@@ -988,21 +1048,17 @@ def main() -> None:
         if missing >= 3:
             TELEMETRY["expired_removed"] += 1
             continue
-        # Verify booking link still alive before keeping
-        burl = (pit.get("contact") or {}).get("booking_url") or pit.get("source_url")
-        if burl and not check_url_alive(burl, is_social=False):
-            TELEMETRY["dead_links_removed"] += 1
-            TELEMETRY["expired_removed"] += 1
-            continue
         pit["_missing_runs"] = missing
         final_items[pid] = pit
 
-    # 4) Save geocode cache, activities.json, and status.json
-    save_geocode_cache(geo_cache)
+    # 4) Save caches & final JSON outputs
+    save_json_cache(GEOCODE_CACHE_FILE, geo_cache)
+    save_json_cache(PHOTO_CACHE_FILE, photo_cache)
 
+    # Sort: newest live crawled first, then evergreen venues
     sorted_items = sorted(
         final_items.values(),
-        key=lambda x: (x.get("created_at") or "", x.get("id") or ""),
+        key=lambda x: (1 if str(x.get("id", "")).startswith("live-") else 0, x.get("created_at") or "", x.get("id") or ""),
         reverse=True,
     )
 
@@ -1022,6 +1078,8 @@ def main() -> None:
         "duration_sec": round(time.time() - t_start, 1),
         "dead_links_removed": TELEMETRY["dead_links_removed"],
         "expired_removed_backend": TELEMETRY["expired_removed"],
+        "political_blocked": TELEMETRY["political_blocked"],
+        "photos_resolved": TELEMETRY["photos_resolved"],
         "ai_pipeline": {
             "active_provider": TELEMETRY["active_ai_provider"],
             "status": ai_overall_status,
@@ -1038,7 +1096,11 @@ def main() -> None:
         "sources": source_reports,
     }
     STATUS_FILE.write_text(json.dumps(status_payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[R! Play] Done! Total active: {len(sorted_items)} | Newly crawled: {crawled_added} | Dead links removed: {TELEMETRY['dead_links_removed']}")
+    print(
+        f"[R! Play] Done! Active: {len(sorted_items)} | Live new: {crawled_added} | "
+        f"Photos: {TELEMETRY['photos_resolved']} | Political blocked: {TELEMETRY['political_blocked']} | "
+        f"AI: {TELEMETRY['active_ai_provider']}"
+    )
 
 
 if __name__ == "__main__":

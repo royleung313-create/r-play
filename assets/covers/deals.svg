@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="g_deals" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE4E6"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g_deals)"/>
+  <circle cx="348" cy="42" r="68" fill="#FB7185" fill-opacity="0.22"/>
+  <circle cx="52" cy="208" r="82" fill="#E11D48" fill-opacity="0.11"/>
+  <rect x="132" y="52" width="136" height="136" rx="34" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Discount Tag & Gift Star -->
+        <path d="M168 86 L206 86 L242 122 L206 158 L168 122 Z" fill="#E11D48" stroke="#BE123C" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="184" cy="102" r="6" fill="#FFFFFF"/>
+        <line x1="194" y1="130" x2="218" y2="106" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="197" cy="112" r="4" fill="#FDE047"/>
+        <circle cx="215" cy="128" r="4" fill="#FDE047"/>
+        <polygon points="240,76 244,85 254,86 246,92 249,101 240,96 231,101 234,92 226,86 236,85" fill="#FACC15"/>
+</svg>

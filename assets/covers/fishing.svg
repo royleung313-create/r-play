@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="g_fishing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g_fishing)"/>
+  <circle cx="348" cy="42" r="68" fill="#38BDF8" fill-opacity="0.22"/>
+  <circle cx="52" cy="208" r="82" fill="#0369A1" fill-opacity="0.11"/>
+  <rect x="132" y="52" width="136" height="136" rx="34" fill="#FFFFFF" fill-opacity="0.92"/>
+  <!-- Fishing Boat & Fish -->
+        <path d="M148 148 Q174 138 200 148 T252 148 L252 168 L148 168 Z" fill="#0EA5E9" fill-opacity="0.35"/>
+        <path d="M160 124 L240 124 L228 146 L172 146 Z" fill="#0284C7"/>
+        <rect x="176" y="102" width="38" height="22" rx="4" fill="#F8FAFC" stroke="#0284C7" stroke-width="3"/>
+        <path d="M214 102 Q238 72 246 98" fill="none" stroke="#92400E" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="246" y1="98" x2="246" y2="132" stroke="#64748B" stroke-width="2" stroke-dasharray="3,2"/>
+        <ellipse cx="236" cy="140" rx="10" ry="6" fill="#F97316"/>
+        <polygon points="245,140 253,134 253,146" fill="#F97316"/>
+        <circle cx="232" cy="139" r="1.5" fill="#FFFFFF"/>
+</svg>

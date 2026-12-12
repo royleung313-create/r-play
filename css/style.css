@@ -393,6 +393,8 @@ body.mode-map .main-content {
 .cat-bbq { background: #FFF4ED; color: #C2410C; }
 .cat-park { background: #F0FDFA; color: #0F766E; }
 .cat-exhibition { background: #EEF2FF; color: #4338CA; }
+.cat-fishing { background: #E0F2FE; color: #0369A1; }
+.cat-deals { background: #FFE4E6; color: #BE123C; }
 
 .quick-filter-row {
   display: flex;
