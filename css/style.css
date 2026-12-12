@@ -430,21 +430,24 @@ body.mode-map .main-content {
 }
 
 .quick-pill.active.pill-rain {
-  background: #E0F2FE;
+  background: #0284C7;
   border-color: #0284C7;
-  color: #0369A1;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.28);
 }
 
 .quick-pill.active.pill-free {
-  background: #DCFCE7;
+  background: #16A34A;
   border-color: #16A34A;
-  color: #15803D;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.28);
 }
 
 .quick-pill.active.pill-limited {
-  background: #FFF1F2;
+  background: #E11D48;
   border-color: #E11D48;
-  color: #BE123C;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(225, 29, 72, 0.28);
 }
 
 .sort-filter-btn {
@@ -1692,9 +1695,10 @@ button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
    STEP 5: LIVE OPEN-NOW FILTER & STATUS BADGES
    ========================================================= */
 .quick-pill.active.pill-open {
-  background: #DCFCE7;
+  background: #16A34A;
   border-color: #16A34A;
-  color: #15803D;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.28);
 }
 
 .open-badge {

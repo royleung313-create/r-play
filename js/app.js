@@ -308,6 +308,22 @@
     return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   }
 
+
+  function isItemFree(item) {
+    if (!item) return false;
+    const rawText = String(item.price_text || '');
+    // Ignore parenthetical secondary notes like （溜冰場門票約 HK$85 起） or （4歲以下免費）
+    const mainText = rawText.replace(/[（(][^）)]*[）)]/g, '').trim();
+    const hasFeeInMain =
+      /(?:HK\$|\$|港幣)\s*[1-9]\d*/i.test(mainText) ||
+      /[1-9]\d*\s*元/.test(mainText);
+    const hasFreeInMain = /免費|免入場|免門票/.test(mainText);
+
+    // If main price explicitly states a fee without saying free (e.g. "HK$180 起", "HK$50 兩小時"), NEVER treat as free!
+    if (hasFeeInMain && !hasFreeInMain) return false;
+    return item.price_type === 'free';
+  }
+
   function formatDistance(km) {
     if (km == null) return null;
     if (km < 1) return `${Math.round(km * 1000)}m`;
@@ -430,7 +446,7 @@
         if (f.category !== 'all' && !(item.categories || []).includes(f.category)) return false;
         if (f.openOnly && !item._openStatus.isOpen) return false;
         if (f.indoorOnly && item.indoor_outdoor !== 'indoor' && item.indoor_outdoor !== 'both') return false;
-        if (f.freeOnly && item.price_type !== 'free' && item.price_min !== 0) return false;
+        if (f.freeOnly && !isItemFree(item)) return false;
         if (f.limitedOnly && !item.is_limited) return false;
         if (f.age !== 'all' && !(item.age_groups || []).includes(f.age)) return false;
         if (f.district !== 'all' && item.district !== f.district) return false;
@@ -458,7 +474,9 @@
         return (b.created_at || '').localeCompare(a.created_at || '');
       }
       if (f.sort === 'price_asc') {
-        return (a.price_min ?? 99999) - (b.price_min ?? 99999);
+        const pa = isItemFree(a) ? 0 : (a.price_min > 0 ? a.price_min : 99999);
+        const pb = isItemFree(b) ? 0 : (b.price_min > 0 ? b.price_min : 99999);
+        return pa - pb;
       }
       if (f.sort === 'newest') {
         return (b.created_at || '').localeCompare(a.created_at || '');
@@ -530,7 +548,7 @@
     const isVisited = state.visited.has(item.id);
     const mainCat = getCategoryMeta((item.categories && item.categories[0]) || 'playroom');
     const distLabel = formatDistance(item._distKm);
-    const isFree = item.price_type === 'free' || item.price_min === 0;
+    const isFree = isItemFree(item);
     const fallbackSrc = getFallbackCover(item);
 
     return `
@@ -709,7 +727,7 @@
     const card = $('#mapPreviewCard');
     const distLabel = formatDistance(item._distKm);
     const fallbackSrc = getFallbackCover(item);
-    const isFree = item.price_type === 'free' || item.price_min === 0;
+    const isFree = isItemFree(item);
 
     card.innerHTML = `
       <div class="map-preview-top">
@@ -912,7 +930,7 @@
     let phoneUsedAsPrimary = false;
 
     if (bookingUrl && !bookingIsNews) {
-      const lbl = item.price_type === 'free' ? '🌐 前往官方頁面 / 活動詳情' : '🎟️ 立即報名 / 官網詳情';
+      const lbl = isItemFree(item) ? '🌐 前往官方頁面 / 活動詳情' : '🎟️ 立即報名 / 官網詳情';
       primaryBtnHtml = `<a href="${escapeHtml(bookingUrl)}" target="_blank" rel="noopener" class="btn-book-primary">${lbl}</a>`;
     } else if (!bookingUrl && phoneHref) {
       phoneUsedAsPrimary = true;
@@ -960,7 +978,7 @@
           <span class="badge badge-age">適合 ${escapeHtml(item.age_text || '全齡')}</span>
         </div>
         <h2 class="detail-title">${escapeHtml(item.title)}</h2>
-        <div class="price-tag ${item.price_type === 'free' ? 'free' : ''}" style="font-size:17px;">
+        <div class="price-tag ${isItemFree(item) ? 'free' : ''}" style="font-size:17px;">
           ${escapeHtml(item.price_text)}
         </div>
 

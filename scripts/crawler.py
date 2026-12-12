@@ -158,6 +158,45 @@ TELEMETRY = {
 }
 
 
+
+def sanitize_price_fields(raw_type: Any, raw_min: Any, price_text: str) -> Tuple[str, Optional[int]]:
+    """
+    Cross-checks price_text against AI's price_type & price_min so paid events
+    like 'HK$180 起' or 'HK$50 兩小時' are NEVER mislabeled as free / 0.
+    """
+    text = str(price_text or "").strip()
+    main_text = re.sub(r"[（(][^）)]*[）)]", "", text).strip()
+
+    # Extract explicit positive fee in main text (e.g. HK$180, $50, 120元)
+    fee_match = re.search(r"(?:HK\$|\$|港幣)\s*([1-9]\d*)|([1-9]\d*)\s*元", main_text, re.IGNORECASE)
+    extracted_fee = None
+    if fee_match:
+        extracted_fee = int(fee_match.group(1) or fee_match.group(2))
+
+    has_free_in_main = bool(re.search(r"免費|免入場|免門票", main_text))
+
+    try:
+        parsed_min = int(raw_min) if raw_min is not None and str(raw_min).strip() != "" else None
+    except Exception:
+        parsed_min = None
+
+    # Rule 1: Main text has an explicit fee and does NOT say free -> definitely PAID
+    if extracted_fee is not None and not has_free_in_main:
+        final_min = extracted_fee if (parsed_min is None or parsed_min <= 0) else parsed_min
+        return "paid", final_min
+
+    # Rule 2: Explicit free in main text & not explicitly paid with positive fee -> FREE
+    if has_free_in_main and not (raw_type == "paid" and parsed_min and parsed_min > 0):
+        return "free", 0
+
+    # Rule 3: Respect AI's price_type='free' only if no positive fee is present
+    if raw_type == "free" and (parsed_min is None or parsed_min == 0):
+        return "free", 0
+
+    # Otherwise PAID (never coerce unknown paid price to 0!)
+    return "paid", (parsed_min if (parsed_min and parsed_min > 0) else None)
+
+
 def make_id(prefix: str, seed: str) -> str:
     return f"{prefix}-{hashlib.md5(seed.encode('utf-8')).hexdigest()[:10]}"
 
@@ -1091,6 +1130,9 @@ def main() -> None:
                     or not is_title_likely_activity(title_str)
                 ):
                     continue
+                pt, pm = sanitize_price_fields(it.get("price_type"), it.get("price_min"), it.get("price_text", ""))
+                it["price_type"] = pt
+                it["price_min"] = pm
                 prev_items[iid] = it
         except Exception:
             pass
@@ -1236,6 +1278,8 @@ def main() -> None:
                     img_url = candidate_img
                     break
 
+            p_text = str(cleaned.get("price_text") or "詳見報導內容")
+            p_type, p_min = sanitize_price_fields(cleaned.get("price_type"), cleaned.get("price_min"), p_text)
             item_id = make_id("live", cand["raw_title"])
             final_items[item_id] = {
                 "id": item_id,
@@ -1243,9 +1287,9 @@ def main() -> None:
                 "title": str(cleaned.get("title") or cand["raw_title"])[:45],
                 "categories": cats[:2],
                 "indoor_outdoor": cleaned.get("indoor_outdoor") if cleaned.get("indoor_outdoor") in ("indoor", "outdoor", "both") else "indoor",
-                "price_type": "free" if cleaned.get("price_type") == "free" or cleaned.get("price_min") == 0 else "paid",
-                "price_min": int(cleaned.get("price_min") or 0),
-                "price_text": str(cleaned.get("price_text") or "詳見報導內容"),
+                "price_type": p_type,
+                "price_min": p_min,
+                "price_text": p_text,
                 "district": district,
                 "address": address,
                 "transport_tip": cleaned.get("transport_tip"),
