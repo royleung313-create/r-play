@@ -630,7 +630,7 @@ BATCH_SYSTEM_PROMPT = f"""你是香港親子活動資訊編輯（R! Play 專用�
   "opening_hours": "開放時間或活動時段",
   "age_groups": ["0-2", "3-6", "6+"],
   "age_text": "全齡適合 / 3-8歲 等",
-  "is_limited": true 或 false,
+  "is_limited": true（僅限節日嘉年華/限時展/市集/快閃優惠）或 false（常年營業嘅DIY工作室/陶藝/畫室/烘焙店/親子餐廳/Playhouse/BBQ場/農莊）,
   "start_date": "YYYY-MM-DD 或 null",
   "end_date": "YYYY-MM-DD 或 null",
   "summary": "55-85字香港繁體中文介紹",
@@ -1170,7 +1170,7 @@ def main() -> None:
     # 2) Crawl live diversified HK sources
     source_reports: List[Dict[str, Any]] = [
         {
-            "name": "香港精選常駐場地（全港18區・Playhouse/親子餐廳/38間冒險樂園/農莊/魚排/BBQ/公園）",
+            "name": "香港精選常駐場地（全港18區・Playhouse/親子餐廳/40間冒險樂園/DIY烘焙/農莊/魚排/BBQ/公園）",
             "type": "常駐多元基本盤 + 實景相片",
             "status": "ok",
             "fetched": evergreen_ok,
@@ -1178,22 +1178,57 @@ def main() -> None:
         }
     ]
 
-    raw_candidates: List[Dict[str, Any]] = []
+    source_buckets: List[List[Dict[str, Any]]] = []
     fetch_jobs = [
         lambda: fetch_generic_rss("https://www.sundaykiss.com/category/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/feed/", "Sunday Kiss 親子好去處", "香港親子網媒分類 RSS", limit=7),
         lambda: fetch_generic_rss("https://www.weekendhk.com/category/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/feed/", "新假期香港好去處", "香港生活網媒分類 RSS", limit=7),
+        lambda: fetch_google_news_hk("香港 親子餐廳 OR \"Kids Cafe\" 推介 OR 新開", "香港親子餐廳情報", limit=7),
+        lambda: fetch_google_news_hk("香港 Playhouse OR 室內遊樂場 新開 OR 買一送一", "香港 Playhouse 情報", limit=7),
         lambda: fetch_google_news_hk("香港 親子 工作坊 OR DIY OR 烘焙 OR 畫畫", "香港親子工作坊情報", limit=7),
-        lambda: fetch_google_news_hk("香港 親子 好去處 OR 室內遊樂場 OR 親子農莊", "香港親子好去處情報", limit=7),
+        lambda: fetch_google_news_hk("香港 親子 好去處 OR 親子農莊 OR 放電", "香港親子好去處情報", limit=7),
         lambda: fetch_google_news_hk("香港 親子 優惠 OR 買一送一 OR 商場活動", "香港商場親子優惠", limit=6),
-        lambda: fetch_google_news_hk("香港 親子 魚排 OR 釣魚 OR 親子BBQ", "香港魚排與BBQ情報", limit=5),
-        lambda: fetch_google_news_hk("香港 親子餐廳 OR \"Kids Cafe\" 推介 OR 新開", "香港親子餐廳情報", limit=6),
-        lambda: fetch_google_news_hk("香港 Playhouse OR 室內遊樂場 新開 OR 買一送一", "香港 Playhouse 情報", limit=6),
+        lambda: fetch_google_news_hk("香港 親子 魚排 OR 釣魚 OR 親子BBQ", "香港魚排與BBQ情報", limit=6),
     ]
 
     for job in fetch_jobs:
         cands, report = job()
-        raw_candidates.extend(cands)
+        source_buckets.append(cands)
         source_reports.append(report)
+
+    # Fair round-robin interleaving across all 8 sources so no single source hogs processing order
+    raw_candidates: List[Dict[str, Any]] = []
+    max_bucket_len = max((len(b) for b in source_buckets), default=0)
+    for rank in range(max_bucket_len):
+        for bucket in source_buckets:
+            if rank < len(bucket):
+                raw_candidates.append(bucket[rank])
+
+    def _norm_tokens(text: str) -> set:
+        cleaned_t = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]+", " ", (text or "").lower())
+        cjk_bi = {cleaned_t[i:i+2] for i in range(len(cleaned_t) - 1) if re.match(r"^[\u4e00-\u9fff]{2}$", cleaned_t[i:i+2])}
+        words = {w for w in cleaned_t.split() if len(w) >= 3 and re.match(r"^[a-z0-9]+$", w)}
+        return cjk_bi | words
+
+    def _is_media_duplicate(new_item: Dict[str, Any], existing_pool: Dict[str, Dict[str, Any]]) -> Optional[str]:
+        n_venue = re.sub(r"\s+", "", (new_item.get("venue_name") or "").lower())
+        n_tokens = _norm_tokens(f"{new_item.get('venue_name') or ''} {new_item.get('title') or ''}")
+        n_dist = new_item.get("district") or ""
+        n_limited = bool(new_item.get("is_limited"))
+        for eid, ex in existing_pool.items():
+            ex_venue = re.sub(r"\s+", "", (ex.get("venue_name") or "").lower())
+            # Exact venue match with evergreen or same limited status
+            if n_venue and ex_venue and len(n_venue) >= 4 and (n_venue == ex_venue or (n_venue in ex_venue and len(n_venue) >= 5)):
+                if not n_limited or (ex.get("is_limited") == n_limited and ex.get("end_date") == new_item.get("end_date")):
+                    return eid
+            # High token overlap in the same district across different media articles
+            if n_dist and ex.get("district") == n_dist and len(n_tokens) >= 4:
+                ex_tokens = _norm_tokens(f"{ex.get('venue_name') or ''} {ex.get('title') or ''}")
+                if ex_tokens:
+                    inter = len(n_tokens & ex_tokens)
+                    overlap = inter / min(len(n_tokens), len(ex_tokens))
+                    if overlap >= 0.65:
+                        return eid
+        return None
 
     deduped: List[Dict[str, Any]] = []
     seen_titles = set()
@@ -1204,11 +1239,10 @@ def main() -> None:
         seen_titles.add(k)
         deduped.append(c)
 
-    # Inspect candidate pages & prepare batches of 5 for AI
-    MAX_DAILY_ITEMS = int(os.getenv("MAX_DAILY_AI_ITEMS", "25"))
+    # No artificial 25-item daily cap: process ALL fresh candidates (each source already capped at 6-7 latest)
     to_process: List[Tuple[int, Dict[str, Any], Dict[str, Any]]] = []
 
-    for cand in deduped[:MAX_DAILY_ITEMS]:
+    for cand in deduped:
         item_id = make_id("live", cand["raw_title"])
         if item_id in prev_items:
             existing = prev_items[item_id]
@@ -1223,7 +1257,7 @@ def main() -> None:
             continue
         to_process.append((len(to_process), cand, page_info))
 
-    # Process in batches of 5 (25 items = ONLY 5 AI calls!)
+    # Process in batches of 5 across rotating AI engines
     BATCH_SIZE = 5
     crawled_added = 0
 
@@ -1262,7 +1296,6 @@ def main() -> None:
 
             cats = [c for c in (cleaned.get("categories") or []) if c in VALID_CATEGORIES] or ["playroom"]
 
-            # Prefer official booking URL found inside article over the news article URL!
             best_booking_url = page_info.get("official_url") or page_info.get("final_url") or cand["raw_url"]
             contact_raw = {
                 "organizer": cleaned.get("organizer"),
@@ -1282,8 +1315,9 @@ def main() -> None:
 
             p_text = str(cleaned.get("price_text") or "詳見報導內容")
             p_type, p_min = sanitize_price_fields(cleaned.get("price_type"), cleaned.get("price_min"), p_text)
+            is_lim = bool(cleaned.get("is_limited", True))
             item_id = make_id("live", cand["raw_title"])
-            final_items[item_id] = {
+            new_entry = {
                 "id": item_id,
                 "venue_name": venue_name,
                 "title": str(cleaned.get("title") or cand["raw_title"])[:45],
@@ -1300,7 +1334,8 @@ def main() -> None:
                 "opening_hours": str(cleaned.get("opening_hours") or "詳見內文介紹"),
                 "age_groups": [a for a in (cleaned.get("age_groups") or ["3-6", "6+"]) if a in ("0-2", "3-6", "6+")] or ["3-6", "6+"],
                 "age_text": str(cleaned.get("age_text") or "親子適合"),
-                "is_limited": bool(cleaned.get("is_limited", True)),
+                "is_limited": is_lim,
+                "permanent_settled": (not is_lim),
                 "start_date": cleaned.get("start_date"),
                 "end_date": end_date,
                 "image_url": img_url,
@@ -1311,13 +1346,42 @@ def main() -> None:
                 "created_at": TODAY_STR,
                 "_missing_runs": 0,
             }
+
+            # Cross-media deduplication: avoid duplicating evergreen venues or identical multi-media event reports
+            dup_id = _is_media_duplicate(new_entry, final_items)
+            if dup_id:
+                ex = final_items[dup_id]
+                # Keep evergreen untouched; if both are live, keep whichever has a real photo / richer summary
+                if str(dup_id).startswith("live-") and not is_valid_photo_url(ex.get("image_url")) and is_valid_photo_url(new_entry.get("image_url")):
+                    final_items[dup_id] = new_entry
+                continue
+
+            final_items[item_id] = new_entry
             crawled_added += 1
 
-    # 3) Retain previously valid live items up to 3 missing runs
+    # 3) Dual-Track Retention:
+    #    - Permanent venues discovered via RSS (is_limited == False): NEVER expire due to rolling off RSS!
+    #    - Limited-time events (is_limited == True): expire immediately after end_date, or after 21 days / 3 missing runs.
+    cutoff_21d = (NOW_HKT - timedelta(days=21)).strftime("%Y-%m-%d")
     for pid, pit in prev_items.items():
         if pid in final_items:
             continue
         if pit.get("end_date") and pit["end_date"] < TODAY_STR:
+            TELEMETRY["expired_removed"] += 1
+            continue
+
+        is_permanent = (pit.get("is_limited") is False) or bool(pit.get("permanent_settled"))
+        if is_permanent:
+            # Skip if already matched to a newly curated evergreen venue
+            if _is_media_duplicate(pit, final_items):
+                continue
+            pit["permanent_settled"] = True
+            final_items[pid] = pit
+            continue
+
+        # Limited-time track strict expiry
+        created_at = str(pit.get("created_at") or "")
+        if not pit.get("end_date") and created_at and created_at < cutoff_21d:
             TELEMETRY["expired_removed"] += 1
             continue
         missing = int(pit.get("_missing_runs", 0)) + 1
