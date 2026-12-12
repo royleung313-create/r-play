@@ -1,31 +1,31 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-12 17:29:07 HKT",
+  "last_run_hkt": "2026-12-12 18:06:44 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 200.3,
-  "dead_links_removed": 7,
+  "duration_sec": 322.6,
+  "dead_links_removed": 14,
   "expired_removed_backend": 1,
   "political_blocked": 0,
-  "photos_resolved": 5,
+  "photos_resolved": 27,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (gemini-3.8-flash) + Groq (openai/gpt-oss-120b)",
+    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (qwen/qwen3.8-27b)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio (gemini-3.8-flash)",
+        "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 34937,
-        "ok_count": 2,
+        "latency_ms": 3430,
+        "ok_count": 3,
         "error": null
       },
       {
-        "name": "Groq (openai/gpt-oss-120b)",
+        "name": "Groq (qwen/qwen3.8-27b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 4844,
-        "ok_count": 1,
+        "latency_ms": 4842,
+        "ok_count": 2,
         "error": null
       },
       {
@@ -37,17 +37,17 @@
         "error": null
       }
     ],
-    "items_cleaned": 5,
-    "geocoded_ok": 5,
+    "items_cleaned": 15,
+    "geocoded_ok": 15,
     "geocoder": "香港地政總署 ALS API"
   },
   "sources": [
     {
-      "name": "香港精選常駐場地（全港18區・農莊/魚排/BBQ/公園/商場/博物館）",
+      "name": "香港精選常駐場地（全港18區・Playhouse/親子餐廳/38間冒險樂園/農莊/魚排/BBQ/公園）",
       "type": "常駐多元基本盤 + 實景相片",
       "status": "ok",
-      "fetched": 82,
-      "message": "已收錄 82 個常駐場地"
+      "fetched": 147,
+      "message": "已收錄 147 個常駐場地"
     },
     {
       "name": "Sunday Kiss 親子好去處",
@@ -90,6 +90,20 @@
       "status": "ok",
       "fetched": 5,
       "message": "HTTP 200 OK（抓到 5 條候補）"
+    },
+    {
+      "name": "香港親子餐廳情報",
+      "type": "香港親子情報 RSS",
+      "status": "ok",
+      "fetched": 6,
+      "message": "HTTP 200 OK（抓到 6 條候補）"
+    },
+    {
+      "name": "香港 Playhouse 情報",
+      "type": "香港親子情報 RSS",
+      "status": "ok",
+      "fetched": 6,
+      "message": "HTTP 200 OK（抓到 6 條候補）"
     }
   ]
 }
