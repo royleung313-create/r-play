@@ -85,6 +85,39 @@ POLITICAL_KEYWORDS = [
     "抗戰", "解放軍", "軍營開放", "總體國家安全觀", "維穩", "統戰", "政府諮詢"
 ]
 
+# STRICT HARD NEWS / CRIME / ACCIDENT / MEDICAL / GOSSIP / NON-HK BLOCKLIST
+NON_ACTIVITY_KEYWORDS = [
+    # Crime, Police, Accidents, Court
+    "報警", "醉駕", "酒駕", "酒精測試", "超標", "被捕", "警方", "警員", "拘捕", "護送",
+    "法庭", "判囚", "判刑", "入獄", "控告", "起訴", "車禍", "撞車", "翻車", "高速公路",
+    "護欄", "主線車道", "墮樓", "自殺", "輕生", "火災", "火警", "三級火", "受傷", "送院",
+    "身亡", "死亡", "不治", "命案", "謀殺", "騙案", "詐騙", "電騙", "盜竊", "爆竊", "搶劫",
+    "毒品", "販毒", "非禮", "強姦", "走私", "通緝", "黑社會", "斬人", "襲擊", "打架",
+    "投訴", "爭議", "道歉", "結業", "執笠", "倒閉", "裁員", "欠薪", "罷工", "示威", "遊行",
+    "獨留", "虐兒", "家暴", "失蹤", "尋人",
+    # Medical / Health Scare / Celebrity Gossip
+    "確診", "急症室", "衛生署", "食安中心", "回收", "召回", "致癌", "中風", "癌症", "腫瘤",
+    "手術", "猝死", "離婚", "出軌", "緋聞", "去世", "離世", "病逝", "追悼", "喪禮",
+    "樓價", "股市", "恒指", "加息", "減息", "破產", "清盤",
+    # Non-Hong Kong Cities / Overseas Travel (Title check)
+    "南京", "北京", "上海", "廣州", "深圳", "珠海", "東莞", "佛山", "惠州", "中山",
+    "成都", "重慶", "杭州", "蘇州", "武漢", "西安", "廈門", "順德", "清遠", "內地", "大陸",
+    "台灣", "台北", "高雄", "台中", "台南", "日本", "東京", "大阪", "京都", "北海道",
+    "沖繩", "福岡", "名古屋", "韓國", "首爾", "釜山", "濟州", "泰國", "曼谷", "布吉",
+    "新加坡", "馬來西亞", "吉隆坡", "澳洲", "英國", "倫敦", "美國", "紐約", "歐洲",
+    "澳門", "橫琴", "長隆"
+]
+
+# MANDATORY TITLE POSITIVE GATE: Crawled titles MUST contain at least one play/activity/venue/promo keyword!
+ACTIVITY_TITLE_WHITELIST = [
+    "親子", "好去處", "工作坊", "DIY", "diy", "手作", "遊樂場", "Playroom", "playroom",
+    "彈床", "波波池", "農莊", "士多啤梨", "摘果", "BBQ", "bbq", "燒烤", "魚排", "釣魚",
+    "公園", "博物館", "展覽", "市集", "體驗日", "體驗館", "放電", "畫畫", "繪畫", "陶藝",
+    "烘焙", "烹飪", "買一送一", "免費玩", "免費入場", "門票", "樂園", "嘉年華", "打卡",
+    "主題展", "商場", "兒童", "小朋友", "小童", "繪本", "恐龍", "海洋公園", "迪士尼",
+    "滑梯", "露營", "野餐", "優惠", "換領", "工作坊", "劇場", "音樂會", "魔術"
+]
+
 BAD_IMAGE_PATTERNS = [
     "googleusercontent.com", "news.google.", "gstatic.com", "google.com/images",
     "favicon", "logo", "placeholder", "1x1", "pixel", "default-share", "spacer.gif"
@@ -118,7 +151,7 @@ TELEMETRY = {
     "ai_nodes": {
         "gemini": {"name": "Google AI Studio (Gemini 3)", "role": "輪替分流 #1", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
         "groq": {"name": "Groq (GPT-OSS / Qwen3.8)", "role": "輪替分流 #2", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
-        "cloudflare": {"name": "Cloudflare Workers AI", "role": "輪替分流 #3", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
+        "cloudflare": {"name": "Cloudflare Workers AI", "role": "終極後備 #3", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
     },
     "active_ai_provider": "規則備援模式（AI 暫未連通）",
     "fallback_triggered": False,
@@ -131,6 +164,16 @@ def make_id(prefix: str, seed: str) -> str:
 
 def is_political_content(text: str) -> bool:
     return bool(text) and any(kw in text for kw in POLITICAL_KEYWORDS)
+
+
+def is_non_activity_news(text: str) -> bool:
+    return bool(text) and any(kw in text for kw in NON_ACTIVITY_KEYWORDS)
+
+
+def is_title_likely_activity(title: str) -> bool:
+    if not title or is_political_content(title) or is_non_activity_news(title):
+        return False
+    return any(kw in title for kw in ACTIVITY_TITLE_WHITELIST)
 
 
 def is_valid_photo_url(url: Optional[str]) -> bool:
@@ -449,7 +492,7 @@ def fetch_generic_rss(rss_url: str, source_label: str, source_type: str, limit: 
 
     try:
         root = ET.fromstring(resp.content)
-        for entry in root.findall(".//item")[: limit * 2]:
+        for entry in root.findall(".//item")[: limit * 5]:
             title = (entry.findtext("title") or "").strip()
             link = (entry.findtext("link") or "").strip()
             desc_html = entry.findtext("description") or ""
@@ -464,6 +507,10 @@ def fetch_generic_rss(rss_url: str, source_label: str, source_type: str, limit: 
 
             if is_political_content(clean_title + " " + desc):
                 TELEMETRY["political_blocked"] += 1
+                continue
+
+            # Reject crime / breaking news / overseas articles & non-activity titles immediately!
+            if not is_title_likely_activity(clean_title) or is_non_activity_news(desc[:250]):
                 continue
 
             rss_img = None
@@ -510,7 +557,7 @@ def fetch_generic_rss(rss_url: str, source_label: str, source_type: str, limit: 
 
 
 def fetch_google_news_hk(query: str, source_label: str, limit: int = 7) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
-    clean_query = f"({query}) -憲法 -基本法 -國安 -選舉 -立法會 -區議會"
+    clean_query = f"({query}) -憲法 -基本法 -國安 -選舉 -立法會 -區議會 -報警 -醉駕 -被捕 -車禍 -深圳 -日本 -台灣"
     rss_url = f"https://news.google.com/rss/search?q={quote(clean_query)}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
     return fetch_generic_rss(rss_url, source_label, "香港親子情報 RSS", limit=limit)
 
@@ -522,7 +569,7 @@ BATCH_SYSTEM_PROMPT = f"""你是香港親子活動資訊編輯（R! Play 專用�
 你會收到一個包含多筆香港原始資訊嘅陣列（每筆有 idx）。請逐筆判斷是否為**香港真實可前往嘅純玩樂親子活動、工作坊、遊樂場、農莊、BBQ、魚排、商場優惠或展覽**。
 
 【嚴格規則】：
-1. 任何涉及政治、憲法、基本法、國家安全、政黨、議員、選舉、愛國教育、純時事新聞、育兒醫療文章、外國/深圳旅遊或已過期活動，一律設 "is_valid": false！
+1. 任何涉及政治、憲法、基本法、國家安全、政黨、議員、選舉、突發新聞、罪案、交通意外、醉駕、報警、火災、娛樂八卦、育兒醫療文章、內地/外國旅遊（南京/深圳/日本/台灣等非香港地點）或已過期活動，一律必須設 "is_valid": false！只有家長可以真正帶小朋友喺香港參加玩樂嘅活動、工作坊、場地或優惠先可以設為 true！
 2. `organizer` 必須填真正主辦機構或商場名（例如「香港紅十字會」「海港城」），**嚴禁填媒體名稱**（如經濟日報/HK01/Sunday Kiss/新假期），未知主辦則填 null。
 3. `venue_name` 必須填純場地/商場名稱（方便 Google Maps 精準搵評價）。
 4. 嚴禁虛構電話、WhatsApp、FB 或 IG，只有內文出現先填，否則填 null。
@@ -815,8 +862,8 @@ def call_cloudflare_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
         return None
 
     cf_models = [
-        "@cf/meta/llama-3.1-8b-instruct",
         "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "@cf/meta/llama-3.1-8b-instruct",
     ]
     last_err = None
 
@@ -949,14 +996,15 @@ def clean_batch_with_ai(batch: List[Tuple[int, Dict[str, Any], Dict[str, Any]]])
         })
     batch_prompt = json.dumps(payload_list, ensure_ascii=False)
 
-    # Round-Robin rotation order: rotates start provider each batch!
-    providers = [call_groq_batch, call_gemini_batch, call_cloudflare_batch]
-    offset = AI_RUNTIME["batch_counter"] % len(providers)
-    rotated = providers[offset:] + providers[:offset]
+    # Primary Round-Robin ONLY between high-accuracy models (Gemini 3.5 <-> Groq 120B/Qwen3.8)
+    # Cloudflare Workers AI serves strictly as Emergency Backup #3 if both primary models fail
+    primary = [call_gemini_batch, call_groq_batch]
+    offset = AI_RUNTIME["batch_counter"] % len(primary)
+    ordered = primary[offset:] + primary[:offset] + [call_cloudflare_batch]
     AI_RUNTIME["batch_counter"] += 1
 
     ai_results = None
-    for fn in rotated:
+    for fn in ordered:
         ai_results = fn(batch_prompt)
         if ai_results is not None:
             time.sleep(1.5)
@@ -970,11 +1018,7 @@ def clean_batch_with_ai(batch: List[Tuple[int, Dict[str, Any], Dict[str, Any]]])
                     mapped[int(item["idx"])] = item
                 except Exception:
                     pass
-    else:
-        for idx, cand, page_info in batch:
-            fb = rule_based_fallback_one(idx, cand, page_info)
-            if fb:
-                mapped[idx] = fb
+    # If all 3 AI providers fail, do NOT publish unverified raw news via rule fallback!
     return mapped
 
 
@@ -1036,8 +1080,16 @@ def main() -> None:
                 if is_political_content(f"{it.get('title', '')} {it.get('summary', '')}"):
                     TELEMETRY["political_blocked"] += 1
                     continue
-                # Refresh items that had generic fallback "詳見活動官網" address from earlier non-AI run
-                if "詳見活動官網" in str(it.get("address", "")):
+                # Auto-purge old junk/news/fallback entries from previous runs!
+                addr_str = str(it.get("address", ""))
+                title_str = str(it.get("title", ""))
+                summary_str = str(it.get("summary", ""))
+                if (
+                    "詳見活動官網" in addr_str
+                    or "詳見內文" in addr_str
+                    or is_non_activity_news(f"{title_str} {summary_str}")
+                    or not is_title_likely_activity(title_str)
+                ):
                     continue
                 prev_items[iid] = it
         except Exception:
@@ -1086,8 +1138,8 @@ def main() -> None:
 
     raw_candidates: List[Dict[str, Any]] = []
     fetch_jobs = [
-        lambda: fetch_generic_rss("https://www.sundaykiss.com/feed/", "Sunday Kiss 親子", "香港親子網媒 RSS", limit=7),
-        lambda: fetch_generic_rss("https://www.weekendhk.com/feed/", "新假期好去處", "香港生活網媒 RSS", limit=7),
+        lambda: fetch_generic_rss("https://www.sundaykiss.com/category/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/feed/", "Sunday Kiss 親子好去處", "香港親子網媒分類 RSS", limit=7),
+        lambda: fetch_generic_rss("https://www.weekendhk.com/category/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/feed/", "新假期香港好去處", "香港生活網媒分類 RSS", limit=7),
         lambda: fetch_google_news_hk("香港 親子 工作坊 OR DIY OR 烘焙 OR 畫畫", "香港親子工作坊情報", limit=7),
         lambda: fetch_google_news_hk("香港 親子 好去處 OR 室內遊樂場 OR 親子農莊", "香港親子好去處情報", limit=7),
         lambda: fetch_google_news_hk("香港 親子 優惠 OR 買一送一 OR 商場活動", "香港商場親子優惠", limit=6),
@@ -1140,8 +1192,15 @@ def main() -> None:
             if not cleaned or not cleaned.get("is_valid"):
                 continue
 
-            if is_political_content(f"{cleaned.get('title', '')} {cleaned.get('summary', '')}"):
+            ai_title = str(cleaned.get("title") or cand["raw_title"])
+            ai_summary = str(cleaned.get("summary") or "")
+            ai_addr = str(cleaned.get("address") or "")
+            if is_political_content(f"{ai_title} {ai_summary}"):
                 TELEMETRY["political_blocked"] += 1
+                continue
+            if is_non_activity_news(f"{ai_title} {ai_summary}") or not is_title_likely_activity(ai_title):
+                continue
+            if "詳見內文" in ai_addr or "詳見活動官網" in ai_addr:
                 continue
 
             end_date = cleaned.get("end_date")
