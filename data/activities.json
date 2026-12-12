@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-12T13:37:28+08:00",
+  "updated_at": "2026-12-12T13:49:29+08:00",
   "items": [
+    {
+      "id": "live-c7460f4b58",
+      "venue_name": "展城館",
+      "title": "中環展城館限定聖誕工作坊 DIY吉祥物",
+      "categories": [
+        "diy",
+        "exhibition"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費參與",
+      "district": "中西區",
+      "address": "中環愛丁堡廣場3號展城館",
+      "transport_tip": "港鐵中環站A出口",
+      "lat": 22.28264,
+      "lng": 114.16222,
+      "opening_hours": "每日限定時段",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "適合親子同行",
+      "is_limited": true,
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/link-post-37_2043571996b176c6a44394.jpg",
+      "summary": "展城館於12月推出「劃工仔陪你過聖誕」免費親子工作坊，讓小朋友親手DIY吉祥物聖誕裝飾，每日名額有限，萬勿錯過。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E5%B1%95%E5%9F%8E%E9%A4%A8%E9%99%90%E5%AE%9A%E8%81%96%E8%AA%95%E5%B7%A5%E4%BD%9C%E5%9D%8A-diy%E5%90%89%E7%A5%A5%E7%89%A9-%E6%AF%8F%E6%97%A5%E5%83%8510%E7%B5%84-%E9%99%84%E5%A0%B1%E5%90%8D%E6%96%B9-2463196/",
+      "contact": {
+        "organizer": "展城館",
+        "booking_url": null,
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
     {
       "id": "live-c6d2112519",
       "venue_name": "香港文物探知館",
@@ -39,41 +80,41 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
-      "id": "live-b31e497709",
-      "venue_name": "南京女子被獨留高速公路 翻越護欄闖主線車道後獲警",
-      "title": "南京女子被獨留高速公路 翻越護欄闖主線車道後獲警員護送",
+      "id": "live-bea9b3f8d3",
+      "venue_name": "香港賽馬會禁毒資訊天地",
+      "title": "金鐘無毒聖誕嘉年華 薑餅人曲奇/蠟燭台DIY",
       "categories": [
-        "deals",
-        "cooking"
+        "diy",
+        "exhibition"
       ],
       "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 120,
-      "price_text": "詳見報導內容",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
       "district": "中西區",
-      "address": "香港中西區（詳見內文）",
-      "transport_tip": null,
-      "lat": 22.28367,
-      "lng": 114.14506,
-      "opening_hours": "詳見內文介紹",
+      "address": "金鐘道99號香港賽馬會禁毒資訊天地",
+      "transport_tip": "港鐵金鐘站C1出口",
+      "lat": 22.27808,
+      "lng": 114.16416,
+      "opening_hours": "一連兩日聖誕檔期",
       "age_groups": [
         "3-6",
         "6+"
       ],
-      "age_text": "親子適合",
+      "age_text": "全齡適合",
       "is_limited": true,
       "start_date": "2026-12-12",
-      "end_date": "2027-01-11",
-      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2026/12/179704671372447181_20274572496b1cc1ba15a25.png",
-      "summary": "溧蕪高速南京段日前出現驚險一幕，一名女子被丈夫獨留高速公路後，翻越護欄走入主線車道來回穿梭，警員接報到場將她安全護送至南京高淳新區收費站。夫婦二人早前在車內激烈爭執，同將面臨相應交",
-      "source_name": "新假期好去處",
-      "source_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%8D%97%E4%BA%AC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-3560340/",
+      "end_date": "2026-12-31",
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/link-post-39_2173819306b18be372a90d.jpg",
+      "summary": "金鐘禁毒資訊天地舉辦無毒聖誕嘉年華，免費入場並設有薑餅人糖霜曲奇及聖誕蠟燭台DIY工作坊，讓小朋友歡度佳節。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E6%8A%97%E6%AF%92%E5%98%89%E5%B9%B4%E8%8F%AF%E4%B8%80%E9%80%A3%E5%85%A9%E6%97%A5%E9%87%91%E9%90%98%E7%99%BB%E5%A0%B4-%E8%96%91%E9%A4%85%E4%BA%BA%E8%A0%9F%E7%87%AD%E5%8F%B0diy%E5%85%8D%E8%B2%BB-2463537/",
       "contact": {
-        "organizer": null,
-        "booking_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%8D%97%E4%BA%AC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-3560340/",
+        "organizer": "香港賽馬會禁毒資訊天地",
+        "booking_url": null,
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -83,38 +124,121 @@
       "_missing_runs": 0
     },
     {
-      "id": "live-17306f9bc1",
-      "venue_name": "尖沙咀香港朗廷酒店職員聞酒氣報警　40多歲私家車",
-      "title": "尖沙咀香港朗廷酒店職員聞酒氣報警　40多歲私家車司機酒精測試超標逾三倍涉醉駕",
+      "id": "live-92effe100e",
+      "venue_name": "西九文化區藝術公園",
+      "title": "西九聖誕小鎮 巨型聖誕樹與海濱市集",
       "categories": [
-        "deals",
-        "cooking"
+        "exhibition",
+        "deals"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "油尖旺區",
+      "address": "西九文化區藝術公園海濱西草坪",
+      "transport_tip": "港鐵九龍站或柯士甸站步行前往",
+      "lat": 22.29972,
+      "lng": 114.15774,
+      "opening_hours": "全日開放（聖誕小鎮指定亮燈時間）",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": true,
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-05",
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/link-post-37_16185680666b13413d9a854.jpg",
+      "summary": "西九文化區化身夢幻海濱國度，設置12米巨型聖誕樹及海濱市集，配合光影主題之夜，是歡度冬日佳節的最佳親子好去處。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%A5%BF%E4%B9%9D%E8%AE%8A%E8%BA%AB%E5%A4%A2%E5%B9%BB%E6%B5%B7%E6%BF%B1%E5%9C%8B%E5%BA%A6-7%E5%A4%A7%E4%B8%BB%E9%A1%8C%E4%B9%8B%E5%A4%9C%E5%B7%A5%E4%BD%9C%E5%9D%8A%E5%B8%82%E9%9B%86%E6%8E%83-2462144/",
+      "contact": {
+        "organizer": "西九文化區",
+        "booking_url": "https://www.westk.hk/tc/event/westk-christmas-2026?utm_source=google&utm_medium=cpc&utm_campaign=hkics-speakers&gad_source=1&gad_campaignid=24599686243&gbraid=0AAAAACtz08BNbj6AIPi0gEqXNA8I6wWyW&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj4ZDRLCmdW1tkrl5ELZUclV2e0GhoTX4EDqcx4OXDkzPhpVXauqv0IaAvAgEALw_wcB#overview",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-7d7d2a8265",
+      "venue_name": "兩生花",
+      "title": "深水埗幼兒放電空間 $50玩足兩小時",
+      "categories": [
+        "playroom",
+        "diy"
       ],
       "indoor_outdoor": "indoor",
       "price_type": "paid",
-      "price_min": 120,
-      "price_text": "詳見報導內容",
-      "district": "中西區",
-      "address": "香港中西區（詳見內文）",
-      "transport_tip": null,
-      "lat": 22.29666,
-      "lng": 114.16962,
-      "opening_hours": "詳見內文介紹",
+      "price_min": 50,
+      "price_text": "HK$50 兩小時",
+      "district": "深水埗區",
+      "address": "深水埗（東華三院社會企業花店兩生花）",
+      "transport_tip": "港鐵深水埗站",
+      "lat": 22.38507,
+      "lng": 113.98002,
+      "opening_hours": "詳情向主辦查詢",
+      "age_groups": [
+        "0-2",
+        "3-6"
+      ],
+      "age_text": "6個月至3歲幼兒",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/og_19765177546b165df79d1e4.png",
+      "summary": "專為6個月至3歲幼兒而設的室內放電空間，提供適齡玩具及感官教材，只需$50即可玩兩小時，更不定期舉辦親子工作坊。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95-%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%B9%BC%E5%85%92%E6%94%BE%E9%9B%BB%E7%A9%BA%E9%96%93-2462904/",
+      "contact": {
+        "organizer": "東華三院兩生花",
+        "booking_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95-%E6%B7%B1%E6%B0%B4%E5%9F%97%E5%B9%BC%E5%85%92%E6%94%BE%E9%9B%BB%E7%A9%BA%E9%96%93-2462904/",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/Rinato.Eco.Floral/",
+        "instagram": "rinato.eco.floral"
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-6b54fc2854",
+      "venue_name": "荃灣沙咀道球場",
+      "title": "荃灣紅十字會嘉年華 手作工作坊/防災體驗",
+      "categories": [
+        "diy",
+        "exhibition"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "荃灣區",
+      "address": "荃灣沙咀道球場",
+      "transport_tip": "港鐵荃灣站步行約10分鐘",
+      "lat": 22.37202,
+      "lng": 114.11333,
+      "opening_hours": "12月期間指定日舉辦",
       "age_groups": [
         "3-6",
         "6+"
       ],
-      "age_text": "親子適合",
+      "age_text": "全齡適合",
       "is_limited": true,
-      "start_date": "2026-12-12",
-      "end_date": "2027-01-11",
-      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2026/12/179704574955228135_5352638526b1cbdf628fac.png",
-      "summary": "警方到場調查後，一名40多歲男司機的酒精測試結果超出標準逾三倍，其後被警方以懷疑醉駕拘捕並帶返警署。事件今早7時58分在尖沙咀香港朗廷酒店揭發，酒店職員因發現司機身上有酒氣而報警。",
-      "source_name": "新假期好去處",
-      "source_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%B0%96%E6%B2%99%E5%92%80-%E6%9C%97%E5%BB%B7%E9%85%92%E5%BA%97-%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95-3560336/",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/link-post-41_18211953296b18e82a2967d.jpg",
+      "summary": "慶祝香港紅十字青少年成立70周年，荃灣沙咀道球場舉辦大型嘉年華，設自然手作、防災體驗及兩棲動物觀察工作坊，節目豐富。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E7%B4%85%E5%8D%81%E5%AD%97%E6%9C%83%E5%98%89%E5%B9%B4%E8%8F%AF%E7%99%BB%E9%99%B8%E8%8D%83%E7%81%A3-%E5%81%A5%E5%BA%B7%E7%AF%A9%E6%9F%A5%E6%89%8B%E4%BD%9C%E5%B7%A5%E4%BD%9C%E5%9D%8A%E9%98%B2-2463591/",
       "contact": {
-        "organizer": null,
-        "booking_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%B0%96%E6%B2%99%E5%92%80-%E6%9C%97%E5%BB%B7%E9%85%92%E5%BA%97-%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95-3560336/",
+        "organizer": "香港紅十字會",
+        "booking_url": "https://airtable.com/appQ4jpm6BuLAdBOW/shr5PunMfP9eZhdbn",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -3321,6 +3445,46 @@
       "created_at": "2026-12-12"
     },
     {
+      "id": "live-fab8348dbd",
+      "venue_name": "香港故宮文化博物館",
+      "title": "中軸線奇兵原創桌上遊戲親子工作坊",
+      "categories": [
+        "diy",
+        "exhibition"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 100,
+      "price_text": "按博物館收費為準",
+      "district": "油尖旺區",
+      "address": "九龍西九文化區博物館道8號",
+      "transport_tip": "港鐵柯士甸站或九龍站步行前往",
+      "lat": 22.30157,
+      "lng": 114.1559,
+      "opening_hours": "按香港故宮文化博物館開放時間",
+      "age_groups": [
+        "6+"
+      ],
+      "age_text": "適合中小學生及家長",
+      "is_limited": true,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "香港故宮文化博物館舉辦教育項目及原創桌上遊戲親子工作坊，讓小朋友透過玩樂認識中國建築與歷史，機會難得。",
+      "source_name": "Hong Kong Palace Museum",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakhRWTF1cnNjbldPNjUzcmo3dkRCcTJGR0R1Zmc1TzBPM0V5Um9CR1pKWF9KUUwwajgtWVBnc21paWlpWmFMaUpDN0VzT21FN1lKTEhyWWFmakI5aUdoWGxxNE9pakF1Ukh4QUxYb2pzT0Y2U3lUNW9PdEZSLXY2b1hYamlUWlhUZ2t2NHg2dkEwaU02WFVWU3pMZ09SdW4wYmN6M3dhSDE0cFFtcEJIRV9TNGF1aEdfVlhWVktRWFVxbWNYQnhrQThBOVpkRmp2TWdxVE5jelV1SnNsVE92SnV0bkE?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
+      "contact": {
+        "organizer": "Hong Kong Palace Museum",
+        "booking_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakhRWTF1cnNjbldPNjUzcmo3dkRCcTJGR0R1Zmc1TzBPM0V5Um9CR1pKWF9KUUwwajgtWVBnc21paWlpWmFMaUpDN0VzT21FN1lKTEhyWWFmakI5aUdoWGxxNE9pakF1Ukh4QUxYb2pzT0Y2U3lUNW9PdEZSLXY2b1hYamlUWlhUZ2t2NHg2dkEwaU02WFVWU3pMZ09SdW4wYmN6M3dhSDE0cFFtcEJIRV9TNGF1aEdfVlhWVktRWFVxbWNYQnhrQThBOVpkRmp2TWdxVE5jelV1SnNsVE92SnV0bkE?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
       "id": "live-e799d432c1",
       "venue_name": "香港紅十字會",
       "title": "香港紅十字會十周年體驗日 免費玩VR展+$20工作坊+攤位遊戲",
@@ -3401,7 +3565,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-d6db3a4451",
@@ -3442,47 +3606,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
-    },
-    {
-      "id": "live-cede1f808f",
-      "venue_name": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨",
-      "title": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨",
-      "categories": [
-        "diy"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "免費入場",
-      "district": "油尖旺區",
-      "address": "香港油尖旺區（詳見內文）",
-      "transport_tip": null,
-      "lat": 22.49509,
-      "lng": 114.14253,
-      "opening_hours": "詳見內文介紹",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "親子適合",
-      "is_limited": true,
-      "start_date": "2026-12-12",
-      "end_date": "2027-01-11",
-      "image_url": null,
-      "summary": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨ U Lifestyle",
-      "source_name": "U Lifestyle",
-      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "contact": {
-        "organizer": null,
-        "booking_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-ccb73ee56a",
@@ -3566,7 +3690,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-be0eab86f5",
@@ -3607,41 +3731,42 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
-      "id": "live-6edb8c89da",
-      "venue_name": "香港四季Four the Season聖誕企劃",
-      "title": "香港四季Four the Season聖誕企劃：餐飲、親子故事工作坊與平安夜",
+      "id": "live-a68c5a4bf2",
+      "venue_name": "香港迪士尼樂園",
+      "title": "香港迪士尼樂園聖誕門票半價優惠",
       "categories": [
-        "diy"
+        "deals",
+        "park"
       ],
-      "indoor_outdoor": "indoor",
+      "indoor_outdoor": "both",
       "price_type": "paid",
-      "price_min": 120,
-      "price_text": "詳見報導內容",
-      "district": "油尖旺區",
-      "address": "香港油尖旺區（詳見內文）",
-      "transport_tip": null,
-      "lat": 22.28662,
-      "lng": 114.15665,
-      "opening_hours": "詳見內文介紹",
+      "price_min": 305,
+      "price_text": "人均低至$305",
+      "district": "離島區",
+      "address": "香港迪士尼樂園, 1 Penny's Bay, Lantau Island, Hong Kong",
+      "transport_tip": "港鐵機場快綫至機場站，轉乘巴士 99A 或 99B 前往",
+      "lat": 22.37147,
+      "lng": 113.99303,
+      "opening_hours": "09:00-22:00",
       "age_groups": [
         "3-6",
         "6+"
       ],
-      "age_text": "親子適合",
-      "is_limited": true,
-      "start_date": "2026-12-12",
-      "end_date": "2027-01-11",
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
       "image_url": null,
-      "summary": "香港四季Four the Season聖誕企劃：餐飲、親子故事工作坊與平安夜晚餐 輕旅行",
-      "source_name": "輕旅行",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tNjZUQXhmcGVDX0NYb3dpUVNMdFlZZ0Z1RmtVTDdadUd4X0ltbExrVkZ0ZHZPRmpKSExWek9kT045eGVDNnZkM25xaUtKZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "summary": "聖誕節期間，香港迪士尼樂園推出人均低至$305的門票半價優惠，讓全家一起享受童話世界的歡樂。",
+      "source_name": "shemom.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQ214VHM3Z3dDM0R3MDJBeGNKQXItMTFtWDg4c1I1UkNvdEVBMU9rcjM2U0ZxcTFOTlVwY3Z5LTY2b1F4Sml2SGVOUDVzdE1PY2JpQ2FUS2MzcTI4VXEzRUItcUNWOXBrWlo1VnVBOTNMWVFrX2hPY0luNEF5M28tejBROG9HX2JZY013Z0dCWFRVTktGWVFkU2c3bXJIUTcxY2lNOGZYVW1VRDZYalpsb0NxUV9GelJOekhaMmtlenJRYkQ4NXBfMFFfTGcwcXFxZ0FfTlY1aG1KdFVnbGVEeGpheVdBYWdNOE1oXzlucHJKdlYxY3h5bmNhZXlxdVF2Nlo0WDBYY0ZIeHc?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
       "contact": {
-        "organizer": null,
-        "booking_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tNjZUQXhmcGVDX0NYb3dpUVNMdFlZZ0Z1RmtVTDdadUd4X0ltbExrVkZ0ZHZPRmpKSExWek9kT045eGVDNnZkM25xaUtKZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
+        "organizer": "香港迪士尼樂園",
+        "booking_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQ214VHM3Z3dDM0R3MDJBeGNKQXItMTFtWDg4c1I1UkNvdEVBMU9rcjM2U0ZxcTFOTlVwY3Z5LTY2b1F4Sml2SGVOUDVzdE1PY2JpQ2FUS2MzcTI4VXEzRUItcUNWOXBrWlo1VnVBOTNMWVFrX2hPY0luNEF5M28tejBROG9HX2JZY013Z0dCWFRVTktGWVFkU2c3bXJIUTcxY2lNOGZYVW1VRDZYalpsb0NxUV9GelJOekhaMmtlenJRYkQ4NXBfMFFfTGcwcXFxZ0FfTlY1aG1KdFVnbGVEeGpheVdBYWdNOE1oXzlucHJKdlYxY3h5bmNhZXlxdVF2Nlo0WDBYY0ZIeHc?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
+        "phone": "2928 8888",
         "whatsapp": null,
         "facebook": null,
         "instagram": null
@@ -3689,40 +3814,41 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
-      "id": "live-264e89dccb",
-      "venue_name": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附",
-      "title": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附圖）",
+      "id": "live-33f3a3d51c",
+      "venue_name": "沙田馬場",
+      "title": "沙田馬場親子嘉年華：小馬合照、充氣城堡與手作坊",
       "categories": [
-        "playroom"
+        "playroom",
+        "art"
       ],
       "indoor_outdoor": "indoor",
       "price_type": "paid",
-      "price_min": 120,
-      "price_text": "詳見報導內容",
-      "district": "油尖旺區",
-      "address": "香港油尖旺區（詳見內文）",
-      "transport_tip": null,
-      "lat": 22.4953,
-      "lng": 114.04912,
-      "opening_hours": "詳見內文介紹",
+      "price_min": 50,
+      "price_text": "按現場及購票連結為準",
+      "district": "沙田區",
+      "address": "沙田馬場",
+      "transport_tip": "港鐵馬場站",
+      "lat": 22.40291,
+      "lng": 114.20725,
+      "opening_hours": "按主辦公佈為準",
       "age_groups": [
         "3-6",
         "6+"
       ],
-      "age_text": "親子適合",
+      "age_text": "適合3歲或以上小童",
       "is_limited": true,
-      "start_date": "2026-12-12",
-      "end_date": "2027-01-11",
+      "start_date": null,
+      "end_date": null,
       "image_url": null,
-      "summary": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附圖） www.info.gov.hk",
-      "source_name": "www.info.gov.hk",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "summary": "沙田馬場舉辦親子嘉年華活動，特設雪特蘭小馬現身合照、大型充氣城堡、多款攤位遊戲及手作工作坊，是週末一家大細好去處。",
+      "source_name": "香港經濟日報HKET",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOdFlXVm0tM3Y0dHRuZkR6WmMySjg5YzFxNW1qOHBab2FPUXJlWVdVOHNmcXVsSjlDeXphSDVXYjNNbk5BcFFlX3RJOVN6aDBER2l2d3M3U0lzZDlqOVRNdTN3U0tPMmhiNlVGcUhOYW9jLXQ3VHhmU0x5bi1HQXdKbDQwVW5pcVBpVzRXR052ZEJieUV6ejN1RjJXbUo2dDI5bUk3Z2RsXzlNemV3aFdRUXRzclM1RW9ZYzJmS19GUHVGQ2J4emxxSFQtd0pFRHVzeXQ3QUk4YXA1UHJpcDA2NmZFUnZTN0tXTlJ6R1hZMGN0U0Y2ZVhDbG9XeHo4T3VhUHFVdVQ5WUhhYUtNTGxRc3lkQXBZbjRSakZKVFEtb3lHUkx6OFFyQUVGQlJyQ1c0bGNEY25wOVNjbXM0TUFFeVpLZ2JteGgtWDNtUkJUS05mTGc0WGYzaW5fR2wzTmVCOGU0aFJsNFktOWxzQW8zS1JBbl9uUm9NaGhwTmQzTHhWN1h2a21YdHdrNE9oT0lYZ1RVcnVOeE1sZDFaNExWMmU0Wi1HeVRKcUFDbE1TQlRWLTdtMGlZenItWGZFbkxHQndSV0JvcXJMc0tqYTZUTWlSc3pZa1FTa2J5SEUwUUIwbVB3YXc0SUJfd0lVZ1ptRW1VWVd6U0VndXMxQTk2UC10M3lsMUZFTmFQU1pwaUNTdGVyeGpzWW42RU00aTQwR2NJNlBmU2tubm5mSENsLXlRVUtWZmVnRm9nYzhLRjBoZUl5M184R1JRRDF3RW85S0k0SmwzYm1RUEVWOFFSc3RxUWdaUUloeFRHdXhGaGlMZGhyaDJGNXQxTmZ0Zw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
       "contact": {
-        "organizer": null,
-        "booking_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "organizer": "香港賽馬會",
+        "booking_url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOdFlXVm0tM3Y0dHRuZkR6WmMySjg5YzFxNW1qOHBab2FPUXJlWVdVOHNmcXVsSjlDeXphSDVXYjNNbk5BcFFlX3RJOVN6aDBER2l2d3M3U0lzZDlqOVRNdTN3U0tPMmhiNlVGcUhOYW9jLXQ3VHhmU0x5bi1HQXdKbDQwVW5pcVBpVzRXR052ZEJieUV6ejN1RjJXbUo2dDI5bUk3Z2RsXzlNemV3aFdRUXRzclM1RW9ZYzJmS19GUHVGQ2J4emxxSFQtd0pFRHVzeXQ3QUk4YXA1UHJpcDA2NmZFUnZTN0tXTlJ6R1hZMGN0U0Y2ZVhDbG9XeHo4T3VhUHFVdVQ5WUhhYUtNTGxRc3lkQXBZbjRSakZKVFEtb3lHUkx6OFFyQUVGQlJyQ1c0bGNEY25wOVNjbXM0TUFFeVpLZ2JteGgtWDNtUkJUS05mTGc0WGYzaW5fR2wzTmVCOGU0aFJsNFktOWxzQW8zS1JBbl9uUm9NaGhwTmQzTHhWN1h2a21YdHdrNE9oT0lYZ1RVcnVOeE1sZDFaNExWMmU0Wi1HeVRKcUFDbE1TQlRWLTdtMGlZenItWGZFbkxHQndSV0JvcXJMc0tqYTZUTWlSc3pZa1FTa2J5SEUwUUIwbVB3YXc0SUJfd0lVZ1ptRW1VWVd6U0VndXMxQTk2UC10M3lsMUZFTmFQU1pwaUNTdGVyeGpzWW42RU00aTQwR2NJNlBmU2tubm5mSENsLXlRVUtWZmVnRm9nYzhLRjBoZUl5M184R1JRRDF3RW85S0k0SmwzYm1RUEVWOFFSc3RxUWdaUUloeFRHdXhGaGlMZGhyaDJGNXQxTmZ0Zw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
         "phone": null,
         "whatsapp": null,
         "facebook": null,

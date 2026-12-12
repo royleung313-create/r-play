@@ -1,14 +1,14 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-12 13:37:28 HKT",
+  "last_run_hkt": "2026-12-12 13:49:29 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 138.8,
-  "dead_links_removed": 7,
+  "duration_sec": 170.9,
+  "dead_links_removed": 9,
   "expired_removed_backend": 1,
-  "political_blocked": 2,
-  "photos_resolved": 12,
+  "political_blocked": 0,
+  "photos_resolved": 10,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-120b) + Cloudflare AI (llama-3.1-8b-instruct)",
+    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-20b)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
@@ -16,29 +16,29 @@
         "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 2737,
-        "ok_count": 1,
+        "latency_ms": 1796,
+        "ok_count": 3,
         "error": null
       },
       {
-        "name": "Groq (openai/gpt-oss-120b)",
+        "name": "Groq (openai/gpt-oss-20b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 4015,
+        "latency_ms": 3132,
         "ok_count": 2,
         "error": null
       },
       {
-        "name": "Cloudflare AI (llama-3.1-8b-instruct)",
-        "role": "輪替分流 #3",
-        "status": "ok",
-        "latency_ms": 751,
-        "ok_count": 1,
+        "name": "Cloudflare Workers AI",
+        "role": "終極後備 #3",
+        "status": "standby",
+        "latency_ms": null,
+        "ok_count": 0,
         "error": null
       }
     ],
-    "items_cleaned": 5,
-    "geocoded_ok": 5,
+    "items_cleaned": 8,
+    "geocoded_ok": 8,
     "geocoder": "香港地政總署 ALS API"
   },
   "sources": [
@@ -50,18 +50,18 @@
       "message": "已收錄 82 個常駐場地"
     },
     {
-      "name": "Sunday Kiss 親子",
-      "type": "香港親子網媒 RSS",
+      "name": "Sunday Kiss 親子好去處",
+      "type": "香港親子網媒分類 RSS",
       "status": "ok",
-      "fetched": 7,
-      "message": "HTTP 200 OK（抓到 7 條候補）"
+      "fetched": 5,
+      "message": "HTTP 200 OK（抓到 5 條候補）"
     },
     {
-      "name": "新假期好去處",
-      "type": "香港生活網媒 RSS",
+      "name": "新假期香港好去處",
+      "type": "香港生活網媒分類 RSS",
       "status": "ok",
-      "fetched": 7,
-      "message": "HTTP 200 OK（抓到 7 條候補）"
+      "fetched": 5,
+      "message": "HTTP 200 OK（抓到 5 條候補）"
     },
     {
       "name": "香港親子工作坊情報",
