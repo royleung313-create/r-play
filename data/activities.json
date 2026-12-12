@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:10:53+08:00",
+  "updated_at": "2026-12-12T13:37:28+08:00",
   "items": [
     {
       "id": "live-c6d2112519",
@@ -33,6 +33,88 @@
       "contact": {
         "organizer": "香港文物探知館",
         "booking_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E6%96%87%E7%89%A9%E6%8E%A2%E7%9F%A5%E9%A4%A8%E6%81%90%E9%BE%8D%E5%8C%96%E7%9F%B3%E5%B1%95-%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B0%88%E5%AE%B6%E6%95%99%E6%95%B4%E5%B0%8F%E6%81%90%E9%BE%8D-%E8%81%96%E8%AA%95-2464617/",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-b31e497709",
+      "venue_name": "南京女子被獨留高速公路 翻越護欄闖主線車道後獲警",
+      "title": "南京女子被獨留高速公路 翻越護欄闖主線車道後獲警員護送",
+      "categories": [
+        "deals",
+        "cooking"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 120,
+      "price_text": "詳見報導內容",
+      "district": "中西區",
+      "address": "香港中西區（詳見內文）",
+      "transport_tip": null,
+      "lat": 22.28367,
+      "lng": 114.14506,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "親子適合",
+      "is_limited": true,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2026/12/179704671372447181_20274572496b1cc1ba15a25.png",
+      "summary": "溧蕪高速南京段日前出現驚險一幕，一名女子被丈夫獨留高速公路後，翻越護欄走入主線車道來回穿梭，警員接報到場將她安全護送至南京高淳新區收費站。夫婦二人早前在車內激烈爭執，同將面臨相應交",
+      "source_name": "新假期好去處",
+      "source_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%8D%97%E4%BA%AC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-3560340/",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%8D%97%E4%BA%AC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF-%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-3560340/",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-17306f9bc1",
+      "venue_name": "尖沙咀香港朗廷酒店職員聞酒氣報警　40多歲私家車",
+      "title": "尖沙咀香港朗廷酒店職員聞酒氣報警　40多歲私家車司機酒精測試超標逾三倍涉醉駕",
+      "categories": [
+        "deals",
+        "cooking"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 120,
+      "price_text": "詳見報導內容",
+      "district": "中西區",
+      "address": "香港中西區（詳見內文）",
+      "transport_tip": null,
+      "lat": 22.29666,
+      "lng": 114.16962,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "親子適合",
+      "is_limited": true,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2026/12/179704574955228135_5352638526b1cbdf628fac.png",
+      "summary": "警方到場調查後，一名40多歲男司機的酒精測試結果超出標準逾三倍，其後被警方以懷疑醉駕拘捕並帶返警署。事件今早7時58分在尖沙咀香港朗廷酒店揭發，酒店職員因發現司機身上有酒氣而報警。",
+      "source_name": "新假期好去處",
+      "source_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%B0%96%E6%B2%99%E5%92%80-%E6%9C%97%E5%BB%B7%E9%85%92%E5%BA%97-%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95-3560336/",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://www.weekendhk.com/%E7%9F%9A%E7%9B%AE%E8%A9%B1%E9%A1%8C/%E5%B0%96%E6%B2%99%E5%92%80-%E6%9C%97%E5%BB%B7%E9%85%92%E5%BA%97-%E9%86%89%E9%A7%95%E8%A2%AB%E6%8D%95-3560336/",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -3363,6 +3445,46 @@
       "_missing_runs": 0
     },
     {
+      "id": "live-cede1f808f",
+      "venue_name": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨",
+      "title": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨",
+      "categories": [
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區（詳見內文）",
+      "transport_tip": null,
+      "lat": 22.49509,
+      "lng": 114.14253,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "親子適合",
+      "is_limited": true,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "image_url": null,
+      "summary": "週末親子樂🧘‍♀️免費參加親子瑜伽工作坊✨ U Lifestyle",
+      "source_name": "U Lifestyle",
+      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
       "id": "live-ccb73ee56a",
       "venue_name": "100FUN",
       "title": "100FUN樂滿紛激抵$7套票 1大1小玩10,000呎香港主題室內兒童遊樂場｜室內遊樂場",
@@ -3444,7 +3566,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-be0eab86f5",
@@ -3488,6 +3610,46 @@
       "_missing_runs": 0
     },
     {
+      "id": "live-6edb8c89da",
+      "venue_name": "香港四季Four the Season聖誕企劃",
+      "title": "香港四季Four the Season聖誕企劃：餐飲、親子故事工作坊與平安夜",
+      "categories": [
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 120,
+      "price_text": "詳見報導內容",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區（詳見內文）",
+      "transport_tip": null,
+      "lat": 22.28662,
+      "lng": 114.15665,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "親子適合",
+      "is_limited": true,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "image_url": null,
+      "summary": "香港四季Four the Season聖誕企劃：餐飲、親子故事工作坊與平安夜晚餐 輕旅行",
+      "source_name": "輕旅行",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tNjZUQXhmcGVDX0NYb3dpUVNMdFlZZ0Z1RmtVTDdadUd4X0ltbExrVkZ0ZHZPRmpKSExWek9kT045eGVDNnZkM25xaUtKZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tNjZUQXhmcGVDX0NYb3dpUVNMdFlZZ0Z1RmtVTDdadUd4X0ltbExrVkZ0ZHZPRmpKSExWek9kT045eGVDNnZkM25xaUtKZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
       "id": "live-3e56be5f1c",
       "venue_name": "麵包市集",
       "title": "2026聖誕麵包市集：50+人氣烘焙名店限定甜點",
@@ -3521,6 +3683,46 @@
       "contact": {
         "organizer": "麵包市集主辦方",
         "booking_url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPdGhZaG5xb2ZyMWZvQ242Y09ucWZFeGxnRUdHZ3A1dkRiUE5WM0s1MzQyYXJDOTlqWVB2TTBTSWlpRXBlMGI4MFZkdm4yand0T2pNN09HckcwNkIzc1RBdWZFRW1sMDNROF8ySzlqUTNZM2IwbUVNYXJNRXMySDhYUURaYm9IZGdnWTBKVVZVUVNjaE5IODN4N0pQcHJEczhHWndOWUtkLXlVLXVfSWpiUFl5Rk9zN0VNaVpzNHFZcndBeEo4S1kybGsyeTRxR1VWQUU5LUxsUnhnc1lRYjM0UFlyMm9XSU1yWHR3a0xKOEhBbzNzRVJELUVDUGhOZl81UzJaNm5EdS0yUVBBcWR4QmprTkZSWHltNmctRFdjWl9CcjRSdXlPbEtvTGJhMG9IdjRTSXc2R2hYZTY3SklaNWVrMjZuVEtvZ0UwdzV5WFZmVzMxWUdzeTNVOEtjamEwbXhCMUw2bEZxRWx5UHpNQ0FySWRmYmpkUkJSUTl0bUh3MnpCdW5kRENPMWdYT0FiMHNHN0RHMUJiaTgyUEc4MDVrM19TTW92YWt2TThyR2NxZFNvVDFDQ3YwWl9MZzJCMFVZajVFR2pfSHhtbldvakRCNi1SWkpNejlfaVRFd3RsalVNeXRxTlRjN1ppTTVSb2hlOHcyUVZPTlEtRFRJZlM2VzBxaHpPU2ZOalIxRDRkYmZNVHlvaXNMZ0xNUE8xTlJHcDFJM2ExSUFhTjRrX1cyNWFSWlVPVVNQZlNyNV81cE8zXzRUcTdUa19jQ2ItTG43a0haZlc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-264e89dccb",
+      "venue_name": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附",
+      "title": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附圖）",
+      "categories": [
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 120,
+      "price_text": "詳見報導內容",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區（詳見內文）",
+      "transport_tip": null,
+      "lat": 22.4953,
+      "lng": 114.04912,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "親子適合",
+      "is_limited": true,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "image_url": null,
+      "summary": "「夏日光影奇幻之旅」親子攜手探索奇妙光影世界（附圖） www.info.gov.hk",
+      "source_name": "www.info.gov.hk",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
         "phone": null,
         "whatsapp": null,
         "facebook": null,

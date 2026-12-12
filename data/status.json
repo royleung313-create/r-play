@@ -1,30 +1,30 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-12 13:10:53 HKT",
+  "last_run_hkt": "2026-12-12 13:37:28 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 210.2,
+  "duration_sec": 138.8,
   "dead_links_removed": 7,
-  "expired_removed_backend": 0,
-  "political_blocked": 1,
-  "photos_resolved": 89,
+  "expired_removed_backend": 1,
+  "political_blocked": 2,
+  "photos_resolved": 12,
   "ai_pipeline": {
-    "active_provider": "Groq (qwen/qwen3.8-27b) + Cloudflare AI (llama-3.1-8b-instruct)",
+    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-120b) + Cloudflare AI (llama-3.1-8b-instruct)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio (Gemini 3)",
+        "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
-        "status": "warn",
-        "latency_ms": null,
-        "ok_count": 0,
-        "error": "gemini-3.5-flash-lite 403：此 Google 專案未開放免費額度（已自動交由 Groq / CF 處理）"
+        "status": "ok",
+        "latency_ms": 2737,
+        "ok_count": 1,
+        "error": null
       },
       {
-        "name": "Groq (qwen/qwen3.8-27b)",
+        "name": "Groq (openai/gpt-oss-120b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 3193,
+        "latency_ms": 4015,
         "ok_count": 2,
         "error": null
       },
@@ -32,13 +32,13 @@
         "name": "Cloudflare AI (llama-3.1-8b-instruct)",
         "role": "輪替分流 #3",
         "status": "ok",
-        "latency_ms": 2566,
-        "ok_count": 3,
+        "latency_ms": 751,
+        "ok_count": 1,
         "error": null
       }
     ],
-    "items_cleaned": 8,
-    "geocoded_ok": 7,
+    "items_cleaned": 5,
+    "geocoded_ok": 5,
     "geocoder": "香港地政總署 ALS API"
   },
   "sources": [
