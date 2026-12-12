@@ -482,6 +482,22 @@
     return `./assets/covers/${firstCat}_${variant}.svg`;
   }
 
+
+  // Frontend real-time photo quality guard: instantly swaps tiny icons (e.g. close.png ✕) or distorted strips to SVG cover
+  window.__rplayGuardImg = function (imgEl, fallbackSrc) {
+    if (!imgEl || !fallbackSrc) return;
+    const src = imgEl.currentSrc || imgEl.src || '';
+    if (!/^https?:\/\//i.test(src)) return;
+    const w = imgEl.naturalWidth || 0;
+    const h = imgEl.naturalHeight || 0;
+    const ratio = h > 0 ? w / h : 0;
+    if (w < 220 || h < 140 || ratio > 3.6 || ratio < 0.35) {
+      imgEl.onload = null;
+      imgEl.onerror = null;
+      imgEl.src = fallbackSrc;
+    }
+  };
+
   function getSafeImageUrl(item) {
     const fallback = getFallbackCover(item);
     const raw = item.image_url;
@@ -706,6 +722,7 @@
             class="card-thumb"
             loading="lazy"
             referrerpolicy="no-referrer"
+            onload="window.__rplayGuardImg(this,'${fallbackSrc}');"
             onerror="this.onerror=null;this.src='${fallbackSrc}';"
           />
           ${buildLimitedBadge(item)}
@@ -1006,7 +1023,8 @@
           alt="${escapeHtml(item.title)}"
           class="map-preview-img"
           referrerpolicy="no-referrer"
-          onerror="this.onerror=null;this.src='${fallbackSrc}';"
+          onload="window.__rplayGuardImg(this,'${fallbackSrc}');"
+            onerror="this.onerror=null;this.src='${fallbackSrc}';"
         />
         <div class="map-preview-info">
           <div class="map-preview-title-row">
@@ -1254,7 +1272,8 @@
         alt="${escapeHtml(item.title)}"
         class="detail-hero"
         referrerpolicy="no-referrer"
-        onerror="this.onerror=null;this.src='${fallbackSrc}';"
+        onload="window.__rplayGuardImg(this,'${fallbackSrc}');"
+            onerror="this.onerror=null;this.src='${fallbackSrc}';"
       />
       <div class="detail-inner">
         <div class="card-badges" style="margin-bottom:8px;">

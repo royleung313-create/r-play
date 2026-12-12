@@ -20,6 +20,7 @@ import html
 import json
 import os
 import re
+import struct
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -123,7 +124,12 @@ BAD_IMAGE_PATTERNS = [
     "googleusercontent.com", "news.google.", "gstatic.com", "google.com/images",
     "favicon", "logo", "placeholder", "1x1", "pixel", "default-share", "spacer.gif",
     ".svg", "blank", "transparent", "avatar", "spinner", "loading", "icon-", "/icons/",
-    "qrcode", "qr-code", "wechat", "no-image", "no_image", "default.jpg", "default.png"
+    "/icon/", "icon_", "_icon", "-icon", "qrcode", "qr-code", "wechat", "no-image",
+    "no_image", "default.jpg", "default.png", "close.", "close-", "close_", "_close",
+    "-close", "cross.", "cross-", "cancel.", "dismiss", "xmark", "x-mark", "menu.",
+    "menu-", "burger", "hamburger", "arrow", "chevron", "caret", "sprite", "btn-",
+    "btn_", "-btn", "_btn", "button", "search.", "nav-", "header-", "footer-",
+    "white-", "-white", "popup-close", "modal-close"
 ]
 
 BAD_WIKI_TITLE_KEYWORDS = (
@@ -175,6 +181,7 @@ TELEMETRY = {
     "political_blocked": 0,
     "geocoded_als": 0,
     "photos_resolved": 0,
+    "photos_borrowed": 0,
     "ai_nodes": {
         "gemini": {"name": "Google AI Studio (Gemini 3)", "role": "輪替分流 #1", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
         "groq": {"name": "Groq (GPT-OSS / Qwen3.8)", "role": "輪替分流 #2", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
@@ -253,22 +260,124 @@ def is_valid_photo_url(url: Optional[str]) -> bool:
     return True
 
 
-def verify_image_asset(url: Optional[str]) -> bool:
-    """Verify remote image is a genuine photo (real image MIME and >= 8KB to block blank/white stubs)."""
+def parse_image_meta(data: bytes) -> Optional[Tuple[int, int, bool]]:
+    """
+    Pure-Python image header parser (zero external dependencies).
+    Returns (width, height, is_alpha_png) for PNG, JPEG, WEBP, GIF, or None if unreadable.
+    """
+    if not data or len(data) < 24:
+        return None
+
+    # PNG: 8-byte signature + IHDR chunk (width, height, bit_depth, color_type)
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR":
+        w, h = struct.unpack(">II", data[16:24])
+        color_type = data[25] if len(data) > 25 else 2
+        has_alpha = (color_type in (4, 6)) or (b"tRNS" in data[:1024])
+        return int(w), int(h), bool(has_alpha)
+
+    # GIF: GIF87a / GIF89a
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        w, h = struct.unpack("<HH", data[6:10])
+        return int(w), int(h), False
+
+    # WEBP: RIFF....WEBP (VP8X / VP8L / VP8 )
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP" and len(data) >= 30:
+        chunk_type = data[12:16]
+        if chunk_type == b"VP8X" and len(data) >= 30:
+            w = 1 + int.from_bytes(data[24:27], "little")
+            h = 1 + int.from_bytes(data[27:30], "little")
+            return w, h, False
+        if chunk_type == b"VP8L" and len(data) >= 25:
+            bits = struct.unpack("<I", data[21:25])[0]
+            w = (bits & 0x3FFF) + 1
+            h = ((bits >> 14) & 0x3FFF) + 1
+            return w, h, False
+        if chunk_type == b"VP8 " and len(data) >= 30 and data[23:26] == b"\x9d\x01\x2a":
+            w = struct.unpack("<H", data[26:28])[0] & 0x3FFF
+            h = struct.unpack("<H", data[28:30])[0] & 0x3FFF
+            return w, h, False
+
+    # JPEG: scan SOF markers for true pixel dimensions
+    if data[:2] == b"\xff\xd8":
+        idx = 2
+        n = len(data)
+        while idx + 4 < n:
+            if data[idx] != 0xFF:
+                idx += 1
+                continue
+            while idx < n and data[idx] == 0xFF:
+                idx += 1
+            if idx >= n:
+                break
+            marker = data[idx]
+            idx += 1
+            if marker in (0xD8, 0xD9, 0x01) or (0xD0 <= marker <= 0xD7):
+                continue
+            if idx + 2 > n:
+                break
+            seg_len = struct.unpack(">H", data[idx : idx + 2])[0]
+            if seg_len < 2:
+                break
+            if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                if idx + 7 <= n:
+                    h, w = struct.unpack(">HH", data[idx + 3 : idx + 7])
+                    return int(w), int(h), False
+                break
+            idx += seg_len
+
+    return None
+
+
+def verify_image_asset(url: Optional[str], allow_alpha_png: bool = True) -> bool:
+    """
+    Verify remote image is a genuine venue/activity photo:
+    - Real image MIME (not SVG/icon)
+    - Size >= 8KB (blocks 1x1 / blank stubs)
+    - Real pixel dimensions >= 320x180 & sane photo aspect ratio (0.45..3.2)
+    - Blocks transparent PNG logos/buttons when allow_alpha_png=False (or tiny alpha PNGs < 28KB)
+    """
     if not is_valid_photo_url(url):
         return False
     try:
-        r = SESSION.head(url, timeout=6, allow_redirects=True)
-        if r.status_code in (405, 403):
-            r = SESSION.get(url, timeout=7, stream=True, allow_redirects=True)
+        r = SESSION.get(url, timeout=7, stream=True, allow_redirects=True)
         if r.status_code >= 400:
             return False
         ctype = (r.headers.get("Content-Type") or "").lower()
         if not ctype.startswith("image/") or "svg" in ctype or "icon" in ctype:
             return False
-        clen = r.headers.get("Content-Length")
-        if clen and clen.isdigit() and int(clen) < 8000:
+        clen_hdr = r.headers.get("Content-Length")
+        clen = int(clen_hdr) if (clen_hdr and clen_hdr.isdigit()) else None
+        if clen is not None and clen < 8000:
             return False
+
+        # Read up to 64KB to parse real pixel dimensions & PNG alpha status cleanly
+        buf = bytearray()
+        for chunk in r.iter_content(chunk_size=8192):
+            if not chunk:
+                break
+            buf.extend(chunk)
+            if len(buf) >= 65536:
+                break
+        r.close()
+
+        if len(buf) < 4096:
+            return False
+
+        meta = parse_image_meta(bytes(buf))
+        if meta is not None:
+            w, h, is_alpha_png = meta
+            if w < 320 or h < 180:
+                return False
+            ratio = w / max(h, 1)
+            if ratio < 0.45 or ratio > 3.2:
+                return False
+            if is_alpha_png:
+                if not allow_alpha_png:
+                    return False
+                if clen is not None and clen < 28000:
+                    return False
+                if clen is None and len(buf) < 28000:
+                    return False
         return True
     except Exception:
         return False
@@ -549,15 +658,48 @@ def inspect_activity_page(url: str, timeout: int = 10) -> Dict[str, Any]:
         tag = soup.find("meta", attrs={meta_key: meta_val})
         if tag and tag.get("content"):
             img = urljoin(resp.url, tag["content"].strip())
-            if verify_image_asset(img):
+            if verify_image_asset(img, allow_alpha_png=is_news_page):
                 info["image_url"] = img
                 TELEMETRY["photos_resolved"] += 1
                 break
 
     if not info["image_url"]:
-        for img_tag in soup.find_all("img", src=True)[:15]:
-            src = urljoin(resp.url, img_tag["src"].strip())
-            if is_valid_photo_url(src) and any(ext in src.lower() for ext in (".jpg", ".jpeg", ".webp", ".png")):
+        # Only hunt for fallback photos inside real content area (exclude header/nav/footer/modals/UI chrome!)
+        img_root = soup.find("article") or soup.find("main") or soup.body or soup
+        ui_skip_words = ("logo", "icon", "close", "cross", "cancel", "menu", "nav", "btn", "button", "arrow", "qr", "avatar", "badge", "popup", "modal", "footer", "header")
+        checked_fallback_imgs = 0
+        for img_tag in img_root.find_all("img"):
+            if checked_fallback_imgs >= 4:
+                break
+            # Skip any image sitting inside nav/header/footer/aside/button
+            if img_tag.find_parent(["header", "nav", "footer", "aside", "button"]):
+                continue
+            attr_blob = " ".join([
+                str(img_tag.get("alt") or ""),
+                str(img_tag.get("id") or ""),
+                " ".join(img_tag.get("class") or []) if isinstance(img_tag.get("class"), list) else str(img_tag.get("class") or ""),
+            ]).lower()
+            if any(w in attr_blob for w in ui_skip_words):
+                continue
+            # Check explicit tiny HTML dimensions before making any network call
+            try:
+                w_attr = int(re.sub(r"[^0-9]", "", str(img_tag.get("width") or "")) or 0)
+                h_attr = int(re.sub(r"[^0-9]", "", str(img_tag.get("height") or "")) or 0)
+                if (w_attr and w_attr < 260) or (h_attr and h_attr < 150):
+                    continue
+            except Exception:
+                pass
+            raw_src = (img_tag.get("data-src") or img_tag.get("src") or "").strip()
+            if not raw_src or raw_src.startswith("data:"):
+                continue
+            src = urljoin(resp.url, raw_src)
+            if not is_valid_photo_url(src):
+                continue
+            if not any(ext in src.lower() for ext in (".jpg", ".jpeg", ".webp", ".png")):
+                continue
+            checked_fallback_imgs += 1
+            # Strictly require verified real photo dimensions & reject transparent PNG logos!
+            if verify_image_asset(src, allow_alpha_png=False):
                 info["image_url"] = src
                 TELEMETRY["photos_resolved"] += 1
                 break
@@ -1308,7 +1450,7 @@ def main() -> None:
     final_items: Dict[str, Dict[str, Any]] = {}
     closure_alerts: List[Dict[str, Any]] = []
     evergreen_ok = 0
-    cache_migrated = (photo_cache.get("_schema_v") == "2")
+    cache_migrated = (photo_cache.get("_schema_v") == "3")
 
     if EVERGREEN_FILE.exists():
         evergreen_list = json.loads(EVERGREEN_FILE.read_text(encoding="utf-8"))
@@ -1330,7 +1472,7 @@ def main() -> None:
             if cached_img and (
                 not is_valid_photo_url(cached_img)
                 or (not has_wiki and "wikimedia.org" in str(cached_img).lower())
-                or (not cache_migrated and not verify_image_asset(cached_img))
+                or (not cache_migrated and not verify_image_asset(cached_img, allow_alpha_png=("wikimedia.org" in str(cached_img).lower())))
             ):
                 photo_cache.pop(v["id"], None)
                 cached_img = None
@@ -1365,7 +1507,7 @@ def main() -> None:
             final_items[v["id"]] = v
             evergreen_ok += 1
 
-    photo_cache["_schema_v"] = "2"
+    photo_cache["_schema_v"] = "3"
 
     # 2) Crawl live diversified HK sources
     source_reports: List[Dict[str, Any]] = [
@@ -1454,9 +1596,16 @@ def main() -> None:
         if item_id in prev_items:
             existing = prev_items[item_id]
             if not (existing.get("end_date") and existing["end_date"] < TODAY_STR):
-                if not _is_media_duplicate(existing, final_items):
+                dup_eg = _is_media_duplicate(existing, final_items)
+                if not dup_eg:
                     existing["_missing_runs"] = 0
                     final_items[item_id] = existing
+                elif str(dup_eg).startswith("eg-") and not final_items[dup_eg].get("is_jumpin_gym") and not is_valid_photo_url(final_items[dup_eg].get("image_url")):
+                    ex_img = existing.get("image_url")
+                    if is_valid_photo_url(ex_img) and verify_image_asset(ex_img, allow_alpha_png=True):
+                        final_items[dup_eg]["image_url"] = ex_img
+                        photo_cache[dup_eg] = ex_img
+                        TELEMETRY["photos_borrowed"] += 1
                 continue
 
         page_info = inspect_activity_page(cand["raw_url"])
@@ -1519,10 +1668,10 @@ def main() -> None:
             verified_contact = validate_and_clean_contact(contact_raw, scraped_links=page_info)
 
             img_url = None
-            for candidate_img in (page_info.get("image_url"), cand.get("rss_image")):
-                if is_valid_photo_url(candidate_img):
-                    img_url = candidate_img
-                    break
+            if is_valid_photo_url(page_info.get("image_url")):
+                img_url = page_info["image_url"]
+            elif is_valid_photo_url(cand.get("rss_image")) and verify_image_asset(cand.get("rss_image"), allow_alpha_png=True):
+                img_url = cand["rss_image"]
 
             p_text = str(cleaned.get("price_text") or "詳見報導內容")
             p_type, p_min = sanitize_price_fields(cleaned.get("price_type"), cleaned.get("price_min"), p_text)
@@ -1558,13 +1707,19 @@ def main() -> None:
                 "_missing_runs": 0,
             }
 
-            # Cross-media deduplication: avoid duplicating evergreen venues or identical multi-media event reports
+            # Cross-media deduplication + Automatic Photo Borrowing for photo-less evergreen venues!
             dup_id = _is_media_duplicate(new_entry, final_items)
             if dup_id:
                 ex = final_items[dup_id]
-                # Keep evergreen untouched; if both are live, keep whichever has a real photo / richer summary
-                if str(dup_id).startswith("live-") and not is_valid_photo_url(ex.get("image_url")) and is_valid_photo_url(new_entry.get("image_url")):
-                    final_items[dup_id] = new_entry
+                cand_photo = new_entry.get("image_url")
+                if not is_valid_photo_url(ex.get("image_url")) and is_valid_photo_url(cand_photo):
+                    if str(dup_id).startswith("eg-") and not ex.get("is_jumpin_gym"):
+                        if verify_image_asset(cand_photo, allow_alpha_png=True):
+                            ex["image_url"] = cand_photo
+                            photo_cache[dup_id] = cand_photo
+                            TELEMETRY["photos_borrowed"] += 1
+                    elif str(dup_id).startswith("live-"):
+                        final_items[dup_id] = new_entry
                 continue
 
             final_items[item_id] = new_entry
@@ -1583,8 +1738,15 @@ def main() -> None:
 
         is_permanent = (pit.get("is_limited") is False) or bool(pit.get("permanent_settled"))
         if is_permanent:
-            # Skip if already matched to a newly curated evergreen venue
-            if _is_media_duplicate(pit, final_items):
+            # Skip if already matched to a newly curated evergreen venue (but borrow its real photo if needed!)
+            dup_perm = _is_media_duplicate(pit, final_items)
+            if dup_perm:
+                if str(dup_perm).startswith("eg-") and not final_items[dup_perm].get("is_jumpin_gym") and not is_valid_photo_url(final_items[dup_perm].get("image_url")):
+                    p_img = pit.get("image_url")
+                    if is_valid_photo_url(p_img) and verify_image_asset(p_img, allow_alpha_png=True):
+                        final_items[dup_perm]["image_url"] = p_img
+                        photo_cache[dup_perm] = p_img
+                        TELEMETRY["photos_borrowed"] += 1
                 continue
             pit["permanent_settled"] = True
             final_items[pid] = pit
@@ -1645,6 +1807,7 @@ def main() -> None:
         "expired_removed_backend": TELEMETRY["expired_removed"],
         "political_blocked": TELEMETRY["political_blocked"],
         "photos_resolved": TELEMETRY["photos_resolved"],
+        "photos_borrowed": TELEMETRY["photos_borrowed"],
         "ai_pipeline": {
             "active_provider": " + ".join(
                 n["name"] for n in TELEMETRY["ai_nodes"].values() if n.get("ok_count", 0) > 0
@@ -1666,7 +1829,7 @@ def main() -> None:
     STATUS_FILE.write_text(json.dumps(status_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Print clear summary for GitHub Actions console log
-    print(f"[R! Play] Active: {len(sorted_items)} | Live new: {crawled_added} | Photos: {TELEMETRY['photos_resolved']} | Political blocked: {TELEMETRY['political_blocked']}")
+    print(f"[R! Play] Active: {len(sorted_items)} | Live new: {crawled_added} | Photos: {TELEMETRY['photos_resolved']} (borrowed: {TELEMETRY['photos_borrowed']}) | Political blocked: {TELEMETRY['political_blocked']}")
     for k, node in TELEMETRY["ai_nodes"].items():
         print(f"  - AI [{k}]: status={node['status']} ok={node['ok_count']} latency={node['latency_ms']}ms err={node['error']}")
 

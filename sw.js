@@ -1,4 +1,4 @@
-const CACHE_NAME = 'r-play-v3.2.0';
+const CACHE_NAME = 'r-play-v3.3.0';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
