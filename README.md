@@ -1,12 +1,15 @@
-# R! Play — Step 1 v1.2 前端完整版
+# R! Play — 完整前後端 + 全自動爬蟲部署包 (Step 2)
 
-## v1.2 新增與優化
-1. **加入專屬「預約報名 / 聯絡商家」專區**：
-   - 活動詳情頁新增主辦/商戶名稱、查詢電話，以及顯眼嘅 **`🎟️ 立即報名 / 官網購票`**（免費活動自動顯示「前往官方頁面 / 活動詳情」）。
-   - 動態支援一鍵 **`💬 WhatsApp 商家`**（自動預填查詢訊息）、**`📞 致電查詢`** 同 **`📸 IG 專頁`**，用戶睇完即刻聯絡到主辦方，唔使再自己 Google。
-   - 同時清楚區分「WhatsApp 商家」同下方嘅「📤 分享給親友」，唔會撳錯。
-2. **保留 v1.1 全部優化**：
-   - 網頁左上角 `R!` Logo（`assets/logo-r.svg`）與 Web App Icon（`icons/`）完全獨立。
-   - `Play` 字樣 `y` 右上角小氣球插圖動畫。
-   - 單用香港地政總署免費中文地圖，修正右下角 GPS 定位掣位置。
-   - iOS PWA 安全區留白、實色頂欄防起霧、輸入框 `16px` 防放大。
+## 資料夾結構
+- `index.html`, `css/`, `js/`, `assets/`, `icons/`, `manifest.json`, `sw.js`：前端網頁與 PWA（已支援 Facebook 按鈕、自動隱藏失效社交連結、連按 3 下 R! Logo 暗門監察）
+- `data/activities.json`：活動主資料庫（每日自動更新）
+- `data/status.json`：暗門監察面板狀態檔（顯示爬蟲燈號、AI 後備鏈、已清除失效連結數）
+- `data/evergreen_venues.json`：香港常駐親子場地基本盤（博物館、共融公園、農莊、BBQ），每日自動體檢網址
+- `scripts/crawler.py`：全自動多源爬蟲 + 3 層 AI 清洗鏈（Gemini → Groq → Cloudflare AI）+ 失效連結自動過濾 + 香港地政總署 ALS 免費轉座標
+- `.github/workflows/daily-crawl.yml`：每日香港時間 `05:17` 自動執行排程（亦支援手動一鍵觸發）
+
+## GitHub Secrets 設定（至少設定 1 個即可運行）
+在 GitHub Repo → **Settings → Secrets and variables → Actions → New repository secret**：
+- `GEMINI_API_KEY`（主力首選：Google AI Studio 免費 Key）
+- `GROQ_API_KEY`（選填，第一後備：Groq 免費 Key）
+- `CF_ACCOUNT_ID` 及 `CF_API_TOKEN`（選填，第二後備：Cloudflare Workers AI）

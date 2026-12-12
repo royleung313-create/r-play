@@ -1,4 +1,4 @@
-const CACHE_NAME = 'r-play-v1.2.0';
+const CACHE_NAME = 'r-play-v2.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
