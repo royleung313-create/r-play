@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:49:29+08:00",
+  "updated_at": "2026-12-12T17:29:07+08:00",
   "items": [
     {
       "id": "live-c7460f4b58",
@@ -50,8 +50,8 @@
         "exhibition"
       ],
       "indoor_outdoor": "indoor",
-      "price_type": "free",
-      "price_min": 0,
+      "price_type": "paid",
+      "price_min": 180,
       "price_text": "HK$180 起",
       "district": "油尖旺區",
       "address": "九龍尖沙咀海防道",
@@ -80,7 +80,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-bea9b3f8d3",
@@ -239,6 +239,47 @@
       "contact": {
         "organizer": "香港紅十字會",
         "booking_url": "https://airtable.com/appQ4jpm6BuLAdBOW/shr5PunMfP9eZhdbn",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-4288177eb8",
+      "venue_name": "海港城",
+      "title": "海港城聖誕節亮燈打卡：迪士尼主題夢幻慶典",
+      "categories": [
+        "exhibition"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "油尖旺區",
+      "address": "尖沙咀廣東道3號海港城",
+      "transport_tip": "港鐵尖沙咀站或尖東站L6出口步行約5分鐘",
+      "lat": 22.29522,
+      "lng": 114.16888,
+      "opening_hours": "10:00 - 22:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": true,
+      "start_date": "2026-11-15",
+      "end_date": "2027-01-03",
+      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2025/12/joan_featured-image-12_15680027096b06bc07b5882.png",
+      "summary": "海港城聯乘香港迪士尼樂園攜手打造夢幻聖誕打卡裝置，以溫馨節日為主題呈獻璀璨裝飾。現場設有多個華麗影相位，適合家長帶小朋友漫步海旁，感受濃厚歡樂的節日氣氛。",
+      "source_name": "新假期香港好去處",
+      "source_url": "https://www.weekendhk.com/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%81%96%E8%AA%95%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%95%86%E5%A0%B4-%E6%89%93%E5%8D%A1-%E9%A3%84%E9%9B%AA-3275849/",
+      "contact": {
+        "organizer": "海港城",
+        "booking_url": "https://www.weekendhk.com/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%81%96%E8%AA%95%E5%A5%BD%E5%8E%BB%E8%99%95-%E5%95%86%E5%A0%B4-%E6%89%93%E5%8D%A1-%E9%A3%84%E9%9B%AA-3275849/",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -3565,7 +3606,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-d6db3a4451",
@@ -3606,7 +3647,47 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
+    },
+    {
+      "id": "live-cede1f808f",
+      "venue_name": null,
+      "title": "週末親子免費瑜伽工作坊",
+      "categories": [
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費參加",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區",
+      "transport_tip": null,
+      "lat": 22.31859,
+      "lng": 114.16718,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "週末舉辦的親子瑜伽工作坊，讓家長與孩子一起放鬆身心，適合各年齡層參與，完全免費。",
+      "source_name": "U Lifestyle",
+      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
     },
     {
       "id": "live-ccb73ee56a",
@@ -3651,48 +3732,6 @@
       "_missing_runs": 0
     },
     {
-      "id": "live-c707baad08",
-      "venue_name": "多間酒店",
-      "title": "2026酒店聖誕大餐推介：小童半價及甜品工作坊",
-      "categories": [
-        "cooking",
-        "deals"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "小童半價，部分高達7折",
-      "district": "中西區",
-      "address": "多間酒店（如港麗、君悅、半島等）",
-      "transport_tip": "視乎具體酒店位置",
-      "lat": 22.28142,
-      "lng": 114.17218,
-      "opening_hours": "聖誕節期間（12月24-25日）",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": true,
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-25",
-      "image_url": null,
-      "summary": "2026年聖誕節酒店大餐推介，提供生蠔、火雞等美食，部分酒店設親子甜品工作坊，小童享半價優惠，適合家庭慶祝。",
-      "source_name": "Oh!爸媽",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fdlBpdnRhZGljS09PZllSOTE0OGpscHZiMGJ1ZWs3MTBxUkFCVk5EaE1heGZGbFQzdXFlN0Q5OGl2eHFnSlpNRVBTS2p0ZHBvZXZYMmlLUndUYjZWTWVsNzZn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "contact": {
-        "organizer": "各酒店餐飲部",
-        "booking_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fdlBpdnRhZGljS09PZllSOTE0OGpscHZiMGJ1ZWs3MTBxUkFCVk5EaE1heGZGbFQzdXFlN0Q5OGl2eHFnSlpNRVBTS2p0ZHBvZXZYMmlLUndUYjZWTWVsNzZn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12",
-      "_missing_runs": 2
-    },
-    {
       "id": "live-be0eab86f5",
       "venue_name": "香港",
       "title": "香港100+室內戶外活動工作坊/免費遊樂場/餐廳",
@@ -3731,7 +3770,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-a68c5a4bf2",
@@ -3767,6 +3806,46 @@
         "organizer": "香港迪士尼樂園",
         "booking_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQ214VHM3Z3dDM0R3MDJBeGNKQXItMTFtWDg4c1I1UkNvdEVBMU9rcjM2U0ZxcTFOTlVwY3Z5LTY2b1F4Sml2SGVOUDVzdE1PY2JpQ2FUS2MzcTI4VXEzRUItcUNWOXBrWlo1VnVBOTNMWVFrX2hPY0luNEF5M28tejBROG9HX2JZY013Z0dCWFRVTktGWVFkU2c3bXJIUTcxY2lNOGZYVW1VRDZYalpsb0NxUV9GelJOekhaMmtlenJRYkQ4NXBfMFFfTGcwcXFxZ0FfTlY1aG1KdFVnbGVEeGpheVdBYWdNOE1oXzlucHJKdlYxY3h5bmNhZXlxdVF2Nlo0WDBYY0ZIeHc?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
         "phone": "2928 8888",
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-465ed2e114",
+      "venue_name": null,
+      "title": "聖誕親子遙控天秤與拼砌模型工作坊",
+      "categories": [
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費參加",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區",
+      "transport_tip": null,
+      "lat": 22.31859,
+      "lng": 114.16718,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "聖誕節期間舉辦的親子工作坊，提供遙控天秤與拼砌模型體驗，讓孩子動手創作，完全免費。",
+      "source_name": "UHK 港生活",
+      "source_url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOYkpfSEhXTmhld3pTSFdHcmV2OElWZ1RsVWhaLV9BTTNkdXpmeFBqdUFMM25aTjgtRGVQZThwTUpJZzd0Njl1NGRST2lEWTN0eV9PU3NlQlpyc3JHVzZnUmh6UE5Wc2FVMEF6VWNFSHdLQno2WGpfSVI0Q0JtdVpLWVFMVDUzZlRjTmowb21IejMyd2Z1c19VRi03X0NnT2h6Y1dzTTBiOE0tanlJZEt3LV94NWlfQjF0ODdPVTdCZkdvM3o4bHc2YXctRmRzbjdUWXpPeTRrVGdSSEp0cVZKYkZwVm8wWlZLVkJ4UWNqTjVzTlZIOE9VbEFGeEVOeGRwZXlGQ0dObzBYM0pNS05uR3Aya0lfR1RQc3RIb2JyLUZrcU5ISXFwYUY3Zm5kQlZ0ME1YR1FCcjBlUkZwZ191dXk3QTQ4NV80SmVpS3hFT0tUWjlneGt1Y2FBcnIwZW1yam1zNnk1OGZiYkVDdXFKTmhjUFhrUzhxMEJyRThiX3UxMUZmOUNlZWZjM3paYzFSdmdSNG4tTVdxZk8tTUNtSGhLcXVBektxQmlkNXFNbXBKS1dtZHM0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOYkpfSEhXTmhld3pTSFdHcmV2OElWZ1RsVWhaLV9BTTNkdXpmeFBqdUFMM25aTjgtRGVQZThwTUpJZzd0Njl1NGRST2lEWTN0eV9PU3NlQlpyc3JHVzZnUmh6UE5Wc2FVMEF6VWNFSHdLQno2WGpfSVI0Q0JtdVpLWVFMVDUzZlRjTmowb21IejMyd2Z1c19VRi03X0NnT2h6Y1dzTTBiOE0tanlJZEt3LV94NWlfQjF0ODdPVTdCZkdvM3o4bHc2YXctRmRzbjdUWXpPeTRrVGdSSEp0cVZKYkZwVm8wWlZLVkJ4UWNqTjVzTlZIOE9VbEFGeEVOeGRwZXlGQ0dObzBYM0pNS05uR3Aya0lfR1RQc3RIb2JyLUZrcU5ISXFwYUY3Zm5kQlZ0ME1YR1FCcjBlUkZwZ191dXk3QTQ4NV80SmVpS3hFT0tUWjlneGt1Y2FBcnIwZW1yam1zNnk1OGZiYkVDdXFKTmhjUFhrUzhxMEJyRThiX3UxMUZmOUNlZWZjM3paYzFSdmdSNG4tTVdxZk8tTUNtSGhLcXVBektxQmlkNXFNbXBKS1dtZHM0?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
         "whatsapp": null,
         "facebook": null,
         "instagram": null
@@ -3814,7 +3893,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-33f3a3d51c",
@@ -3849,6 +3928,86 @@
       "contact": {
         "organizer": "香港賽馬會",
         "booking_url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOdFlXVm0tM3Y0dHRuZkR6WmMySjg5YzFxNW1qOHBab2FPUXJlWVdVOHNmcXVsSjlDeXphSDVXYjNNbk5BcFFlX3RJOVN6aDBER2l2d3M3U0lzZDlqOVRNdTN3U0tPMmhiNlVGcUhOYW9jLXQ3VHhmU0x5bi1HQXdKbDQwVW5pcVBpVzRXR052ZEJieUV6ejN1RjJXbUo2dDI5bUk3Z2RsXzlNemV3aFdRUXRzclM1RW9ZYzJmS19GUHVGQ2J4emxxSFQtd0pFRHVzeXQ3QUk4YXA1UHJpcDA2NmZFUnZTN0tXTlJ6R1hZMGN0U0Y2ZVhDbG9XeHo4T3VhUHFVdVQ5WUhhYUtNTGxRc3lkQXBZbjRSakZKVFEtb3lHUkx6OFFyQUVGQlJyQ1c0bGNEY25wOVNjbXM0TUFFeVpLZ2JteGgtWDNtUkJUS05mTGc0WGYzaW5fR2wzTmVCOGU0aFJsNFktOWxzQW8zS1JBbl9uUm9NaGhwTmQzTHhWN1h2a21YdHdrNE9oT0lYZ1RVcnVOeE1sZDFaNExWMmU0Wi1HeVRKcUFDbE1TQlRWLTdtMGlZenItWGZFbkxHQndSV0JvcXJMc0tqYTZUTWlSc3pZa1FTa2J5SEUwUUIwbVB3YXc0SUJfd0lVZ1ptRW1VWVd6U0VndXMxQTk2UC10M3lsMUZFTmFQU1pwaUNTdGVyeGpzWW42RU00aTQwR2NJNlBmU2tubm5mSENsLXlRVUtWZmVnRm9nYzhLRjBoZUl5M184R1JRRDF3RW85S0k0SmwzYm1RUEVWOFFSc3RxUWdaUUloeFRHdXhGaGlMZGhyaDJGNXQxTmZ0Zw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-264e89dccb",
+      "venue_name": null,
+      "title": "夏日光影奇幻之旅親子探索",
+      "categories": [
+        "exhibition"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區",
+      "transport_tip": null,
+      "lat": 22.31859,
+      "lng": 114.16718,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "以光影藝術打造的夏日奇幻展覽，親子可共同探索互動裝置，感受光與影的變化，適合全家參觀。",
+      "source_name": "www.info.gov.hk",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WmM3a3VUTzFndy1OZ1c4eXVTOGdOdjVjT19JSGZjZVBwTXhzVmNxcVlYdDVSWHN5QlZWd3h1VVlfazlYbnFheUdlYXNjbjNoQmJDakNpcWZvbzhRQ2lHWUdSdVY1SnNKbXo1alJSaVJ1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-126849b540",
+      "venue_name": null,
+      "title": "河洛連香江展覽",
+      "categories": [
+        "exhibition"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費參觀",
+      "district": "油尖旺區",
+      "address": "香港油尖旺區",
+      "transport_tip": null,
+      "lat": 22.31859,
+      "lng": 114.16718,
+      "opening_hours": "詳見內文介紹",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "由香港文聯策劃的「河洛連香江」展覽，展示粵港文化與歷史，適合親子共同學習與欣賞。",
+      "source_name": "香港文聯",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGI2QU1LVHI3aWVhNlRUeXdyUDBiSDlDWVgtd2hlZkozT0dkZHk5bzdfaDBBZy1GeldoSlZkTUs1NmpBWTNyekRhNTJ2YnZKVXZJbTdXbUh6LS1iS2E1UVEzeld2dGdMTHlXVVJDalpaOUVNUkdpYkFNNDdiTGRubENJdnlMQ3h3bjV4cHdTTnh1eFNfSVg3V0pCM1dfajVrcmRZVkg1VHB3YmlmSFJIWkJFaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "香港文聯",
+        "booking_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGI2QU1LVHI3aWVhNlRUeXdyUDBiSDlDWVgtd2hlZkozT0dkZHk5bzdfaDBBZy1GeldoSlZkTUs1NmpBWTNyekRhNTJ2YnZKVXZJbTdXbUh6LS1iS2E1UVEzeld2dGdMTHlXVVJDalpaOUVNUkdpYkFNNDdiTGRubENJdnlMQ3h3bjV4cHdTTnh1eFNfSVg3V0pCM1dfajVrcmRZVkg1VHB3YmlmSFJIWkJFaw?oc=5&hl=en-US&gl=US&ceid=US:en",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
