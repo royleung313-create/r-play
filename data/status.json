@@ -1,14 +1,15 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-12 20:27:49 HKT",
+  "last_run_hkt": "2026-12-12 20:58:33 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 248.0,
+  "duration_sec": 353.2,
   "dead_links_removed": 21,
-  "expired_removed_backend": 0,
+  "expired_removed_backend": 1,
   "political_blocked": 0,
-  "photos_resolved": 46,
+  "photos_resolved": 40,
+  "photos_borrowed": 0,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-20b)",
+    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-120b)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
@@ -16,15 +17,15 @@
         "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 3399,
+        "latency_ms": 3739,
         "ok_count": 3,
         "error": null
       },
       {
-        "name": "Groq (openai/gpt-oss-20b)",
+        "name": "Groq (openai/gpt-oss-120b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 2487,
+        "latency_ms": 2232,
         "ok_count": 3,
         "error": null
       },

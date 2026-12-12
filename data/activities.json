@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:27:49+08:00",
+  "updated_at": "2026-12-12T20:58:33+08:00",
   "items": [
     {
       "id": "live-c7460f4b58",
@@ -273,7 +273,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aviary_Pagoda%2C_Yuen_Long_Park_%28Hong_Kong%29.jpg/960px-Aviary_Pagoda%2C_Yuen_Long_Park_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/ylp/common/graphics/ylp_banner.jpg",
       "summary": "元朗區經典免費親子公園！底層係開放式百鳥園可以免費近距離睇過百隻熱帶雀鳥，行上 7 層高紅色百鳥塔仲可以俯瞰成個元朗。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/ylp/index.html",
@@ -284,6 +284,48 @@
         "whatsapp": null,
         "facebook": null,
         "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-yoho-mall",
+      "venue_name": "YOHO MALL 形點",
+      "title": "元朗 YOHO MALL 形點：免費戶外兒童滑梯公園 + 週末商場親子優惠",
+      "categories": [
+        "deals",
+        "park",
+        "playroom"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "元朗區",
+      "address": "元朗朗日路 9 號 YOHO MALL I 園林廣場",
+      "transport_tip": "港鐵元朗站 F / K 出口直達・設大型停車場",
+      "lat": 22.4453,
+      "lng": 114.0357,
+      "opening_hours": "每日 10:00 - 22:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": "https://www.yohomall.hk/landing-overlay.jpg",
+      "summary": "新界西旗艦親子商場！戶外「形點園林」設有免費大型特色滑梯及攀爬區，室內中庭定期舉辦卡通打卡展、工作坊及親子餐飲禮遇。",
+      "source_name": "香港親子商場名單",
+      "source_url": "https://www.yohomall.hk/",
+      "contact": {
+        "organizer": "YOHO MALL 形點",
+        "booking_url": "https://www.yohomall.hk/",
+        "phone": "2554 0023",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/YOHOMALLHK/",
+        "instagram": "yohomallhk"
       },
       "created_at": "2026-12-12"
     },
@@ -314,7 +356,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://whiteheadbbq.hk/images/mega-menu/bbq-food-menu.jpg",
+      "image_url": "https://whiteheadbbq.hk/images/home-block/welcome1.jpg",
       "summary": "香港人氣最強親子海景 BBQ 場！週末設有大型充氣滑梯彈床同草地俾小朋友狂放電，怕熱仲可以租有冷氣嘅海景獨立 BBQ 屋。",
       "source_name": "香港特色BBQ名單",
       "source_url": "https://whiteheadbbq.hk/",
@@ -356,7 +398,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Hong_Kong_Wetland_Park%2C_Wetland_Interactive_World_%28Hong_Kong%29.jpg/960px-Hong_Kong_Wetland_Park%2C_Wetland_Interactive_World_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://wetlandpark.gov.hk/storage/photos/public/wcms/whatsnew/treasure-in-wetland-whats-new-poster2026.jpg",
       "summary": "性價比無敵！只係 $15 就可以玩足全日：室內有大型「沼澤歷奇」免費攀爬遊樂場同互動展覽，戶外行浮橋睇彈塗魚、招潮蟹同鱷魚貝貝。",
       "source_name": "漁護署 AFCD",
       "source_url": "https://www.wetlandpark.gov.hk/tc",
@@ -438,7 +480,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_Waterfront_Promenade_%E6%9C%83%E8%AD%B0%E9%81%93_Convention_Avenue_March_2021_SS2.jpg/960px-HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_Waterfront_Promenade_%E6%9C%83%E8%AD%B0%E9%81%93_Convention_Avenue_March_2021_SS2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.hfc.org.hk/assets/images/home/H10_TB-photo_tc.jpg",
       "summary": "港島區最正海濱放電位！可以免費走入退役東鐵「烏蠅頭」火車車廂影相、喺無欄杆海濱堤階吹海風，同預約踩維港腳踏鴨仔船。",
       "source_name": "海濱事務委員會",
       "source_url": "https://www.hfc.org.hk/",
@@ -478,7 +520,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hong_Kong_Alliance_stall_in_Victoria_park_20210206.png/960px-Hong_Kong_Alliance_stall_in_Victoria_park_20210206.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/vp/common/graphics/vp_banner_b5.jpg",
       "summary": "港島最大免費公園！內設四個唔同主題嘅免費兒童遊樂場、中央大草坪同小朋友最鍾意睇嘅遙控模型船水池。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/vp/index.html",
@@ -558,7 +600,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hoi_Chu_Road_Playground_2024.jpg/960px-Hoi_Chu_Road_Playground_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/tmp/common/graphics/tmp_banner.jpg",
       "summary": "全港最具代表性免費共融遊樂場！劃分南北兩大主題區，設有大型攀爬塔、玩沙玩水區、彈床及全免費室內爬蟲館。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/tmp/index.html",
@@ -598,7 +640,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tsuen_Wan_Park_Aerial_View.jpg/960px-Tsuen_Wan_Park_Aerial_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/twp/common/graphics/twp_banner.jpg",
       "summary": "鄰近荃灣西站海濱嘅超大型免費遊樂場！以海洋為主題，設有帆船攀爬架、多條滑梯、鞦韆區，玩完可以直接去隔離商場食飯。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/twp/index.html",
@@ -609,47 +651,6 @@
         "whatsapp": null,
         "facebook": null,
         "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-the-wai-taiwai",
-      "venue_name": "圍方 The Wai",
-      "title": "大圍圍方 The Wai：室內大型單車停車場 + 週末親子音樂工作坊及商場優惠",
-      "categories": [
-        "deals",
-        "playroom"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "免費入場",
-      "district": "沙田區",
-      "address": "沙田大圍車公廟路 18 號",
-      "transport_tip": "港鐵大圍站 B 出口直達・設大型停車場及單車泊位",
-      "lat": 22.3728,
-      "lng": 114.1786,
-      "opening_hours": "每日 10:00 - 22:00",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://images.contentstack.io/v3/assets/bltb9af3cfad7c182d5/blt9ba08409e4f676f7/6479689a86abb253b9e846be/The_Wai_Colour.png",
-      "summary": "大圍站上蓋超方便親子新商場！設 5 萬呎戶外綠化空間、室內兒童遊樂設施同多間親子餐廳，落完單車徑過嚟歎冷氣食飯最夾。",
-      "source_name": "香港親子商場名單",
-      "source_url": "https://www.thewaimall.com/tc/",
-      "contact": {
-        "organizer": "圍方 The Wai",
-        "booking_url": "https://www.thewaimall.com/tc/",
-        "phone": "2567 9766",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/TheWaiHK/",
-        "instagram": "thewaihk"
       },
       "created_at": "2026-12-12"
     },
@@ -681,7 +682,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/HK_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E7%99%BD%E7%94%B0%E5%A3%A9%E8%A1%97_45_Pak_Tin_Par_Street_%E5%8D%97%E8%B1%90%E7%B4%97%E5%BB%A0_The_Mills_mall_December_2018_SSG_01.jpg/960px-HK_%E8%8D%83%E7%81%A3_Tsuen_Wan_%E7%99%BD%E7%94%B0%E5%A3%A9%E8%A1%97_45_Pak_Tin_Par_Street_%E5%8D%97%E8%B1%90%E7%B4%97%E5%BB%A0_The_Mills_mall_December_2018_SSG_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.themills.com.hk/wp-content/uploads/2026/11/2026_WEWEAVE_Web_R2_Banner-1498x642-1-scaled.jpg",
       "summary": "由舊紗廠活化而成嘅超人氣親子文創地標！集齊大量本地獨立小店搞 DIY 編織、陶藝、烘焙班，仲有天台公園同寵物友善空間。",
       "source_name": "香港文創工作坊地標",
       "source_url": "https://www.themills.com.hk/",
@@ -721,7 +722,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/TaiPoWaterfrontPark_BowlingGreens.jpg/960px-TaiPoWaterfrontPark_BowlingGreens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/tpwp/common/graphics/tpwp_banner.jpg",
       "summary": "全港面積最大免費公園！設有專區放風箏、免費室內昆蟲屋、大型草地、海濱單車徑及兒童遊樂場，行足大半日都唔悶。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/tpwp/index.html",
@@ -963,7 +964,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Snoopy%27s_World_at_New_Town_Plaza_in_Hong_Kong_%28Yellow_School_Bus%29.JPG/960px-Snoopy%27s_World_at_New_Town_Plaza_in_Hong_Kong_%28Yellow_School_Bus%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.newtownplaza.com.hk/wp-content/uploads/2022/09/NTP_WebsiteThumbnail_800Wx800H_SC.jpg",
       "summary": "沙田必去親子地標！三樓平台免費玩史諾比獨木舟、平衡木及恐龍公園，樓下 Play Park 集齊室內遊樂場、繪畫班同烘焙體驗。",
       "source_name": "香港親子商場名單",
       "source_url": "https://www.newtownplaza.com.hk/",
@@ -974,46 +975,6 @@
         "whatsapp": null,
         "facebook": "https://www.facebook.com/newtownplaza/",
         "instagram": "newtownplazahk"
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-sai-yuen-cheung-chau",
-      "venue_name": "長洲西園",
-      "title": "長洲西園農莊：觀星露營體驗 + 羊咩咩餵飼 + 樹頂走廊",
-      "categories": [
-        "farm",
-        "playroom"
-      ],
-      "indoor_outdoor": "outdoor",
-      "price_type": "paid",
-      "price_min": 40,
-      "price_text": "日間入場 HK$40 起（活動另計）",
-      "district": "離島區",
-      "address": "長洲西灣 DD CC Lot 12 西園",
-      "transport_tip": "中環 5 號碼頭搭船至長洲，再步行約 20 分鐘或轉街渡往西灣",
-      "lat": 22.2012,
-      "lng": 114.0189,
-      "opening_hours": "每日 09:30 - 18:00",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "3歲或以上",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://www.saiyuen.com/static/images/block_vdbox.png",
-      "summary": "佔地 11 英畝嘅離島歷奇農莊，設有非洲鼓工作坊、樹頂走廊、弓防箭、原野手工製作同親近羊咩咩，亦設特色 Glamping。",
-      "source_name": "香港親子農莊名單",
-      "source_url": "https://www.saiyuen.com/",
-      "contact": {
-        "organizer": "西園 Saiyuen",
-        "booking_url": "https://www.saiyuen.com/",
-        "phone": "2981 1010",
-        "whatsapp": "85252216000",
-        "facebook": "https://www.facebook.com/saiyuenfarm/",
-        "instagram": "saiyuenfarm"
       },
       "created_at": "2026-12-12"
     },
@@ -1059,46 +1020,6 @@
       "created_at": "2026-12-12"
     },
     {
-      "id": "eg-rest-pizzaexpress-stanley",
-      "venue_name": "PizzaExpress 赤柱廣場親子海景店",
-      "title": "赤柱廣場 PizzaExpress 海景店：經典兒童 Piccolo 餐 + 門外海盜船免費遊樂場",
-      "categories": [
-        "restaurant"
-      ],
-      "indoor_outdoor": "both",
-      "price_type": "paid",
-      "price_min": 98,
-      "price_text": "兒童套餐 HK$98 起（含薄餅/意粉 + 甜品飲品）",
-      "district": "南區",
-      "address": "香港赤柱佳美道 23 號赤柱廣場 2 樓 203 號舖",
-      "transport_tip": "中環乘 6 / 6X / 260 巴士直達赤柱廣場・設停車場",
-      "lat": 22.2188,
-      "lng": 114.2094,
-      "opening_hours": "每日 11:30 - 21:30",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://images.squarespace-cdn.com/content/v1/666d471c43201c3a28b6caf9/cc7f5029-26bd-4c3b-bf80-f59d23bf81e6/202610_Christmas_Website+Banner.jpg",
-      "summary": "帶小朋友去赤柱玩必食首選！免費送畫畫填色紙同蠟筆，兒童餐份量足有齊沙律薄餅雪糕，行出兩步就係赤柱廣場海盜船遊樂場同海濱。",
-      "source_name": "香港親子餐廳名單",
-      "source_url": "https://www.pizzaexpress.com.hk/",
-      "contact": {
-        "organizer": "PizzaExpress 赤柱廣場店",
-        "booking_url": "https://www.pizzaexpress.com.hk/",
-        "phone": "2813 1303",
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
       "id": "eg-rest-goldcoast-lagoon",
       "venue_name": "聆沨咖啡廳 Cafe Lagoon 香港黃金海岸酒店",
       "title": "屯門黃金海岸酒店聆沨咖啡廳：度假風海景親子自助餐 + 戶外兒童遊樂區",
@@ -1124,7 +1045,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://assets.sino-hotels.com/sino-prod/media/images/e45049e6-5b11-4d8b-b53e-52c44b9d78df.png",
+      "image_url": "https://assets.sino-hotels.com/sino-prod/media/images/c1d7a6eb-a671-473b-9fab-b58051124391.jpg",
       "summary": "屯門度假感爆燈嘅親子酒店餐廳！除咗炭烤燒烤同兒童最愛雪糕朱古力噴泉，出面就係超大片草地同兒童遊樂設施，仲行去黃金泳灘。",
       "source_name": "香港親子餐廳名單",
       "source_url": "https://www.sino-hotels.com/hk/gold-coast/tc/dining/cafe-lagoon",
@@ -1205,7 +1126,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Balconies_of_PMQ_January_2026.jpg/960px-Balconies_of_PMQ_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.pmq.org.hk/media/upload/S205_Tove-Libra_SS_kv.jpg",
       "summary": "香港最多小型獨立設計工作室嘅地方！場內有兒童烹飪學校、流體畫室、皮革同手工皂坊，中庭每個週末仲經常舉行免費親子市集。",
       "source_name": "香港文創工作坊地標",
       "source_url": "https://www.pmq.org.hk/",
@@ -1322,7 +1243,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://static.wixstatic.com/media/966885_57cae41da8e14abd85f6510c7f01e702~mv2.jpg/v1/fill/w_288,h_192,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/966885_57cae41da8e14abd85f6510c7f01e702~mv2.jpg",
+      "image_url": "https://static.wixstatic.com/media/966885_3286debeeb1e4c849ca7df840e2fb42a~mv2.png/v1/fill/w_329,h_412,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Double%20rainbow1.png",
       "summary": "室內電動飄移賽車場！仲有過百部夾公仔機、擲彩虹攤位同派對房，大小朋友同爸爸媽媽一齊落場鬥車超刺激。",
       "source_name": "香港 Playhouse 名單",
       "source_url": "https://www.pp-arena.com/",
@@ -1478,7 +1399,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://lohasrink.com.hk/storage/editor/eMwt5v38FIPm1sMqsx88cp39k7ZEAKzPSW6EJrPa.png",
+      "image_url": "https://lohasrink.com.hk/storage/editor/ZNN2Z839rUWe1BaOV4mrvABH00YQmjtU9G4UYURs.png",
       "summary": "將軍澳最新最大室內真雪溜冰場！冰面闊落新淨，可以租借可愛企鵝或海豹冰上輔助滑行器，新手小朋友都可以安全體驗溜冰樂趣。",
       "source_name": "香港室內運動樂園名單",
       "source_url": "https://www.lohasrink.com.hk/",
@@ -1559,7 +1480,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5e12e05227c1675a2a8294b8/6d512caa-8880-448b-9236-12b984ad486f/IndexCircle_Ticket_TC.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5e12e05227c1675a2a8294b8/1682063125828-Q07UAASYKWTC4WAB7S6T/IndexBG_C.png",
       "summary": "邊玩邊學 STEAM 嘅人氣兒童探索館！設有小小茶樓、水世界實驗區、故事舞台、小工匠創意工作枱及幼兒感官區，落雨天極高質之選。",
       "source_name": "香港 Playhouse 名單",
       "source_url": "https://www.childrensdiscoverymuseum.hk/",
@@ -1639,7 +1560,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AT_NGONG_PING_360_CABIE_CAR_SEE_HONG_KONG_SKYLINE.jpg/960px-AT_NGONG_PING_360_CABIE_CAR_SEE_HONG_KONG_SKYLINE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.np360.com.hk/media/q3rn4uxp/00_cable_car_kv-1.png?v=1da60f7709f5610",
       "summary": "小朋友極興奮嘅 25 分鐘空中纜車體驗！水晶車廂透明車底睇盡山海與飛機升降，去到昂坪市集影相食豆腐花，體力夠仲可以順路坐車入大澳。",
       "source_name": "香港經典親子地標名單",
       "source_url": "https://www.np360.com.hk/",
@@ -1680,7 +1601,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hong_Kong_Observation_wheel_%28Ank_Kumar%29_01.jpg/960px-Hong_Kong_Observation_wheel_%28Ank_Kumar%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://cdn.prod.website-files.com/6a705d088ea81dba5d21cc45/6aa907c86aadbc0cefc284d3_og_image.jpg",
       "summary": "全港最抵玩嘅維港親子地標！只需 $20 就可以一家大細坐足三圈冷氣車廂睇維港景色，落嚟仲有夢幻雙層旋轉木馬同海濱草地吹風。",
       "source_name": "香港經典親子地標名單",
       "source_url": "https://hkow.hk/",
@@ -1721,7 +1642,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://www.olympiancity.com.hk/images/mainSite/aboutUs_floorPlan_icon_close.png",
+      "image_url": "https://www.olympiancity.com.hk/images/mainSite/landing/heroImg/20181115/Hero_Family.jpg",
       "summary": "九龍西人氣親子商場！中庭幾乎逢大節日都會變身大型主題充氣樂園或親子市集，加上 S+ REWARDS 經常有親子工作坊及餐飲優惠。",
       "source_name": "香港親子商場名單",
       "source_url": "https://www.olympiancity.com.hk/",
@@ -1762,7 +1683,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hong_Kong_Ocean_Park_Chinese_Alligator.jpg/960px-Hong_Kong_Ocean_Park_Chinese_Alligator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://api.oceanpark.com.hk/media/m1pnfkui/op-main-entrance-op-desktop.jpg",
       "summary": "香港經典親子地標！必睇大熊貓家族、企鵝雪狐、海洋奇觀大水族館，搭纜車上山玩威威天地兒童機動遊戲，全日節目極豐富。",
       "source_name": "香港主題樂園名單",
       "source_url": "https://www.oceanpark.com.hk/tc",
@@ -1924,7 +1845,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/HK_MaOnShanPark_MainEntrance.JPG/960px-HK_MaOnShanPark_MainEntrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/mosp/common/graphics/mosp_banner.jpg",
       "summary": "望住吐露港同八仙嶺海景嘅免費公園！有大片野餐草坪、兒童迷宮遊樂場、攀爬架，旁邊就係馬鞍山海濱長廊單車徑。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/mosp/index.html",
@@ -1934,46 +1855,6 @@
         "phone": "2643 5320",
         "whatsapp": null,
         "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-long-ping-strawberry",
-      "venue_name": "朗屏士多啤梨葡萄園",
-      "title": "元朗朗屏士多啤梨葡萄園：免費入場即摘日本士多啤梨 + 餵羊",
-      "categories": [
-        "farm"
-      ],
-      "indoor_outdoor": "outdoor",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "免費入場（採摘按磅計費）",
-      "district": "元朗區",
-      "address": "元朗大棠路大棠村（牌坊後面球場側）",
-      "transport_tip": "港鐵朗屏站轉乘 K66 巴士至大棠山道落車步行 5 分鐘",
-      "lat": 22.4239,
-      "lng": 114.0226,
-      "opening_hours": "每日 08:00 - 18:00",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://www.yl.hk/lpsb/images/2512_DSC_5779-3.jpg",
-      "summary": "免入場費人氣果園！冬季可以親手摘多款日本品種士多啤梨，春夏有提子同車厘茄，場內仲可以餵山羊仔。",
-      "source_name": "香港親子農莊名單",
-      "source_url": "https://www.yl.hk/lpsb/",
-      "contact": {
-        "organizer": "朗屏士多啤梨葡萄園",
-        "booking_url": "https://www.yl.hk/lpsb/",
-        "phone": "9251 8926",
-        "whatsapp": "85292518926",
-        "facebook": "https://www.facebook.com/lpsb.hk/",
         "instagram": null
       },
       "created_at": "2026-12-12"
@@ -2005,7 +1886,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/HK_LNEC_MainOffice.JPG/960px-HK_LNEC_MainOffice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cou/cou_vis_cou_lne/images/CP_photo_LautauNorth_YiTungShan_s.jpg",
       "summary": "漁護署免費自然教育基地！有齊昆蟲館、貝殼館、漁館、地質公園遊客中心同大片戶外有機農田與荷花池，假日親子好去處。",
       "source_name": "漁護署 AFCD",
       "source_url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cou/cou_vis_cou_lne/cou_vis_cou_lne.html",
@@ -2181,47 +2062,6 @@
       "created_at": "2026-12-12"
     },
     {
-      "id": "eg-kamtin-country-club",
-      "venue_name": "錦田鄉村俱樂部",
-      "title": "元朗錦田鄉村俱樂部：任食港式 BBQ + 免費入場餵羊仔 + 碰碰車",
-      "categories": [
-        "bbq",
-        "farm"
-      ],
-      "indoor_outdoor": "outdoor",
-      "price_type": "paid",
-      "price_min": 138,
-      "price_text": "免費入園（BBQ 小童約 HK$138 / 成人 HK$188 起）",
-      "district": "元朗區",
-      "address": "元朗錦田水尾村 230 號",
-      "transport_tip": "港鐵錦上路站轉乘 601 小巴或的士 5 分鐘・設大型收費停車場",
-      "lat": 22.4487,
-      "lng": 114.0617,
-      "opening_hours": "每日 10:00 - 18:00（BBQ 至 21:00）",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://www.yl.hk/ktcc/images/261124-WA0002_01.jpg",
-      "summary": "元朗超老牌親子放電勝地！免入場費，有大片草地俾細路玩風箏、充氣彈床、兒童車、餵兔仔山羊，仲有遮雨棚 BBQ 區。",
-      "source_name": "香港特色BBQ名單",
-      "source_url": "https://www.yl.hk/ktcc/",
-      "contact": {
-        "organizer": "錦田鄉村俱樂部",
-        "booking_url": "https://www.yl.hk/ktcc/",
-        "phone": "2442 0909",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/ktcc.hk/",
-        "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
       "id": "eg-kai-tak-station-square",
       "venue_name": "啟德車站廣場",
       "title": "啟德車站廣場及大道公園：免費大型草地 + 10米高城堡滑梯遊樂場",
@@ -2247,7 +2087,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kai_Tak_Station_Square_18-01-2025.jpg/960px-Kai_Tak_Station_Square_18-01-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/common/images/cover_image.jpg",
       "summary": "啟德港鐵站一出即到嘅免費大草坪！旁邊啟德大道公園有特色飛機主題及城堡滑梯，行完仲可以去 AIRSIDE 或雙子匯歎冷氣。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/",
@@ -2288,7 +2128,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kadoorie_Farm_and_Botanic_Garden_-_Hong_Kong_-_0503181338b.jpg/960px-Kadoorie_Farm_and_Botanic_Garden_-_Hong_Kong_-_0503181338b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.kfbg.org/images/social/KwunYumShan.jpg",
       "summary": "超高性價比自然教育農莊！可以近距離睇豬仔、猛禽、爬行動物同紅鶴，仲可搭園內觀光巴士上山睇大帽山風景。",
       "source_name": "香港親子農莊名單",
       "source_url": "https://www.kfbg.org/tc/",
@@ -2329,7 +2169,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Castle_Peak_Road_near_Jao_Tsung-I_Academy_%28Hong_Kong%29.jpg/960px-Castle_Peak_Road_near_Jao_Tsung-I_Academy_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://static.wixstatic.com/media/8fc01b_1a40f0d99986485eb017ce14cc47aa84~mv2.jpg/v1/fill/w_2500,h_1666,al_c/8fc01b_1a40f0d99986485eb017ce14cc47aa84~mv2.jpg",
       "summary": "鬧市中嘅紅磚瓦頂秘境！免費睇荷花池同文化展館，週末常與本地市集團體合辦親子手工藝工作坊同市集。",
       "source_name": "香港文創工作坊地標",
       "source_url": "https://www.jtia.hk/",
@@ -2369,7 +2209,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jordan_Valley_Park%2C_Central_Lawn_%28Hong_Kong%29.jpg/960px-Jordan_Valley_Park%2C_Central_Lawn_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/parks/jvp/common/graphics/jvp_banner.jpg",
       "summary": "九龍東人氣最高嘅免費大草地公園！適合搭小帳幕野餐、玩吹泡泡、探索灌木迷宮花園同睇國際級遙控模型車比賽。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/jvp/index.html",
@@ -2611,7 +2451,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_Basketball_Playground_in_Victoria_Park_Hong_Kong.jpg/960px-A_Basketball_Playground_in_Victoria_Park_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://hkp.lcsd.gov.hk/rest/original/lcsd_hkpp_dev_3c81efd77cf3b98ebf69720bbfaaeba6bdbcba748b016cc3/home-banner-air-2.JPEG",
       "summary": "港島區必去免費親子放電勝地！依山而建 6 層平台遊樂場有超長旋轉滑梯同沙池，順路免費入巨型觀鳥園近距離睇過百種雀鳥。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/tc/parks/hkp/index.html",
@@ -2651,7 +2491,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ancient_Ship_Models_in_Hong_Kong_Maritime_Museum.jpg/960px-Ancient_Ship_Models_in_Hong_Kong_Maritime_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://static.wixstatic.com/media/20d638_643c43e832d34253a9124873bb4a5673~mv2.jpg/v1/fill/w_574,h_384,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/School%20%26%20Community%20Visits.jpg",
       "summary": "位於中環碼頭海傍！最受小朋友歡迎係「船舶模擬駕駛室」，可以親手揸舵喺維港模擬開大船，仲有大型清代靖海全圖動畫牆。",
       "source_name": "香港博物館名單",
       "source_url": "https://www.hkmaritimemuseum.org/",
@@ -2788,47 +2628,6 @@
       "created_at": "2026-12-12"
     },
     {
-      "id": "eg-happy-garden-farm",
-      "venue_name": "開心花園農莊",
-      "title": "元朗大棠開心花園農莊：四驅車 + 巨型充氣城堡 + 燒烤場",
-      "categories": [
-        "farm",
-        "bbq"
-      ],
-      "indoor_outdoor": "outdoor",
-      "price_type": "paid",
-      "price_min": 138,
-      "price_text": "BBQ 及入場套票約 HK$138 起",
-      "district": "元朗區",
-      "address": "元朗大棠山道 24 號（大棠山道牌坊入）",
-      "transport_tip": "港鐵朗屏站轉 K66 巴士・設大型收費停車場",
-      "lat": 22.4209,
-      "lng": 114.0198,
-      "opening_hours": "週五至日及公眾假期 11:00 - 22:00",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://camp.hk/hgf/images/261031_DSC_0221_01.jpg",
-      "summary": "元朗超人氣大型親子燒烤農莊！場內有多座巨型充氣滑梯彈床、兒童越野車、滑草坡同羊咩咩餵飼，燒完嘢食夠細路放電全日。",
-      "source_name": "香港親子農莊名單",
-      "source_url": "https://www.yl.hk/hgf/",
-      "contact": {
-        "organizer": "開心花園農莊",
-        "booking_url": "https://www.yl.hk/hgf/",
-        "phone": "9868 5420",
-        "whatsapp": "85298685420",
-        "facebook": "https://www.facebook.com/HappyGardenFarm/",
-        "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
       "id": "eg-golden-beach",
       "venue_name": "屯門黃金泳灘",
       "title": "屯門黃金泳灘 + 黃金海岸商場：免費水清沙幼堆沙 + 週末海濱手作市集",
@@ -2855,7 +2654,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Golden_Beach%2C_clock_tower_%28Hong_Kong%29.jpg/960px-Golden_Beach%2C_clock_tower_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.goldcoastpiazza.com.hk/wp-content/uploads/2021/06/section1_banner1.jpg",
       "summary": "全港最受親子歡迎人工泳灘之一！沙質幼細兼配套極齊（沖身室、海邊親子餐廳），隔離黃金海岸商場每週末常有特色市集同兒童工作坊。",
       "source_name": "香港海濱放電名單",
       "source_url": "https://www.goldcoastpiazza.com.hk/",
@@ -2896,7 +2695,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Fireboat_Alexander_Grantham_Exhibition_Gallery%2C_Entrance_%28Hong_Kong%29.jpg/960px-Fireboat_Alexander_Grantham_Exhibition_Gallery%2C_Entrance_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://hk.history.museum/image/Hong-Kong-Musuem-of-History/About-Us/AboutUs.jpg",
       "summary": "消防車迷小朋友必去！免費登上 500 噸真退役滅火輪參觀船長駕駛室、巨型水炮同船員宿舍，旁邊仲有鰂魚涌海濱公園遊樂場。",
       "source_name": "康文署 LCSD",
       "source_url": "https://hk.history.museum/tc/web/mh/about-us/fireboat-alexander-grantham-exhibition-gallery.html",
@@ -3112,165 +2911,6 @@
       "created_at": "2026-12-12"
     },
     {
-      "id": "eg-d2-place-market",
-      "venue_name": "D2 Place",
-      "title": "荔枝角 D2 Place：週末全室內文創手作市集 + DIY 體驗坊",
-      "categories": [
-        "diy",
-        "deals"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "市集免費入場（現場 DIY 另計）",
-      "district": "深水埗區",
-      "address": "九龍荔枝角長義街 9 號 D2 Place 一期及二期",
-      "transport_tip": "港鐵荔枝角站 D2 出口步行 1 分鐘即達",
-      "lat": 22.3364,
-      "lng": 114.1481,
-      "opening_hours": "週末市集一般為 13:00 - 20:00",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://www.d2place.com/images/icon/fb-icon.png",
-      "summary": "全港最密舉辦室內週末市集嘅商場！每星期有唔同主題，雲集本地獨立手作攤檔、親子繪畫攤位同限時商場優惠，落雨都照行。",
-      "source_name": "香港文創工作坊地標",
-      "source_url": "https://www.d2place.com/",
-      "contact": {
-        "organizer": "D2 Place",
-        "booking_url": "https://www.d2place.com/",
-        "phone": "3620 3098",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/D2Place/",
-        "instagram": "d2place"
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-cook-homebaking-d2",
-      "venue_name": "Home.焙小日子 荔枝角 D2 Place",
-      "title": "荔枝角 D2 Place Home.焙小日子：台灣人氣自助烘焙教室（平板教學零失敗整蛋糕）",
-      "categories": [
-        "cooking",
-        "diy"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 280,
-      "price_text": "每份甜品約 HK$280 起（親子同行加位約 HK$90）",
-      "district": "深水埗區",
-      "address": "荔枝角長順街 15 號 D2 Place 二期 3 樓 305 號舖",
-      "transport_tip": "港鐵荔枝角站 D2 出口步行 2 分鐘",
-      "lat": 22.3366,
-      "lng": 114.1476,
-      "opening_hours": "每日 10:00 - 22:00（建議預約）",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "3歲或以上親子同行",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://www.homebakingday.com/tem/images/title02.png",
-      "summary": "唔使自己買材料洗碗嘅人氣自助烘焙店！過百款造型蛋糕曲奇選擇，跟住平板步驟影片一步步整，場內職員隨時幫手，新手爸媽都零失敗。",
-      "source_name": "香港長青烹飪烘焙名單",
-      "source_url": "https://www.homebakingday.com/",
-      "contact": {
-        "organizer": "Home.焙小日子 香港店",
-        "booking_url": "https://www.homebakingday.com/",
-        "phone": "3997 3485",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/homebakingdayhk/",
-        "instagram": "homebakingdayhk"
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-cook-byo-cwb",
-      "venue_name": "BYO 自助烘焙 銅鑼灣旗艦店",
-      "title": "銅鑼灣 BYO 自助烘焙：老字號香港自助蛋糕教室（過百款卡通/節日甜品任揀）",
-      "categories": [
-        "cooking",
-        "diy"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 260,
-      "price_text": "每份甜品約 HK$260 起",
-      "district": "灣仔區",
-      "address": "銅鑼灣登龍街 1 號金朝陽中心二期 Midtown 8 樓",
-      "transport_tip": "港鐵銅鑼灣站 A 出口步行 3 分鐘",
-      "lat": 22.2791,
-      "lng": 114.1822,
-      "opening_hours": "每日 10:30 - 22:00（建議提前網上預約）",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "4歲或以上親子同行",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://static.wixstatic.com/media/d8196d_91cc8b479c264e718ab79818cb846800%7Emv2.png/v1/fit/w_2500,h_1330,al_c/d8196d_91cc8b479c264e718ab79818cb846800%7Emv2.png",
-      "summary": "香港首創自助烘焙老字號之一！用具材料一應俱全，專人負責清洗，父母同小朋友一齊整生日蛋糕或馬卡龍，完成仲有精美禮盒拎返屋企。",
-      "source_name": "香港長青烹飪烘焙名單",
-      "source_url": "https://www.bakeyourownhk.com/",
-      "contact": {
-        "organizer": "Bake Your Own 自助烘焙",
-        "booking_url": "https://www.bakeyourownhk.com/",
-        "phone": "3460 3475",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/bakeyourownhk/",
-        "instagram": "bakeyourownhk"
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-cook-abc-k11",
-      "venue_name": "ABC Cooking Studio K11 Art Mall",
-      "title": "尖沙咀 K11 ABC Cooking Studio：日本正宗 ABC Kids 4-8歲兒童專屬料理烘焙班",
-      "categories": [
-        "cooking"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 320,
-      "price_text": "兒童體驗課約 HK$320 起",
-      "district": "油尖旺區",
-      "address": "尖沙咀河內道 18 號 K11 購物藝術館 1 樓 108-109 號舖",
-      "transport_tip": "港鐵尖沙咀站 D3 出口直達 K11 Art Mall",
-      "lat": 22.2975,
-      "lng": 114.1737,
-      "opening_hours": "每日 10:00 - 22:00（需預約課程）",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "4-8歲專屬 Kids 班",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://abc-cooking.com.hk/sites/default/files/styles/300x490/public/images/taxonomy/course_type/2020/05/202012b.jpg",
-      "summary": "日本超人氣廚藝教室！特設 ABC Kids 小童課程，使用安全兒童廚具，由小班導師帶領小朋友獨立完成麵包、甜品或日式料理，極有成功感。",
-      "source_name": "香港長青烹飪烘焙名單",
-      "source_url": "https://abc-cooking.com.hk/",
-      "contact": {
-        "organizer": "ABC Cooking Studio Hong Kong",
-        "booking_url": "https://abc-cooking.com.hk/",
-        "phone": "2336 7022",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/abccooking.hk/",
-        "instagram": "abccookingstudio_hk"
-      },
-      "created_at": "2026-12-12"
-    },
-    {
       "id": "eg-city-gallery-central",
       "venue_name": "展城館 City Gallery",
       "title": "中環展城館：免費全室內巨型香港立體城市模型 + 互動規劃遊戲",
@@ -3295,7 +2935,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HK_City_Gallery_201207.jpg/960px-HK_City_Gallery_201207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.citygallery.gov.hk/images/CG1F.jpeg",
       "summary": "冷氣勁足嘅免費室內寶藏展館！樓高五層有巨型香港城市燈光模型、互動建築拼圖屏幕同天際線影院，落雨天零消費放電一流。",
       "source_name": "規劃署展城館",
       "source_url": "https://www.citygallery.gov.hk/tc/",
@@ -3335,7 +2975,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cha_Kwo_Ling_Promenade_25-09-2026.jpg/960px-Cha_Kwo_Ling_Promenade_25-09-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/common/images/cover_image.jpg",
       "summary": "近年最新最正嘅免費大型海濱遊樂場！以「海濱、林木、自然」為主題，設 8 米高大樹屋滑梯、巨型繩網、嬉水區同維港草地。",
       "source_name": "康文署 LCSD",
       "source_url": "https://www.lcsd.gov.hk/",
@@ -3417,7 +3057,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cattle_Depot_Artist_Village_001.jpg/960px-Cattle_Depot_Artist_Village_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://www.lcsd.gov.hk/en/common/images/cover_image.jpg",
       "summary": "二級歷史紅磚建築群，進駐本地藝術團體不定期辦免費展覽，旁邊牛棚藝術公園仲有大片平坦草地俾小朋友跑跳影相。",
       "source_name": "香港文創工作坊地標",
       "source_url": "https://www.lcsd.gov.hk/",
@@ -3497,7 +3137,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://bbqparty.com.hk/storage/2025/06/未命名設計-11.png",
+      "image_url": "https://bbqparty.com.hk/storage/2026/09/BBQParty-stove.jpg",
       "summary": "開咗十幾年依然超人氣嘅親子燒烤老字號！超過 40 萬呎空間兼設大型遮陽棚唔怕落雨，有港式、韓燒及重慶燒，仲有兒童遊樂設施俾細路放電。",
       "source_name": "香港老字號 BBQ 場名單",
       "source_url": "https://www.bbqparty.com.hk/",
@@ -3508,46 +3148,6 @@
         "whatsapp": "85298026611",
         "facebook": "https://www.facebook.com/bbqpartyhk/",
         "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-bakebe-hk",
-      "venue_name": "Bakebe 自助烘焙",
-      "title": "灣仔／尖沙咀 Bakebe：親子自助蛋糕烘焙體驗（附平板教學）",
-      "categories": [
-        "cooking",
-        "diy"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 280,
-      "price_text": "HK$280 起（按蛋糕款式計）",
-      "district": "灣仔區",
-      "address": "灣仔皇后大道東 200 號利東街 G27 號舖",
-      "transport_tip": "港鐵灣仔站 D 出口步行 2 分鐘",
-      "lat": 22.2755,
-      "lng": 114.172,
-      "opening_hours": "每日 11:00 - 21:00",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "3歲或以上",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": "https://bakebe.com/wp-content/themes/Newspaper/images/flags/us.png",
-      "summary": "人氣粉紅自助烘焙室！跟住平板電腦一步步同小朋友親手整卡通蛋糕或馬卡龍，工具材料全包兼唔使自己洗碗。",
-      "source_name": "香港親子烘焙名單",
-      "source_url": "https://www.bakebe.com/",
-      "contact": {
-        "organizer": "Bakebe 自助烘焙",
-        "booking_url": "https://www.bakebe.com/",
-        "phone": "2117 9622",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/bakebehk/",
-        "instagram": "bakebe_hk"
       },
       "created_at": "2026-12-12"
     },
@@ -3619,7 +3219,7 @@
       "is_limited": false,
       "start_date": null,
       "end_date": null,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Aberdeen_South_Typhoon_Shelter_%28Hong_Kong%29.jpg/960px-Aberdeen_South_Typhoon_Shelter_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://static.wixstatic.com/media/db1985_b1720115b26146f08849ec47bc88eef2%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/db1985_b1720115b26146f08849ec47bc88eef2%7Emv2.jpg",
       "summary": "帶小朋友認識最地道老香港漁民歷史！坐復古曬家艇穿梭香港仔避風塘睇漁船、船廠，再登上全港唯一住家艇博物館打卡。",
       "source_name": "香港漁港文化體驗",
       "source_url": "https://www.aberdeen1773.com/",
@@ -3747,6 +3347,47 @@
       "contact": {
         "organizer": null,
         "booking_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNzIzU2hETjk2ejJ5WUczY2NvVG9vZ1hxU1hnUDRMMG9JMjdpbU1KTmpxQ1JzS1Zubmt2NldxWWM1YnpMYWNndnVUU0hPWUQ4T1FJQUYtSk5wbWtFLVNkYUpOVjF3LVlqOUNDejdrUXJDM3J0ZnFFWlIzaFpHVlNoSXh1N2d3TjExTThXa2YwdDFYSy1lTHRaM2ZseGF1T1Z3MDByc0FUY0J3Z255cDNXdFNuc3kxQWdWTEVGV2tVUHloekFuTzFybk1XMFItWHBCZm5LNGJUYmF4Tno5R3hpV21Ta2I3bldXa29NeEJST21FWGQ3YnhsRy15RS1MVnpLRjBCMlFKSlUwRlZnbzE4Y1dIVmdrNWxEcnJNeWp3bFRIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-ccb73ee56a",
+      "venue_name": "100FUN 樂滿紛激",
+      "title": "100FUN 10,000呎室內兒童遊樂場",
+      "categories": [
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 7,
+      "price_text": "HK$7 起",
+      "district": "荃灣區",
+      "address": "荃灣海濱花園",
+      "transport_tip": "荃灣站 A 出口步行約5分鐘",
+      "lat": 22.36286,
+      "lng": 114.11433,
+      "opening_hours": "10:00-20:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3-12歲",
+      "is_limited": true,
+      "permanent_settled": false,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-31",
+      "image_url": null,
+      "summary": "100FUN 佔地10,000呎的室內主題遊樂場，提供滑梯、球池及互動設施，適合全家同玩，成人與兒童套票僅HK$7起，歡迎即日預訂。",
+      "source_name": "Oh!爸媽",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNT1h6RXNGUERJcm5ZZWRvT0lEcnZ0NDBna21zQ2E2OEVSeFZESTVseTViRkhBbWxnZVNnMXVTNjk1ekJPTU9mYTdPOENuTjYyRl91YlJSWkx6TG5iRUxrcDlkdWItSU42NGFrdVpSaGdmQnVtWG82ajhNN19aTll5bzdwTGs5aWNhLW9QUWI1WS11Z05wbTZJcmtvWDVTRVFIQl9UWnhjV09pbWtkM09GcmdZUXpnRTVXdG4tT3JGZDNIVllDLUJPeW9vNkZwWU5FQzBfNHdOYkJiWi1Qc25NcVo3WlJrUDEwOXkyVWRpVHV1NU9iME9aeUFaR0g0anF5UVoteWVfSjRRRS1aaE5sWGJKbTlwWGRGYnBVc1ZYNXpOelFKTEk5Y3hUS0dBMW00UEttWVYtU0ZQdlNKakVXbU1HOVNYOWUxZFhHenF1anZBcjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "100FUN",
+        "booking_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNT1h6RXNGUERJcm5ZZWRvT0lEcnZ0NDBna21zQ2E2OEVSeFZESTVseTViRkhBbWxnZVNnMXVTNjk1ekJPTU9mYTdPOENuTjYyRl91YlJSWkx6TG5iRUxrcDlkdWItSU42NGFrdVpSaGdmQnVtWG82ajhNN19aTll5bzdwTGs5aWNhLW9QUWI1WS11Z05wbTZJcmtvWDVTRVFIQl9UWnhjV09pbWtkM09GcmdZUXpnRTVXdG4tT3JGZDNIVllDLUJPeW9vNkZwWU5FQzBfNHdOYkJiWi1Qc25NcVo3WlJrUDEwOXkyVWRpVHV1NU9iME9aeUFaR0g0anF5UVoteWVfSjRRRS1aaE5sWGJKbTlwWGRGYnBVc1ZYNXpOelFKTEk5Y3hUS0dBMW00UEttWVYtU0ZQdlNKakVXbU1HOVNYOWUxZFhHenF1anZBcjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -3998,7 +3639,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 0
     },
     {
       "id": "live-34abf8fda6",
@@ -4124,47 +3765,6 @@
       "_missing_runs": 0
     },
     {
-      "id": "live-0889c0024d",
-      "venue_name": "薄鳧林牧場",
-      "title": "薄鳧林牧場毛孩聖誕下午茶與限定親子活動",
-      "categories": [
-        "restaurant",
-        "exhibition"
-      ],
-      "indoor_outdoor": "both",
-      "price_type": "paid",
-      "price_min": 150,
-      "price_text": "按活動收費",
-      "district": "南區",
-      "address": "薄扶林道141號薄鳧林牧場",
-      "transport_tip": "可於港鐵香港站或堅尼地城站轉乘巴士",
-      "lat": 22.26117,
-      "lng": 114.13744,
-      "opening_hours": "上午10時至下午6時",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": true,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-27",
-      "image_url": null,
-      "summary": "百年古蹟薄鳧林牧場首辦毛孩聖誕下午茶及人氣Butter Bar派對，並設有4大限定活動，讓家長與小朋友及寵物共度溫馨聖誕。",
-      "source_name": "shemom.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ01nM1dvTVFJRmNPZmg4WFdpMFV4ekNCSzFoUGg3RXFyc2FHZHIxb2hGRi1jTVdRRzFmOEFBZ2o1MDY5c1c0TXhDbmxNRjBDbjBHYmJfWVBWeUg1Z3Q2M3Bja2xQSWNZSk1tSVZFazVaQmVKdzJ5VXFvWlJKSDlEVENybVpHVzRHRUV1a0RvU3FUVkRfUnVvTFBpelQyRmJ0TFFPNDByME5Yd0E0WlJEc2RjVmNuS3ZFTDc5cVhseWVlbjVsUUs5ekZ0MF8yd0NRRTFXTXpuVEZ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "contact": {
-        "organizer": "薄鳧林牧場",
-        "booking_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ01nM1dvTVFJRmNPZmg4WFdpMFV4ekNCSzFoUGg3RXFyc2FHZHIxb2hGRi1jTVdRRzFmOEFBZ2o1MDY5c1c0TXhDbmxNRjBDbjBHYmJfWVBWeUg1Z3Q2M3Bja2xQSWNZSk1tSVZFazVaQmVKdzJ5VXFvWlJKSDlEVENybVpHVzRHRUV1a0RvU3FUVkRfUnVvTFBpelQyRmJ0TFFPNDByME5Yd0E0WlJEc2RjVmNuS3ZFTDc5cVhseWVlbjVsUUs5ekZ0MF8yd0NRRTFXTXpuVEZ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12",
-      "_missing_runs": 2
-    },
-    {
       "id": "eg-yung-shue-o-raft",
       "venue_name": "榕樹澳魚排",
       "title": "西貢榕樹澳休閒魚排（魚樂會 / Private Corner）：平靜內灣親子釣魚",
@@ -4201,48 +3801,6 @@
         "whatsapp": null,
         "facebook": null,
         "instagram": null
-      },
-      "created_at": "2026-12-12"
-    },
-    {
-      "id": "eg-yoho-mall",
-      "venue_name": "YOHO MALL 形點",
-      "title": "元朗 YOHO MALL 形點：免費戶外兒童滑梯公園 + 週末商場親子優惠",
-      "categories": [
-        "deals",
-        "park",
-        "playroom"
-      ],
-      "indoor_outdoor": "both",
-      "price_type": "free",
-      "price_min": 0,
-      "price_text": "免費入場",
-      "district": "元朗區",
-      "address": "元朗朗日路 9 號 YOHO MALL I 園林廣場",
-      "transport_tip": "港鐵元朗站 F / K 出口直達・設大型停車場",
-      "lat": 22.4453,
-      "lng": 114.0357,
-      "opening_hours": "每日 10:00 - 22:00",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "全齡適合",
-      "is_limited": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": null,
-      "summary": "新界西旗艦親子商場！戶外「形點園林」設有免費大型特色滑梯及攀爬區，室內中庭定期舉辦卡通打卡展、工作坊及親子餐飲禮遇。",
-      "source_name": "香港親子商場名單",
-      "source_url": "https://www.yohomall.hk/",
-      "contact": {
-        "organizer": "YOHO MALL 形點",
-        "booking_url": "https://www.yohomall.hk/",
-        "phone": "2554 0023",
-        "whatsapp": null,
-        "facebook": "https://www.facebook.com/YOHOMALLHK/",
-        "instagram": "yohomallhk"
       },
       "created_at": "2026-12-12"
     },
@@ -4284,6 +3842,47 @@
         "whatsapp": null,
         "facebook": null,
         "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-the-wai-taiwai",
+      "venue_name": "圍方 The Wai",
+      "title": "大圍圍方 The Wai：室內大型單車停車場 + 週末親子音樂工作坊及商場優惠",
+      "categories": [
+        "deals",
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "沙田區",
+      "address": "沙田大圍車公廟路 18 號",
+      "transport_tip": "港鐵大圍站 B 出口直達・設大型停車場及單車泊位",
+      "lat": 22.3728,
+      "lng": 114.1786,
+      "opening_hours": "每日 10:00 - 22:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "大圍站上蓋超方便親子新商場！設 5 萬呎戶外綠化空間、室內兒童遊樂設施同多間親子餐廳，落完單車徑過嚟歎冷氣食飯最夾。",
+      "source_name": "香港親子商場名單",
+      "source_url": "https://www.thewaimall.com/tc/",
+      "contact": {
+        "organizer": "圍方 The Wai",
+        "booking_url": "https://www.thewaimall.com/tc/",
+        "phone": "2567 9766",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/TheWaiHK/",
+        "instagram": "thewaihk"
       },
       "created_at": "2026-12-12"
     },
@@ -4446,6 +4045,46 @@
       "created_at": "2026-12-12"
     },
     {
+      "id": "eg-sai-yuen-cheung-chau",
+      "venue_name": "長洲西園",
+      "title": "長洲西園農莊：觀星露營體驗 + 羊咩咩餵飼 + 樹頂走廊",
+      "categories": [
+        "farm",
+        "playroom"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "paid",
+      "price_min": 40,
+      "price_text": "日間入場 HK$40 起（活動另計）",
+      "district": "離島區",
+      "address": "長洲西灣 DD CC Lot 12 西園",
+      "transport_tip": "中環 5 號碼頭搭船至長洲，再步行約 20 分鐘或轉街渡往西灣",
+      "lat": 22.2012,
+      "lng": 114.0189,
+      "opening_hours": "每日 09:30 - 18:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲或以上",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "佔地 11 英畝嘅離島歷奇農莊，設有非洲鼓工作坊、樹頂走廊、弓防箭、原野手工製作同親近羊咩咩，亦設特色 Glamping。",
+      "source_name": "香港親子農莊名單",
+      "source_url": "https://www.saiyuen.com/",
+      "contact": {
+        "organizer": "西園 Saiyuen",
+        "booking_url": "https://www.saiyuen.com/",
+        "phone": "2981 1010",
+        "whatsapp": "85252216000",
+        "facebook": "https://www.facebook.com/saiyuenfarm/",
+        "instagram": "saiyuenfarm"
+      },
+      "created_at": "2026-12-12"
+    },
+    {
       "id": "eg-rest-subtle-island",
       "venue_name": "Subtle Island 旺角",
       "title": "旺角 Subtle Island 沙灘主題親子餐廳：全室內人造幼白沙灘玩沙食飯",
@@ -4603,6 +4242,46 @@
         "booking_url": null,
         "phone": "2383 3322",
         "whatsapp": "85290926580",
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-rest-pizzaexpress-stanley",
+      "venue_name": "PizzaExpress 赤柱廣場親子海景店",
+      "title": "赤柱廣場 PizzaExpress 海景店：經典兒童 Piccolo 餐 + 門外海盜船免費遊樂場",
+      "categories": [
+        "restaurant"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "paid",
+      "price_min": 98,
+      "price_text": "兒童套餐 HK$98 起（含薄餅/意粉 + 甜品飲品）",
+      "district": "南區",
+      "address": "香港赤柱佳美道 23 號赤柱廣場 2 樓 203 號舖",
+      "transport_tip": "中環乘 6 / 6X / 260 巴士直達赤柱廣場・設停車場",
+      "lat": 22.2188,
+      "lng": 114.2094,
+      "opening_hours": "每日 11:30 - 21:30",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "帶小朋友去赤柱玩必食首選！免費送畫畫填色紙同蠟筆，兒童餐份量足有齊沙律薄餅雪糕，行出兩步就係赤柱廣場海盜船遊樂場同海濱。",
+      "source_name": "香港親子餐廳名單",
+      "source_url": "https://www.pizzaexpress.com.hk/",
+      "contact": {
+        "organizer": "PizzaExpress 赤柱廣場店",
+        "booking_url": "https://www.pizzaexpress.com.hk/",
+        "phone": "2813 1303",
+        "whatsapp": null,
         "facebook": null,
         "instagram": null
       },
@@ -6175,6 +5854,46 @@
       "created_at": "2026-12-12"
     },
     {
+      "id": "eg-long-ping-strawberry",
+      "venue_name": "朗屏士多啤梨葡萄園",
+      "title": "元朗朗屏士多啤梨葡萄園：免費入場即摘日本士多啤梨 + 餵羊",
+      "categories": [
+        "farm"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場（採摘按磅計費）",
+      "district": "元朗區",
+      "address": "元朗大棠路大棠村（牌坊後面球場側）",
+      "transport_tip": "港鐵朗屏站轉乘 K66 巴士至大棠山道落車步行 5 分鐘",
+      "lat": 22.4239,
+      "lng": 114.0226,
+      "opening_hours": "每日 08:00 - 18:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "免入場費人氣果園！冬季可以親手摘多款日本品種士多啤梨，春夏有提子同車厘茄，場內仲可以餵山羊仔。",
+      "source_name": "香港親子農莊名單",
+      "source_url": "https://www.yl.hk/lpsb/",
+      "contact": {
+        "organizer": "朗屏士多啤梨葡萄園",
+        "booking_url": "https://www.yl.hk/lpsb/",
+        "phone": "9251 8926",
+        "whatsapp": "85292518926",
+        "facebook": "https://www.facebook.com/lpsb.hk/",
+        "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
       "id": "eg-kau-sai-wan-raft",
       "venue_name": "滘西灣休閒垂釣樂園",
       "title": "西貢滘西灣休閒垂釣樂園魚排：新手親子釣魚 + 海上歎 BBQ",
@@ -6251,6 +5970,47 @@
         "phone": null,
         "whatsapp": null,
         "facebook": "https://www.facebook.com/RedBrickHouseKamTin/",
+        "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-kamtin-country-club",
+      "venue_name": "錦田鄉村俱樂部",
+      "title": "元朗錦田鄉村俱樂部：任食港式 BBQ + 免費入場餵羊仔 + 碰碰車",
+      "categories": [
+        "bbq",
+        "farm"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "paid",
+      "price_min": 138,
+      "price_text": "免費入園（BBQ 小童約 HK$138 / 成人 HK$188 起）",
+      "district": "元朗區",
+      "address": "元朗錦田水尾村 230 號",
+      "transport_tip": "港鐵錦上路站轉乘 601 小巴或的士 5 分鐘・設大型收費停車場",
+      "lat": 22.4487,
+      "lng": 114.0617,
+      "opening_hours": "每日 10:00 - 18:00（BBQ 至 21:00）",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "元朗超老牌親子放電勝地！免入場費，有大片草地俾細路玩風箏、充氣彈床、兒童車、餵兔仔山羊，仲有遮雨棚 BBQ 區。",
+      "source_name": "香港特色BBQ名單",
+      "source_url": "https://www.yl.hk/ktcc/",
+      "contact": {
+        "organizer": "錦田鄉村俱樂部",
+        "booking_url": "https://www.yl.hk/ktcc/",
+        "phone": "2442 0909",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/ktcc.hk/",
         "instagram": null
       },
       "created_at": "2026-12-12"
@@ -8141,6 +7901,47 @@
       "created_at": "2026-12-12"
     },
     {
+      "id": "eg-happy-garden-farm",
+      "venue_name": "開心花園農莊",
+      "title": "元朗大棠開心花園農莊：四驅車 + 巨型充氣城堡 + 燒烤場",
+      "categories": [
+        "farm",
+        "bbq"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "paid",
+      "price_min": 138,
+      "price_text": "BBQ 及入場套票約 HK$138 起",
+      "district": "元朗區",
+      "address": "元朗大棠山道 24 號（大棠山道牌坊入）",
+      "transport_tip": "港鐵朗屏站轉 K66 巴士・設大型收費停車場",
+      "lat": 22.4209,
+      "lng": 114.0198,
+      "opening_hours": "週五至日及公眾假期 11:00 - 22:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "元朗超人氣大型親子燒烤農莊！場內有多座巨型充氣滑梯彈床、兒童越野車、滑草坡同羊咩咩餵飼，燒完嘢食夠細路放電全日。",
+      "source_name": "香港親子農莊名單",
+      "source_url": "https://www.yl.hk/hgf/",
+      "contact": {
+        "organizer": "開心花園農莊",
+        "booking_url": "https://www.yl.hk/hgf/",
+        "phone": "9868 5420",
+        "whatsapp": "85298685420",
+        "facebook": "https://www.facebook.com/HappyGardenFarm/",
+        "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
       "id": "eg-diy-pottery-kwuntong",
       "venue_name": "觀塘老字號拉坯陶藝工作室群",
       "title": "觀塘工廈親子拉坯陶藝體驗：親手玩泥巴手捏陶杯 + 電動拉坯機創作",
@@ -8222,6 +8023,46 @@
       "created_at": "2026-12-12"
     },
     {
+      "id": "eg-d2-place-market",
+      "venue_name": "D2 Place",
+      "title": "荔枝角 D2 Place：週末全室內文創手作市集 + DIY 體驗坊",
+      "categories": [
+        "diy",
+        "deals"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "市集免費入場（現場 DIY 另計）",
+      "district": "深水埗區",
+      "address": "九龍荔枝角長義街 9 號 D2 Place 一期及二期",
+      "transport_tip": "港鐵荔枝角站 D2 出口步行 1 分鐘即達",
+      "lat": 22.3364,
+      "lng": 114.1481,
+      "opening_hours": "週末市集一般為 13:00 - 20:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "全港最密舉辦室內週末市集嘅商場！每星期有唔同主題，雲集本地獨立手作攤檔、親子繪畫攤位同限時商場優惠，落雨都照行。",
+      "source_name": "香港文創工作坊地標",
+      "source_url": "https://www.d2place.com/",
+      "contact": {
+        "organizer": "D2 Place",
+        "booking_url": "https://www.d2place.com/",
+        "phone": "3620 3098",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/D2Place/",
+        "instagram": "d2place"
+      },
+      "created_at": "2026-12-12"
+    },
+    {
       "id": "eg-cube-o-tsuenwan",
       "venue_name": "浩海立方探游館 Cube O",
       "title": "荃灣西浩海立方探游館：香港首個商場水母水族館 + 海洋放電遊戲區",
@@ -8299,6 +8140,125 @@
         "whatsapp": null,
         "facebook": "https://www.facebook.com/keewahstudio/",
         "instagram": "keewahstudio"
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-cook-homebaking-d2",
+      "venue_name": "Home.焙小日子 荔枝角 D2 Place",
+      "title": "荔枝角 D2 Place Home.焙小日子：台灣人氣自助烘焙教室（平板教學零失敗整蛋糕）",
+      "categories": [
+        "cooking",
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 280,
+      "price_text": "每份甜品約 HK$280 起（親子同行加位約 HK$90）",
+      "district": "深水埗區",
+      "address": "荔枝角長順街 15 號 D2 Place 二期 3 樓 305 號舖",
+      "transport_tip": "港鐵荔枝角站 D2 出口步行 2 分鐘",
+      "lat": 22.3366,
+      "lng": 114.1476,
+      "opening_hours": "每日 10:00 - 22:00（建議預約）",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲或以上親子同行",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "唔使自己買材料洗碗嘅人氣自助烘焙店！過百款造型蛋糕曲奇選擇，跟住平板步驟影片一步步整，場內職員隨時幫手，新手爸媽都零失敗。",
+      "source_name": "香港長青烹飪烘焙名單",
+      "source_url": "https://www.homebakingday.com/",
+      "contact": {
+        "organizer": "Home.焙小日子 香港店",
+        "booking_url": "https://www.homebakingday.com/",
+        "phone": "3997 3485",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/homebakingdayhk/",
+        "instagram": "homebakingdayhk"
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-cook-byo-cwb",
+      "venue_name": "BYO 自助烘焙 銅鑼灣旗艦店",
+      "title": "銅鑼灣 BYO 自助烘焙：老字號香港自助蛋糕教室（過百款卡通/節日甜品任揀）",
+      "categories": [
+        "cooking",
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 260,
+      "price_text": "每份甜品約 HK$260 起",
+      "district": "灣仔區",
+      "address": "銅鑼灣登龍街 1 號金朝陽中心二期 Midtown 8 樓",
+      "transport_tip": "港鐵銅鑼灣站 A 出口步行 3 分鐘",
+      "lat": 22.2791,
+      "lng": 114.1822,
+      "opening_hours": "每日 10:30 - 22:00（建議提前網上預約）",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "4歲或以上親子同行",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "香港首創自助烘焙老字號之一！用具材料一應俱全，專人負責清洗，父母同小朋友一齊整生日蛋糕或馬卡龍，完成仲有精美禮盒拎返屋企。",
+      "source_name": "香港長青烹飪烘焙名單",
+      "source_url": "https://www.bakeyourownhk.com/",
+      "contact": {
+        "organizer": "Bake Your Own 自助烘焙",
+        "booking_url": "https://www.bakeyourownhk.com/",
+        "phone": "3460 3475",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/bakeyourownhk/",
+        "instagram": "bakeyourownhk"
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-cook-abc-k11",
+      "venue_name": "ABC Cooking Studio K11 Art Mall",
+      "title": "尖沙咀 K11 ABC Cooking Studio：日本正宗 ABC Kids 4-8歲兒童專屬料理烘焙班",
+      "categories": [
+        "cooking"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 320,
+      "price_text": "兒童體驗課約 HK$320 起",
+      "district": "油尖旺區",
+      "address": "尖沙咀河內道 18 號 K11 購物藝術館 1 樓 108-109 號舖",
+      "transport_tip": "港鐵尖沙咀站 D3 出口直達 K11 Art Mall",
+      "lat": 22.2975,
+      "lng": 114.1737,
+      "opening_hours": "每日 10:00 - 22:00（需預約課程）",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "4-8歲專屬 Kids 班",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "日本超人氣廚藝教室！特設 ABC Kids 小童課程，使用安全兒童廚具，由小班導師帶領小朋友獨立完成麵包、甜品或日式料理，極有成功感。",
+      "source_name": "香港長青烹飪烘焙名單",
+      "source_url": "https://abc-cooking.com.hk/",
+      "contact": {
+        "organizer": "ABC Cooking Studio Hong Kong",
+        "booking_url": "https://abc-cooking.com.hk/",
+        "phone": "2336 7022",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/abccooking.hk/",
+        "instagram": "abccookingstudio_hk"
       },
       "created_at": "2026-12-12"
     },
@@ -8462,6 +8422,46 @@
         "whatsapp": null,
         "facebook": null,
         "instagram": null
+      },
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "eg-bakebe-hk",
+      "venue_name": "Bakebe 自助烘焙",
+      "title": "灣仔／尖沙咀 Bakebe：親子自助蛋糕烘焙體驗（附平板教學）",
+      "categories": [
+        "cooking",
+        "diy"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 280,
+      "price_text": "HK$280 起（按蛋糕款式計）",
+      "district": "灣仔區",
+      "address": "灣仔皇后大道東 200 號利東街 G27 號舖",
+      "transport_tip": "港鐵灣仔站 D 出口步行 2 分鐘",
+      "lat": 22.2755,
+      "lng": 114.172,
+      "opening_hours": "每日 11:00 - 21:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲或以上",
+      "is_limited": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "人氣粉紅自助烘焙室！跟住平板電腦一步步同小朋友親手整卡通蛋糕或馬卡龍，工具材料全包兼唔使自己洗碗。",
+      "source_name": "香港親子烘焙名單",
+      "source_url": "https://www.bakebe.com/",
+      "contact": {
+        "organizer": "Bakebe 自助烘焙",
+        "booking_url": "https://www.bakebe.com/",
+        "phone": "2117 9622",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/bakebehk/",
+        "instagram": "bakebe_hk"
       },
       "created_at": "2026-12-12"
     },
