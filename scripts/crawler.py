@@ -16,6 +16,7 @@ Upgrades:
 """
 
 import hashlib
+import html
 import json
 import os
 import re
@@ -24,7 +25,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
-from urllib.parse import quote, urljoin, urlparse
+from urllib.parse import quote, quote_plus, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -514,7 +515,7 @@ def fetch_wikimedia_photo(query: str, photo_cache: Dict[str, str]) -> Optional[s
     return None
 
 
-def inspect_activity_page(url: str) -> Dict[str, Any]:
+def inspect_activity_page(url: str, timeout: int = 10) -> Dict[str, Any]:
     real_url = decode_google_news_url(url)
     info: Dict[str, Any] = {
         "text": "",
@@ -528,7 +529,7 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         "http_status": None,
         "closure_detected": False,
     }
-    resp = safe_get(real_url, timeout=10)
+    resp = safe_get(real_url, timeout=timeout)
     if not resp:
         return info
     info["http_status"] = resp.status_code
@@ -1231,10 +1232,11 @@ def run_closure_radar(venues_map: Dict[str, Dict[str, Any]]) -> Tuple[List[Dict[
     try:
         resp = safe_get(rss_url, timeout=11)
         if resp and resp.status_code == 200:
-            feed = feedparser.parse(resp.content)
-            for entry in feed.entries[:20]:
+            root = ET.fromstring(resp.content)
+            for entry in root.findall(".//item")[:20]:
                 checked_articles += 1
-                raw_title = html.unescape(entry.get("title", "")).strip()
+                raw_title = html.unescape((entry.findtext("title") or "")).strip()
+                link_url = (entry.findtext("link") or "").strip()
                 clean_title = re.sub(r"\s*[-–|]\s*[^-–|]{2,25}$", "", raw_title).strip()
                 low_title = clean_title.lower()
                 if not any(kw in low_title for kw in ("結業", "停業", "最後營業", "執笠", "撤出")):
@@ -1249,7 +1251,7 @@ def run_closure_radar(venues_map: Dict[str, Dict[str, Any]]) -> Tuple[List[Dict[
                             "venue_name": vname,
                             "reason": "新聞疑似結業報道",
                             "news_title": clean_title[:80],
-                            "news_url": entry.get("link", ""),
+                            "news_url": link_url,
                             "detected_at": TODAY_STR,
                         })
     except Exception:
@@ -1340,7 +1342,7 @@ def main() -> None:
                 else:
                     # Priority 1: Official venue website og:image (most accurate!)
                     if can_inspect_official:
-                        pinfo = inspect_activity_page(src_url)
+                        pinfo = inspect_activity_page(src_url, timeout=6)
                         if pinfo.get("closure_detected"):
                             closure_alerts.append({
                                 "venue_id": v["id"],
