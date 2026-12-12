@@ -1,22 +1,6 @@
-const CACHE_NAME = 'r-play-v2.1.0';
-const CORE_ASSETS = [
-  './',
-  './index.html',
-  './css/style.css',
-  './js/app.js',
-  './manifest.json',
-  './assets/logo-r.svg',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
-  './data/activities.json',
-  './data/status.json'
-];
+const CACHE_NAME = 'r-play-v2.2.0';
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).catch(() => {})
-  );
   self.skipWaiting();
 });
 
@@ -30,8 +14,18 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  if (url.pathname.endsWith('.json')) {
+  if (url.origin !== location.origin) return;
+
+  // Network-first for HTML, JS, CSS, JSON so users ALWAYS get latest UI & data immediately
+  if (
+    url.pathname.endsWith('/') ||
+    url.pathname.endsWith('.html') ||
+    url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.css') ||
+    url.pathname.endsWith('.json')
+  ) {
     event.respondWith(
       fetch(event.request)
         .then((res) => {
@@ -44,9 +38,15 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.origin === location.origin) {
-    event.respondWith(
-      caches.match(event.request).then((cached) => cached || fetch(event.request))
-    );
-  }
+  // Cache-first for static icons & cover illustrations
+  event.respondWith(
+    caches.match(event.request).then((cached) =>
+      cached ||
+      fetch(event.request).then((res) => {
+        const clone = res.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        return res;
+      })
+    )
+  );
 });

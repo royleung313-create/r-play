@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_diy_2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF4FF"/>
+      <stop offset="100%" stop-color="#E9D5FF"/>
+    </linearGradient>
+    <clipPath id="clip_diy_2">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_diy_2)">
+    <rect width="400" height="260" fill="url(#bg_diy_2)"/>
+    
+      <circle cx="70" cy="54" r="64" fill="#F0ABFC" fill-opacity="0.35"/>
+      <rect x="74" y="64" width="252" height="148" rx="24" fill="#FFFFFF" fill-opacity="0.88"/>
+      <!-- Craft papers, origami & scissors -->
+      <polygon points="120,165 156,96 196,165" fill="#F43F5E"/>
+      <polygon points="156,96 196,165 210,122" fill="#FB7185"/>
+      <rect x="206" y="108" width="66" height="58" rx="10" fill="#FDE047" transform="rotate(8 239 137)"/>
+      <circle cx="242" cy="138" r="14" fill="#38BDF8"/>
+      <circle cx="130" cy="186" r="11" fill="#A855F7"/>
+      <circle cx="164" cy="186" r="11" fill="#22C55E"/>
+      <circle cx="198" cy="186" r="11" fill="#F97316"/>
+      <polygon points="294,76 299,88 312,89 302,97 305,110 294,103 283,110 286,97 276,89 289,88" fill="#F59E0B"/>
+    
+    <!-- Subtle bottom-right illustration tag -->
+    <rect x="292" y="222" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="307" cy="235" r="4" fill="#9333EA"/>
+    <text x="346" y="240" text-anchor="middle" fill="#9333EA" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">手作體驗</text>
+  </g>
+</svg>

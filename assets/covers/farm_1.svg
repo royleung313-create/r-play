@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_farm_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#BBF7D0"/>
+    </linearGradient>
+    <clipPath id="clip_farm_1">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_farm_1)">
+    <rect width="400" height="260" fill="url(#bg_farm_1)"/>
+    
+      <!-- Sunny rolling hills & red barn -->
+      <circle cx="326" cy="54" r="26" fill="#FACC15"/>
+      <path d="M0 194 Q100 138 210 176 T400 166 L400 260 L0 260 Z" fill="#4ADE80"/>
+      <path d="M0 218 Q150 176 280 206 T400 198 L400 260 L0 260 Z" fill="#22C55E"/>
+      <polygon points="122,126 184,74 246,126" fill="#DC2626"/>
+      <rect x="134" y="126" width="100" height="68" fill="#EF4444"/>
+      <rect x="164" y="148" width="40" height="46" rx="4" fill="#FEF3C7"/>
+      <line x1="164" y1="148" x2="204" y2="194" stroke="#B45309" stroke-width="3"/>
+      <line x1="204" y1="148" x2="164" y2="194" stroke="#B45309" stroke-width="3"/>
+      <!-- Little fluffy sheep -->
+      <circle cx="292" cy="176" r="15" fill="#FFFFFF"/>
+      <circle cx="308" cy="174" r="16" fill="#FFFFFF"/>
+      <circle cx="278" cy="176" r="10" fill="#334155"/>
+    
+    <!-- Subtle bottom-right illustration tag -->
+    <rect x="292" y="222" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="307" cy="235" r="4" fill="#15803D"/>
+    <text x="346" y="240" text-anchor="middle" fill="#15803D" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">親子農莊</text>
+  </g>
+</svg>

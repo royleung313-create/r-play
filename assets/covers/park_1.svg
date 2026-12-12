@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_park_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#99F6E4"/>
+    </linearGradient>
+    <clipPath id="clip_park_1">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_park_1)">
+    <rect width="400" height="260" fill="url(#bg_park_1)"/>
+    
+      <circle cx="330" cy="52" r="26" fill="#FBBF24"/>
+      <path d="M0 190 Q120 154 240 184 T400 176 L400 260 L0 260 Z" fill="#34D399"/>
+      <!-- Lush Park Trees & Kite -->
+      <rect x="116" y="142" width="18" height="52" rx="4" fill="#92400E"/>
+      <circle cx="125" cy="122" r="34" fill="#10B981"/>
+      <circle cx="98" cy="132" r="24" fill="#059669"/>
+      <rect x="256" y="152" width="14" height="40" rx="4" fill="#92400E"/>
+      <circle cx="263" cy="134" r="26" fill="#14B8A6"/>
+      <polygon points="214,54 238,76 214,104 190,76" fill="#F43F5E"/>
+      <path d="M214 104 Q200 132 224 156" fill="none" stroke="#64748B" stroke-width="2.5"/>
+    
+    <!-- Subtle bottom-right illustration tag -->
+    <rect x="292" y="222" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="307" cy="235" r="4" fill="#0F766E"/>
+    <text x="346" y="240" text-anchor="middle" fill="#0F766E" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">戶外公園</text>
+  </g>
+</svg>

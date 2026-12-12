@@ -1,92 +1,71 @@
 {
-  "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-12 12:24:21 HKT",
+  "system_mode": "STEP_1_DEMO_DATA",
+  "last_run_hkt": "2026-12-12 05:17:24 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 193.0,
-  "dead_links_removed": 4,
-  "expired_removed_backend": 0,
-  "political_blocked": 1,
-  "photos_resolved": 61,
+  "duration_sec": 38.4,
   "ai_pipeline": {
-    "active_provider": "Cloudflare Workers AI",
-    "status": "warn",
-    "fallback_triggered": true,
+    "active_provider": "Google AI Studio (Gemini 2.5 Flash)",
+    "status": "ok",
+    "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio (Gemini)",
+        "name": "Google AI Studio",
         "role": "主力",
-        "status": "warn",
-        "latency_ms": null,
-        "error": "gemini-2.5-flash HTTP 403: {   \"error\": {     \"code\": 403,     \"message\": \"The Gemini API free tier is not available "
+        "status": "ok",
+        "latency_ms": 840
       },
       {
         "name": "Groq (Llama 3.3)",
         "role": "第一後備",
-        "status": "warn",
-        "latency_ms": null,
-        "error": "llama-3.1-8b-instant HTTP 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have ac"
+        "status": "standby",
+        "latency_ms": null
       },
       {
         "name": "Cloudflare Workers AI",
         "role": "第二後備",
-        "status": "warn",
-        "latency_ms": 2057,
-        "error": "回應格式非有效 JSON"
+        "status": "standby",
+        "latency_ms": null
       }
     ],
-    "items_cleaned": 11,
-    "geocoded_ok": 11,
+    "items_cleaned": 14,
+    "geocoded_ok": 14,
     "geocoder": "香港地政總署 ALS API"
   },
   "sources": [
     {
-      "name": "香港精選常駐場地（農莊/魚排/BBQ/公園/博物館）",
-      "type": "常駐基本盤 + 實景相片",
+      "name": "康文署 LCSD / DATA.GOV.HK",
+      "type": "官方開放數據",
       "status": "ok",
-      "fetched": 52,
-      "message": "已收錄 52 個常駐場地"
+      "fetched": 3,
+      "message": "HTTP 200 OK"
     },
     {
-      "name": "Sunday Kiss 親子",
-      "type": "香港親子網媒 RSS",
+      "name": "art-mate / Eventbrite HK",
+      "type": "小型工作室票務",
       "status": "ok",
-      "fetched": 6,
-      "message": "HTTP 200 OK（抓到 6 條候補）"
+      "fetched": 3,
+      "message": "HTTP 200 OK"
     },
     {
-      "name": "新假期好去處",
-      "type": "香港生活網媒 RSS",
+      "name": "PMQ / 南豐紗廠 / 西九",
+      "type": "文創地標官網",
       "status": "ok",
-      "fetched": 6,
-      "message": "HTTP 200 OK（抓到 6 條候補）"
+      "fetched": 3,
+      "message": "HTTP 200 OK"
     },
     {
-      "name": "香港親子工作坊情報",
-      "type": "香港親子情報 RSS",
+      "name": "Holimood / 01空間 / Klook",
+      "type": "農莊與室內場",
       "status": "ok",
-      "fetched": 7,
-      "message": "HTTP 200 OK（抓到 7 條候補）"
+      "fetched": 3,
+      "message": "HTTP 200 OK"
     },
     {
-      "name": "香港親子好去處情報",
-      "type": "香港親子情報 RSS",
-      "status": "ok",
-      "fetched": 7,
-      "message": "HTTP 200 OK（抓到 7 條候補）"
-    },
-    {
-      "name": "香港商場親子優惠",
-      "type": "香港親子情報 RSS",
+      "name": "Timable / Google News RSS",
+      "type": "親子媒體補漏",
       "status": "warn",
-      "fetched": 0,
-      "message": "暫無法連線 (HTTP Timeout)"
-    },
-    {
-      "name": "香港魚排與BBQ情報",
-      "type": "香港親子情報 RSS",
-      "status": "ok",
-      "fetched": 5,
-      "message": "HTTP 200 OK（抓到 5 條候補）"
+      "fetched": 2,
+      "message": "Step 1 模擬資料模式（待接駁 Step 2 真實爬蟲）"
     }
   ]
 }

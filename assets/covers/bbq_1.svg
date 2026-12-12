@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_bbq_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+    <clipPath id="clip_bbq_1">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_bbq_1)">
+    <rect width="400" height="260" fill="url(#bg_bbq_1)"/>
+    
+      <circle cx="332" cy="56" r="30" fill="#FB923C" fill-opacity="0.45"/>
+      <rect x="0" y="198" width="400" height="62" fill="#86EFAC" fill-opacity="0.5"/>
+      <!-- Kettle BBQ Grill & Warm Flames -->
+      <path d="M136 132 L264 132 C260 172 232 188 200 188 C168 188 140 172 136 132 Z" fill="#334155"/>
+      <line x1="164" y1="184" x2="148" y2="224" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+      <line x1="236" y1="184" x2="252" y2="224" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+      <line x1="128" y1="128" x2="272" y2="128" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M200 62 C224 84 230 102 218 118 C208 128 192 128 182 118 C170 102 176 84 200 62 Z" fill="#F97316"/>
+      <path d="M200 82 C212 96 214 106 208 114 C203 119 197 119 192 114 C186 106 188 96 200 82 Z" fill="#FDE047"/>
+    
+    <!-- Subtle bottom-right illustration tag -->
+    <rect x="292" y="222" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="307" cy="235" r="4" fill="#C2410C"/>
+    <text x="346" y="240" text-anchor="middle" fill="#C2410C" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">親子BBQ</text>
+  </g>
+</svg>

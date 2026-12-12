@@ -1626,3 +1626,63 @@ body.mode-map .main-content {
   color: #1D4ED8;
   border-color: #BFDBFE;
 }
+
+
+/* =========================================================
+   STEP 4 FIXES: Anti-Double-Tap-Zoom for iOS + Media Button
+   ========================================================= */
+button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
+  touch-action: manipulation;
+}
+
+.brand-btn.pressing {
+  transform: scale(0.92);
+  opacity: 0.85;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-book-article {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #1E293B;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 800;
+  padding: 13px 14px;
+  border-radius: 13px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 9px;
+}
+
+.btn-book-phone-primary {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: var(--r-red);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 800;
+  padding: 13px 14px;
+  border-radius: 13px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(229, 37, 33, 0.24);
+  margin-bottom: 9px;
+}
+
+.media-notice-pill {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748B;
+  background: #F1F5F9;
+  padding: 2px 8px;
+  border-radius: 999px;
+}

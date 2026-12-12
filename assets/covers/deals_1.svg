@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_deals_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#FECDD3"/>
+    </linearGradient>
+    <clipPath id="clip_deals_1">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_deals_1)">
+    <rect width="400" height="260" fill="url(#bg_deals_1)"/>
+    
+      <circle cx="64" cy="56" r="56" fill="#FDA4AF" fill-opacity="0.4"/>
+      <!-- Gift Box & Sparkles -->
+      <rect x="136" y="106" width="128" height="100" rx="14" fill="#E11D48"/>
+      <rect x="126" y="86" width="148" height="28" rx="8" fill="#F43F5E"/>
+      <rect x="188" y="86" width="24" height="120" fill="#FDE047"/>
+      <path d="M200 86 C174 52 148 72 178 86 Z" fill="#FACC15"/>
+      <path d="M200 86 C226 52 252 72 222 86 Z" fill="#FACC15"/>
+      <polygon points="312,68 318,82 333,83 321,92 325,107 312,98 299,107 303,92 291,83 306,82" fill="#FACC15"/>
+      <circle cx="96" cy="158" r="10" fill="#38BDF8"/>
+    
+    <!-- Subtle bottom-right illustration tag -->
+    <rect x="292" y="222" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="307" cy="235" r="4" fill="#BE123C"/>
+    <text x="346" y="240" text-anchor="middle" fill="#BE123C" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">親子優惠</text>
+  </g>
+</svg>
