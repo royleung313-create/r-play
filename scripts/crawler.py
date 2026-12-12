@@ -120,8 +120,34 @@ ACTIVITY_TITLE_WHITELIST = [
 
 BAD_IMAGE_PATTERNS = [
     "googleusercontent.com", "news.google.", "gstatic.com", "google.com/images",
-    "favicon", "logo", "placeholder", "1x1", "pixel", "default-share", "spacer.gif"
+    "favicon", "logo", "placeholder", "1x1", "pixel", "default-share", "spacer.gif",
+    ".svg", "blank", "transparent", "avatar", "spinner", "loading", "icon-", "/icons/",
+    "qrcode", "qr-code", "wechat", "no-image", "no_image", "default.jpg", "default.png"
 ]
+
+BAD_WIKI_TITLE_KEYWORDS = (
+    "map", "logo", "icon", "diagram", "plan", ".svg", ".pdf",
+    "bmi", "scale", "weight", "toilet", "washroom", "sign", "notice", "poster",
+    "truck", "lorry", "bus", "car", "taxi", "road", "street", "mtr", "exit",
+    "ancestral", "temple", "shrine", "food republic", "muji", "market", "wet market",
+    "parking", "carpark", "construction", "hoarding", "lift", "escalator"
+)
+
+FAST_FOOD_CHAINS = (
+    "麥當勞", "mcdonald", "kfc", "肯德基", "大家樂", "大快活", "美心mx",
+    "吉野家", "pizza hut", "必勝客", "薩莉亞", "爭鮮", "譚仔", "元氣壽司",
+    "太興", "敏華冰廳", "burger king", "jollibee", "快樂蜂", "popeyes", "subway"
+)
+
+MEMBERSHIP_PROMO_TERMS = (
+    "親子會", "入會", "會員", "送餐具", "陶瓷餐具", "換購", "積分", "印花",
+    "優惠券", "現金券", "電子券", "外賣", "套餐優惠", "早餐優惠", "下午茶優惠"
+)
+
+CLOSURE_NOTICE_PHRASES = (
+    "光榮結業", "正式結業", "永久停業", "永久結業", "結束營業", "停止營業",
+    "已結業", "已經結業", "現已結業", "permanently closed", "closed permanently"
+)
 
 NEWS_DOMAINS = (
     "hket.com", "hk01.com", "sundaykiss.com", "weekendhk.com", "etnet.com.hk",
@@ -219,7 +245,64 @@ def is_valid_photo_url(url: Optional[str]) -> bool:
     if not url or not isinstance(url, str):
         return False
     low = url.strip().lower()
-    return low.startswith("http") and not any(bad in low for bad in BAD_IMAGE_PATTERNS)
+    if not low.startswith("http"):
+        return False
+    if any(bad in low for bad in BAD_IMAGE_PATTERNS):
+        return False
+    return True
+
+
+def verify_image_asset(url: Optional[str]) -> bool:
+    """Verify remote image is a genuine photo (real image MIME and >= 8KB to block blank/white stubs)."""
+    if not is_valid_photo_url(url):
+        return False
+    try:
+        r = SESSION.head(url, timeout=6, allow_redirects=True)
+        if r.status_code in (405, 403):
+            r = SESSION.get(url, timeout=7, stream=True, allow_redirects=True)
+        if r.status_code >= 400:
+            return False
+        ctype = (r.headers.get("Content-Type") or "").lower()
+        if not ctype.startswith("image/") or "svg" in ctype or "icon" in ctype:
+            return False
+        clen = r.headers.get("Content-Length")
+        if clen and clen.isdigit() and int(clen) < 8000:
+            return False
+        return True
+    except Exception:
+        return False
+
+
+def is_fast_food_or_membership_promo(title: str, summary: str = "", categories: Optional[List[str]] = None) -> bool:
+    blob = f"{title or ''} {summary or ''}".lower()
+    has_fast_food = any(ff in blob for ff in FAST_FOOD_CHAINS)
+    if not has_fast_food:
+        return False
+    cats = categories or []
+    # Fast-food chains are NEVER 親子餐廳, and fast-food membership/gift promos are excluded!
+    if "restaurant" in cats:
+        return True
+    if any(term in blob for term in MEMBERSHIP_PROMO_TERMS):
+        return True
+    # Also exclude pure fast-food meal/gift ads unless it explicitly mentions a physical workshop/party
+    if not any(w in blob for w in ("工作坊", "參觀工場", "嘉年華")):
+        return True
+    return False
+
+
+def is_vague_or_generic_address(address: str, title: str = "") -> bool:
+    addr = re.sub(r"\s+", "", str(address or ""))
+    if not addr or len(addr) < 4:
+        return True
+    if any(bad in addr for bad in ("詳見內文", "詳見活動官網", "香港各區", "全港多區", "多間分店", "各區分店", "多間酒店", "全港分店", "視餐廳而定")):
+        return True
+    # Reject bare district-only fallback like "香港油尖旺區" or "油尖旺區"
+    if re.match(r"^(香港)?[\u4e00-\u9fff]{2,3}區$", addr):
+        return True
+    # Reject multi-venue hotel/buffet roundup articles with no specific hotel name in address
+    if "酒店自助餐" in (title or "") and not any(k in addr for k in ("道", "街", "路", "號", "酒店", "廣場", "中心", "商場")):
+        return True
+    return False
 
 
 def safe_get(url: str, timeout: int = 11) -> Optional[requests.Response]:
@@ -414,7 +497,7 @@ def fetch_wikimedia_photo(query: str, photo_cache: Dict[str, str]) -> Optional[s
             pages = resp.json().get("query", {}).get("pages", {})
             for page in pages.values():
                 title = (page.get("title") or "").lower()
-                if any(skip in title for skip in ("map", "logo", "icon", "diagram", "plan", ".svg", ".pdf")):
+                if any(skip in title for skip in BAD_WIKI_TITLE_KEYWORDS):
                     continue
                 infos = page.get("imageinfo", [])
                 if not infos:
@@ -422,7 +505,7 @@ def fetch_wikimedia_photo(query: str, photo_cache: Dict[str, str]) -> Optional[s
                 if (infos[0].get("mime") or "").lower() not in ("image/jpeg", "image/png", "image/webp"):
                     continue
                 thumb = infos[0].get("thumburl") or infos[0].get("url")
-                if is_valid_photo_url(thumb):
+                if verify_image_asset(thumb):
                     photo_cache[query] = thumb
                     TELEMETRY["photos_resolved"] += 1
                     return thumb
@@ -442,9 +525,14 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         "whatsapp": None,
         "phone": None,
         "final_url": real_url,
+        "http_status": None,
+        "closure_detected": False,
     }
     resp = safe_get(real_url, timeout=10)
-    if not resp or resp.status_code >= 400:
+    if not resp:
+        return info
+    info["http_status"] = resp.status_code
+    if resp.status_code >= 400:
         return info
 
     info["final_url"] = resp.url
@@ -460,7 +548,7 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         tag = soup.find("meta", attrs={meta_key: meta_val})
         if tag and tag.get("content"):
             img = urljoin(resp.url, tag["content"].strip())
-            if is_valid_photo_url(img):
+            if verify_image_asset(img):
                 info["image_url"] = img
                 TELEMETRY["photos_resolved"] += 1
                 break
@@ -511,6 +599,9 @@ def inspect_activity_page(url: str) -> Dict[str, Any]:
         tag.decompose()
     raw_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
     info["text"] = raw_text[:2000]
+    head_text = f"{(soup.title.string if soup.title and soup.title.string else '')} {info['text'][:1200]}".lower()
+    if not is_news_page and any(cp in head_text for cp in CLOSURE_NOTICE_PHRASES):
+        info["closure_detected"] = True
     return info
 
 
@@ -608,7 +699,7 @@ BATCH_SYSTEM_PROMPT = f"""你是香港親子活動資訊編輯（R! Play 專用�
 你會收到一個包含多筆香港原始資訊嘅陣列（每筆有 idx）。請逐筆判斷是否為**香港真實可前往嘅純玩樂親子活動、工作坊、遊樂場、農莊、BBQ、魚排、商場優惠或展覽**。
 
 【嚴格規則】：
-1. 任何涉及政治、憲法、基本法、國家安全、政黨、議員、選舉、突發新聞、罪案、交通意外、醉駕、報警、火災、娛樂八卦、育兒醫療文章、內地/外國旅遊（南京/深圳/日本/台灣等非香港地點）或已過期活動，一律必須設 "is_valid": false！只有家長可以真正帶小朋友喺香港參加玩樂嘅活動、工作坊、場地或優惠先可以設為 true！
+1. 任何涉及政治、憲法、基本法、國家安全、政黨、議員、選舉、突發新聞、罪案、交通意外、醉駕、報警、火災、娛樂八卦、育兒醫療文章、內地/外國旅遊（南京/深圳/日本/台灣等非香港地點）、連鎖快餐店會員入會／送餐具／外賣折扣（如麥當勞親子會、KFC、大家樂等，絕唔屬於親子餐廳）、無單一具體地點地址嘅多間酒店/餐廳合集文章、或已過期活動，一律必須設 "is_valid": false！只有家長可以真正帶小朋友前往香港單一具體場地玩樂或體驗嘅活動、工作坊、Playhouse、真正親子餐廳或展覽先可以設為 true！
 2. `organizer` 必須填真正主辦機構或商場名（例如「香港紅十字會」「海港城」），**嚴禁填媒體名稱**（如經濟日報/HK01/Sunday Kiss/新假期），未知主辦則填 null。
 3. `venue_name` 必須填純場地/商場名稱（方便 Google Maps 精準搵評價）。
 4. 嚴禁虛構電話、WhatsApp、FB 或 IG，只有內文出現先填，否則填 null。
@@ -1100,6 +1191,80 @@ def geocode_hk_address(address: str, venue_name: str, district: str, cache: Dict
 # =========================================================
 # 6. MAIN ORCHESTRATOR
 # =========================================================
+
+def run_closure_radar(venues_map: Dict[str, Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """
+    Free Layer-2 Closure Detection Radar using Google News HK RSS (zero paid API).
+    Scans recent HK closure headlines against permanent venues and flags potential closures
+    for review inside the Secret Monitor without risking false-positive auto-deletion.
+    """
+    alerts: List[Dict[str, Any]] = []
+    query = '香港 ("親子餐廳" OR "Playhouse" OR "農莊" OR "燒烤場" OR "冒險樂園" OR "室內遊樂場" OR "烘焙") ("結業" OR "光榮結業" OR "最後營業" OR "永久停業" OR "執笠")'
+    rss_url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    matched_ids = set()
+
+    # Build normalized distinctive name index for permanent (non-limited, non-jumpin-branch) venues
+    venue_keys: List[Tuple[str, str, List[str]]] = []
+    generic_stops = (
+        "香港", "親子餐廳", "餐廳", "playhouse", "樂園", "農莊", "燒烤場", "公園",
+        "商場", "廣場", "中心", "分店", "旗艦店", "酒店", "自助餐", "工作室", "體驗",
+        "cafe", "café", "kids", "park", "club", "house", "hong kong"
+    )
+    for vid, v in venues_map.items():
+        if v.get("is_jumpin_gym") or v.get("is_limited"):
+            continue
+        vname = str(v.get("venue_name") or "").strip()
+        if not vname:
+            continue
+        # Extract meaningful distinctive tokens (brand name before space/district)
+        base = vname.lower()
+        for gs in generic_stops:
+            base = base.replace(gs, " ")
+        tokens = [t.strip() for t in re.split(r"[\s·・/()（）\-]+", base) if len(t.strip()) >= 3]
+        # Keep only distinctive tokens (avoid pure HK district names)
+        dist_names = {"中環", "灣仔", "銅鑼灣", "北角", "太古", "鰂魚涌", "柴灣", "尖沙咀", "旺角", "油麻地", "深水埗", "荔枝角", "長沙灣", "觀塘", "九龍灣", "藍田", "油塘", "將軍澳", "荃灣", "葵芳", "屯門", "元朗", "大埔", "沙田", "馬灣", "東涌", "赤柱", "山頂"}
+        distinct = [t for t in tokens if t not in dist_names and len(t) >= 3]
+        if distinct:
+            venue_keys.append((vid, vname, distinct[:3]))
+
+    checked_articles = 0
+    try:
+        resp = safe_get(rss_url, timeout=11)
+        if resp and resp.status_code == 200:
+            feed = feedparser.parse(resp.content)
+            for entry in feed.entries[:20]:
+                checked_articles += 1
+                raw_title = html.unescape(entry.get("title", "")).strip()
+                clean_title = re.sub(r"\s*[-–|]\s*[^-–|]{2,25}$", "", raw_title).strip()
+                low_title = clean_title.lower()
+                if not any(kw in low_title for kw in ("結業", "停業", "最後營業", "執笠", "撤出")):
+                    continue
+                for vid, vname, d_tokens in venue_keys:
+                    if vid in matched_ids:
+                        continue
+                    if any(tok in low_title for tok in d_tokens):
+                        matched_ids.add(vid)
+                        alerts.append({
+                            "venue_id": vid,
+                            "venue_name": vname,
+                            "reason": "新聞疑似結業報道",
+                            "news_title": clean_title[:80],
+                            "news_url": entry.get("link", ""),
+                            "detected_at": TODAY_STR,
+                        })
+    except Exception:
+        pass
+
+    report = {
+        "name": "香港親子場地結業監察雷達",
+        "type": "免費 Google News 結業掃描",
+        "status": "ok",
+        "fetched": len(alerts),
+        "message": f"已掃描 {checked_articles} 條結業資訊 · 發現 {len(alerts)} 項待確認警示",
+    }
+    return alerts, report
+
+
 def main() -> None:
     t_start = time.time()
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -1124,8 +1289,8 @@ def main() -> None:
                 title_str = str(it.get("title", ""))
                 summary_str = str(it.get("summary", ""))
                 if (
-                    "詳見活動官網" in addr_str
-                    or "詳見內文" in addr_str
+                    is_vague_or_generic_address(addr_str, title_str)
+                    or is_fast_food_or_membership_promo(title_str, summary_str, it.get("categories"))
                     or is_non_activity_news(f"{title_str} {summary_str}")
                     or not is_title_likely_activity(title_str)
                 ):
@@ -1137,9 +1302,12 @@ def main() -> None:
         except Exception:
             pass
 
-    # 1) Load 82 Curated HK Evergreen Venues + Real Photos
+    # 1) Load Curated HK Evergreen Venues + Accurate Official-First Photos + Layer-1 Closure Check
     final_items: Dict[str, Dict[str, Any]] = {}
+    closure_alerts: List[Dict[str, Any]] = []
     evergreen_ok = 0
+    cache_migrated = (photo_cache.get("_schema_v") == "2")
+
     if EVERGREEN_FILE.exists():
         evergreen_list = json.loads(EVERGREEN_FILE.read_text(encoding="utf-8"))
         for venue in evergreen_list:
@@ -1147,18 +1315,46 @@ def main() -> None:
             v["contact"] = v.get("contact") or {} if v.get("is_jumpin_gym") else validate_and_clean_contact(v.get("contact") or {})
             v["created_at"] = v.get("created_at") or TODAY_STR
 
+            has_wiki = bool(v.get("wiki_search"))
+            src_url = str(v.get("source_url") or "")
+            can_inspect_official = (
+                bool(src_url)
+                and not v.get("is_jumpin_gym")
+                and not any(s in src_url.lower() for s in ("facebook.com", "instagram.com", "childrenplayroom.html"))
+            )
+
+            # Auto-heal bad cached Wikimedia photos for indoor venues that no longer use wiki_search
+            cached_img = photo_cache.get(v["id"])
+            if cached_img and (
+                not is_valid_photo_url(cached_img)
+                or (not has_wiki and "wikimedia.org" in str(cached_img).lower())
+                or (not cache_migrated and not verify_image_asset(cached_img))
+            ):
+                photo_cache.pop(v["id"], None)
+                cached_img = None
+
             img = v.get("image_url")
             if not is_valid_photo_url(img):
-                cached_img = photo_cache.get(v["id"])
                 if is_valid_photo_url(cached_img):
                     img = cached_img
                 else:
-                    if v.get("wiki_search"):
-                        img = fetch_wikimedia_photo(v["wiki_search"], photo_cache)
-                    if not is_valid_photo_url(img) and not v.get("is_jumpin_gym") and v.get("source_url") and "facebook.com" not in str(v.get("source_url")):
-                        pinfo = inspect_activity_page(v["source_url"])
+                    # Priority 1: Official venue website og:image (most accurate!)
+                    if can_inspect_official:
+                        pinfo = inspect_activity_page(src_url)
+                        if pinfo.get("closure_detected"):
+                            closure_alerts.append({
+                                "venue_id": v["id"],
+                                "venue_name": v.get("venue_name") or v.get("title"),
+                                "reason": "官網出現結業字眼",
+                                "news_title": f"官網偵測到停業/結業公告",
+                                "news_url": src_url,
+                                "detected_at": TODAY_STR,
+                            })
                         if is_valid_photo_url(pinfo.get("image_url")):
                             img = pinfo["image_url"]
+                    # Priority 2: Approved iconic outdoor landmark/museum Wikimedia photo ONLY
+                    if not is_valid_photo_url(img) and has_wiki:
+                        img = fetch_wikimedia_photo(v["wiki_search"], photo_cache)
                     if is_valid_photo_url(img):
                         photo_cache[v["id"]] = img
 
@@ -1166,6 +1362,8 @@ def main() -> None:
             v.pop("wiki_search", None)
             final_items[v["id"]] = v
             evergreen_ok += 1
+
+    photo_cache["_schema_v"] = "2"
 
     # 2) Crawl live diversified HK sources
     source_reports: List[Dict[str, Any]] = [
@@ -1210,23 +1408,30 @@ def main() -> None:
         return cjk_bi | words
 
     def _is_media_duplicate(new_item: Dict[str, Any], existing_pool: Dict[str, Dict[str, Any]]) -> Optional[str]:
-        n_venue = re.sub(r"\s+", "", (new_item.get("venue_name") or "").lower())
+        n_venue = re.sub(r"[\s·・\-()（）]+", "", (new_item.get("venue_name") or "").lower())
+        n_title_clean = re.sub(r"[\s·・\-()（）]+", "", (new_item.get("title") or "").lower())
         n_tokens = _norm_tokens(f"{new_item.get('venue_name') or ''} {new_item.get('title') or ''}")
         n_dist = new_item.get("district") or ""
         n_limited = bool(new_item.get("is_limited"))
         for eid, ex in existing_pool.items():
-            ex_venue = re.sub(r"\s+", "", (ex.get("venue_name") or "").lower())
-            # Exact venue match with evergreen or same limited status
-            if n_venue and ex_venue and len(n_venue) >= 4 and (n_venue == ex_venue or (n_venue in ex_venue and len(n_venue) >= 5)):
+            ex_venue = re.sub(r"[\s·・\-()（）]+", "", (ex.get("venue_name") or "").lower())
+            # Cross-district exact/substring venue match (catches AI wrong-district duplicates like 愉景新城炑八!)
+            if n_venue and ex_venue and len(n_venue) >= 4 and (
+                n_venue == ex_venue
+                or (len(n_venue) >= 5 and n_venue in ex_venue)
+                or (len(ex_venue) >= 5 and ex_venue in n_venue)
+                or (len(ex_venue) >= 5 and ex_venue in n_title_clean)
+            ):
                 if not n_limited or (ex.get("is_limited") == n_limited and ex.get("end_date") == new_item.get("end_date")):
                     return eid
-            # High token overlap in the same district across different media articles
-            if n_dist and ex.get("district") == n_dist and len(n_tokens) >= 4:
+            # Token overlap check (same district >= 0.60, cross-district >= 0.72)
+            if len(n_tokens) >= 4:
                 ex_tokens = _norm_tokens(f"{ex.get('venue_name') or ''} {ex.get('title') or ''}")
                 if ex_tokens:
                     inter = len(n_tokens & ex_tokens)
                     overlap = inter / min(len(n_tokens), len(ex_tokens))
-                    if overlap >= 0.65:
+                    threshold = 0.60 if (n_dist and ex.get("district") == n_dist) else 0.72
+                    if overlap >= threshold:
                         return eid
         return None
 
@@ -1247,8 +1452,9 @@ def main() -> None:
         if item_id in prev_items:
             existing = prev_items[item_id]
             if not (existing.get("end_date") and existing["end_date"] < TODAY_STR):
-                existing["_missing_runs"] = 0
-                final_items[item_id] = existing
+                if not _is_media_duplicate(existing, final_items):
+                    existing["_missing_runs"] = 0
+                    final_items[item_id] = existing
                 continue
 
         page_info = inspect_activity_page(cand["raw_url"])
@@ -1276,9 +1482,12 @@ def main() -> None:
             if is_political_content(f"{ai_title} {ai_summary}"):
                 TELEMETRY["political_blocked"] += 1
                 continue
+            raw_cats = [c for c in (cleaned.get("categories") or []) if c in VALID_CATEGORIES] or ["playroom"]
             if is_non_activity_news(f"{ai_title} {ai_summary}") or not is_title_likely_activity(ai_title):
                 continue
-            if "詳見內文" in ai_addr or "詳見活動官網" in ai_addr:
+            if is_fast_food_or_membership_promo(ai_title, ai_summary, raw_cats):
+                continue
+            if is_vague_or_generic_address(ai_addr, ai_title):
                 continue
 
             end_date = cleaned.get("end_date")
@@ -1388,8 +1597,19 @@ def main() -> None:
         if missing >= 3:
             TELEMETRY["expired_removed"] += 1
             continue
+        if _is_media_duplicate(pit, final_items):
+            continue
         pit["_missing_runs"] = missing
         final_items[pid] = pit
+
+    # 4) Free Layer-2 Google News Closure Radar for permanent venues
+    radar_alerts, radar_report = run_closure_radar(final_items)
+    seen_alert_ids = {a["venue_id"] for a in closure_alerts}
+    for ra in radar_alerts:
+        if ra["venue_id"] not in seen_alert_ids:
+            closure_alerts.append(ra)
+            seen_alert_ids.add(ra["venue_id"])
+    source_reports.append(radar_report)
 
     save_json_cache(GEOCODE_CACHE_FILE, geo_cache)
     save_json_cache(PHOTO_CACHE_FILE, photo_cache)
@@ -1438,6 +1658,7 @@ def main() -> None:
             "geocoded_ok": TELEMETRY["geocoded_als"],
             "geocoder": "香港地政總署 ALS API",
         },
+        "closure_alerts": closure_alerts,
         "sources": source_reports,
     }
     STATUS_FILE.write_text(json.dumps(status_payload, ensure_ascii=False, indent=2), encoding="utf-8")
