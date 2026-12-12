@@ -1,71 +1,95 @@
 {
-  "system_mode": "STEP_1_DEMO_DATA",
-  "last_run_hkt": "2026-12-12 05:17:24 HKT",
+  "system_mode": "PRODUCTION_AUTO_CRAWL",
+  "last_run_hkt": "2026-12-12 13:10:53 HKT",
   "next_run_hkt": "2026-12-13 05:17:00 HKT",
-  "duration_sec": 38.4,
+  "duration_sec": 210.2,
+  "dead_links_removed": 7,
+  "expired_removed_backend": 0,
+  "political_blocked": 1,
+  "photos_resolved": 89,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (Gemini 2.5 Flash)",
+    "active_provider": "Groq (qwen/qwen3.8-27b) + Cloudflare AI (llama-3.1-8b-instruct)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio",
-        "role": "主力",
+        "name": "Google AI Studio (Gemini 3)",
+        "role": "輪替分流 #1",
+        "status": "warn",
+        "latency_ms": null,
+        "ok_count": 0,
+        "error": "gemini-3.5-flash-lite 403：此 Google 專案未開放免費額度（已自動交由 Groq / CF 處理）"
+      },
+      {
+        "name": "Groq (qwen/qwen3.8-27b)",
+        "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 840
+        "latency_ms": 3193,
+        "ok_count": 2,
+        "error": null
       },
       {
-        "name": "Groq (Llama 3.3)",
-        "role": "第一後備",
-        "status": "standby",
-        "latency_ms": null
-      },
-      {
-        "name": "Cloudflare Workers AI",
-        "role": "第二後備",
-        "status": "standby",
-        "latency_ms": null
+        "name": "Cloudflare AI (llama-3.1-8b-instruct)",
+        "role": "輪替分流 #3",
+        "status": "ok",
+        "latency_ms": 2566,
+        "ok_count": 3,
+        "error": null
       }
     ],
-    "items_cleaned": 14,
-    "geocoded_ok": 14,
+    "items_cleaned": 8,
+    "geocoded_ok": 7,
     "geocoder": "香港地政總署 ALS API"
   },
   "sources": [
     {
-      "name": "康文署 LCSD / DATA.GOV.HK",
-      "type": "官方開放數據",
+      "name": "香港精選常駐場地（全港18區・農莊/魚排/BBQ/公園/商場/博物館）",
+      "type": "常駐多元基本盤 + 實景相片",
       "status": "ok",
-      "fetched": 3,
-      "message": "HTTP 200 OK"
+      "fetched": 82,
+      "message": "已收錄 82 個常駐場地"
     },
     {
-      "name": "art-mate / Eventbrite HK",
-      "type": "小型工作室票務",
+      "name": "Sunday Kiss 親子",
+      "type": "香港親子網媒 RSS",
       "status": "ok",
-      "fetched": 3,
-      "message": "HTTP 200 OK"
+      "fetched": 7,
+      "message": "HTTP 200 OK（抓到 7 條候補）"
     },
     {
-      "name": "PMQ / 南豐紗廠 / 西九",
-      "type": "文創地標官網",
+      "name": "新假期好去處",
+      "type": "香港生活網媒 RSS",
       "status": "ok",
-      "fetched": 3,
-      "message": "HTTP 200 OK"
+      "fetched": 7,
+      "message": "HTTP 200 OK（抓到 7 條候補）"
     },
     {
-      "name": "Holimood / 01空間 / Klook",
-      "type": "農莊與室內場",
+      "name": "香港親子工作坊情報",
+      "type": "香港親子情報 RSS",
       "status": "ok",
-      "fetched": 3,
-      "message": "HTTP 200 OK"
+      "fetched": 7,
+      "message": "HTTP 200 OK（抓到 7 條候補）"
     },
     {
-      "name": "Timable / Google News RSS",
-      "type": "親子媒體補漏",
-      "status": "warn",
-      "fetched": 2,
-      "message": "Step 1 模擬資料模式（待接駁 Step 2 真實爬蟲）"
+      "name": "香港親子好去處情報",
+      "type": "香港親子情報 RSS",
+      "status": "ok",
+      "fetched": 7,
+      "message": "HTTP 200 OK（抓到 7 條候補）"
+    },
+    {
+      "name": "香港商場親子優惠",
+      "type": "香港親子情報 RSS",
+      "status": "ok",
+      "fetched": 6,
+      "message": "HTTP 200 OK（抓到 6 條候補）"
+    },
+    {
+      "name": "香港魚排與BBQ情報",
+      "type": "香港親子情報 RSS",
+      "status": "ok",
+      "fetched": 5,
+      "message": "HTTP 200 OK（抓到 5 條候補）"
     }
   ]
 }
