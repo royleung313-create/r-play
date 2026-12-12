@@ -46,6 +46,7 @@
 
     filters: {
       category: 'all',
+      openOnly: false,
       indoorOnly: false,
       freeOnly: false,
       limitedOnly: false,
@@ -125,6 +126,176 @@
     const target = new Date(dateStr + 'T00:00:00');
     return Math.ceil((target - today) / (1000 * 60 * 60 * 24));
   }
+
+  // ---------- Real-Time HKT Opening Hours Evaluator ----------
+  function getNowHKTParts() {
+    const now = new Date();
+    const hkt = new Date(now.getTime() + (8 * 60 + now.getTimezoneOffset()) * 60000);
+    return {
+      day: hkt.getDay(), // 0=Sun, 1=Mon, ..., 6=Sat
+      minutes: hkt.getHours() * 60 + hkt.getMinutes()
+    };
+  }
+
+  function parseDaySetFromSegment(seg) {
+    // Check explicit rest day in parentheses inside this segment, e.g. （週二休館）
+    const dayMap = { '日': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6 };
+    const closedDays = new Set();
+    const restMatch = seg.match(/[（(][^）)]*?週([一二三四五六日])休[^）)]*[）)]/);
+    if (restMatch) {
+      closedDays.add(dayMap[restMatch[1]]);
+    }
+
+    // Remove parenthetical notes before checking active days
+    const clean = seg.replace(/[（(][^）)]*[）)]/g, '');
+
+    let days = new Set();
+    const hasWeekdayRange = /週[一二三四五六日]|星期[一二三四五六日]|週末|平日/.test(clean);
+
+    if (!hasWeekdayRange || /每日|全日|24\s*小時/.test(clean)) {
+      days = new Set([0, 1, 2, 3, 4, 5, 6]);
+    } else {
+      if (/週末/.test(clean)) {
+        days.add(0);
+        days.add(6);
+      }
+      if (/平日/.test(clean)) {
+        [1, 2, 3, 4, 5].forEach((d) => days.add(d));
+      }
+
+      // Match ranges like 週一至五, 週三至日, 三至日, 四至日, 二至五
+      const rangeRe = /(?:週|星期|、)?([一二三四五六日])至([一二三四五六日])/g;
+      let rm;
+      while ((rm = rangeRe.exec(clean)) !== null) {
+        const start = dayMap[rm[1]];
+        const end = dayMap[rm[2]];
+        let cur = start;
+        for (let step = 0; step < 7; step++) {
+          days.add(cur);
+          if (cur === end) break;
+          cur = (cur + 1) % 7;
+        }
+      }
+
+      // Match explicit listed days like 週一、三、四 or 逢星期六、日
+      const listPrefixRe = /(?:週|星期)([一二三四五六日](?:、[一二三四五六日])*)/g;
+      let lm;
+      while ((lm = listPrefixRe.exec(clean)) !== null) {
+        lm[1].split('、').forEach((ch) => {
+          if (dayMap[ch] !== undefined) days.add(dayMap[ch]);
+        });
+      }
+    }
+
+    closedDays.forEach((d) => days.delete(d));
+    return { days, closedDays };
+  }
+
+  function evaluateOpenStatus(hoursText) {
+    if (!hoursText || typeof hoursText !== 'string') {
+      return { state: 'unknown', isOpen: false, label: null, minutesLeft: null };
+    }
+    const text = hoursText.trim();
+    if (!text || /詳見/.test(text)) {
+      return { state: 'unknown', isOpen: false, label: null, minutesLeft: null };
+    }
+
+    const { day, minutes } = getNowHKTParts();
+
+    // Global rest-day notice at end of string if whole venue is closed (e.g. "（週二休館）" on single venue)
+    const segments = text.split(/[；;]/).map((s) => s.trim()).filter(Boolean);
+
+    // Check if the LAST segment has a rest-day note that applies to the whole venue (when segments are weekday/weekend splits of same venue)
+    const globalRestDays = new Set();
+    const dayMap = { '日': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6 };
+    const isMultiFacility = segments.length > 1 && /公園|泳灘|海濱|遊樂場|爬蟲館|昆蟲|百鳥塔|展館|體驗館|車廂|商場/.test(segments[0]);
+
+    if (!isMultiFacility) {
+      const mRest = text.match(/[（(][^）)]*?週([一二三四五六日])休[^）)]*[）)]/);
+      if (mRest) globalRestDays.add(dayMap[mRest[1]]);
+    }
+
+    if (globalRestDays.has(day)) {
+      return { state: 'closed', isOpen: false, label: '🔴 今日休館', minutesLeft: 0 };
+    }
+
+    let matchedTodayAnyRule = false;
+    let bestOpenMinutesLeft = -1;
+    let sawExplicitTime = false;
+
+    for (const seg of segments) {
+      // Check 24h / Full-day open facility (e.g. "公園全日開放" or "每日 24 小時開放")
+      if (/24\s*小時|全日開放/.test(seg)) {
+        const { days } = parseDaySetFromSegment(seg);
+        if (days.has(day)) {
+          return { state: 'open', isOpen: true, label: '🟢 全日開放', minutesLeft: 9999 };
+        }
+      }
+
+      // Match HH:MM - HH:MM inside segment (ignore parenthetical secondary note like 16:00 停止入場)
+      const mainPart = seg.replace(/[（(][^）)]*[）)]/g, '');
+      const timeMatch = mainPart.match(/(\d{1,2}):(\d{2})\s*[-–~至]\s*(\d{1,2}):(\d{2})/);
+      // Also handle "公園至 19:00"
+      const untilMatch = !timeMatch ? mainPart.match(/至\s*(\d{1,2}):(\d{2})/) : null;
+
+      if (!timeMatch && !untilMatch) continue;
+      sawExplicitTime = true;
+
+      const { days } = parseDaySetFromSegment(seg);
+      if (!days.has(day)) continue;
+      matchedTodayAnyRule = true;
+
+      let startMin = 0;
+      let endMin = 1440;
+      if (timeMatch) {
+        startMin = parseInt(timeMatch[1], 10) * 60 + parseInt(timeMatch[2], 10);
+        endMin = parseInt(timeMatch[3], 10) * 60 + parseInt(timeMatch[4], 10);
+      } else if (untilMatch) {
+        startMin = 7 * 60;
+        endMin = parseInt(untilMatch[1], 10) * 60 + parseInt(untilMatch[2], 10);
+      }
+
+      if (minutes >= startMin && minutes < endMin) {
+        const left = endMin - minutes;
+        if (left > bestOpenMinutesLeft) bestOpenMinutesLeft = left;
+      }
+    }
+
+    if (bestOpenMinutesLeft > 0) {
+      if (bestOpenMinutesLeft <= 60) {
+        return {
+          state: 'closing_soon',
+          isOpen: true,
+          label: `🟠 剩 ${bestOpenMinutesLeft} 分鐘關門`,
+          minutesLeft: bestOpenMinutesLeft
+        };
+      }
+      return { state: 'open', isOpen: true, label: '🟢 營業中', minutesLeft: bestOpenMinutesLeft };
+    }
+
+    if (sawExplicitTime) {
+      return {
+        state: 'closed',
+        isOpen: false,
+        label: matchedTodayAnyRule ? '🔴 休息中' : '🔴 今日休息',
+        minutesLeft: 0
+      };
+    }
+
+    return { state: 'unknown', isOpen: false, label: null, minutesLeft: null };
+  }
+
+  function renderOpenStatusBadge(openStatus) {
+    if (!openStatus || !openStatus.label) return '';
+    const cls =
+      openStatus.state === 'open'
+        ? 'open-badge-open'
+        : openStatus.state === 'closing_soon'
+        ? 'open-badge-soon'
+        : 'open-badge-closed';
+    return `<span class="open-badge ${cls}">${escapeHtml(openStatus.label)}</span>`;
+  }
+
 
   function haversineKm(lat1, lon1, lat2, lon2) {
     const R = 6371;
@@ -252,10 +423,12 @@
           state.userLocation && item.lat && item.lng
             ? haversineKm(state.userLocation.lat, state.userLocation.lng, item.lat, item.lng)
             : null;
-        return { ...item, _distKm: distKm };
+        const openStatus = evaluateOpenStatus(item.opening_hours);
+        return { ...item, _distKm: distKm, _openStatus: openStatus };
       })
       .filter((item) => {
         if (f.category !== 'all' && !(item.categories || []).includes(f.category)) return false;
+        if (f.openOnly && !item._openStatus.isOpen) return false;
         if (f.indoorOnly && item.indoor_outdoor !== 'indoor' && item.indoor_outdoor !== 'both') return false;
         if (f.freeOnly && item.price_type !== 'free' && item.price_min !== 0) return false;
         if (f.limitedOnly && !item.is_limited) return false;
@@ -313,6 +486,7 @@
     const f = state.filters;
     return (
       f.category !== 'all' ||
+      f.openOnly ||
       f.indoorOnly ||
       f.freeOnly ||
       f.limitedOnly ||
@@ -386,6 +560,7 @@
               >${isSaved ? '❤️' : '🤍'}</button>
             </div>
             <div class="card-badges">
+              ${renderOpenStatusBadge(item._openStatus || evaluateOpenStatus(item.opening_hours))}
               ${buildIndoorBadge(item.indoor_outdoor)}
               <span class="badge badge-cat">${mainCat.emoji} ${mainCat.label}</span>
               <span class="badge badge-age">${escapeHtml(item.age_text || '全齡')}</span>
@@ -551,6 +726,7 @@
             <button type="button" class="map-preview-close" id="closeMapPreviewBtn">✕</button>
           </div>
           <div class="card-badges" style="margin-bottom:4px;">
+            ${renderOpenStatusBadge(item._openStatus || evaluateOpenStatus(item.opening_hours))}
             ${buildIndoorBadge(item.indoor_outdoor)}
             <span class="badge badge-age">${escapeHtml(item.district)}</span>
             ${distLabel ? `<span class="distance-tag">距離 ${distLabel}</span>` : ''}
@@ -778,6 +954,7 @@
       />
       <div class="detail-inner">
         <div class="card-badges" style="margin-bottom:8px;">
+          ${renderOpenStatusBadge(evaluateOpenStatus(item.opening_hours))}
           ${buildIndoorBadge(item.indoor_outdoor)}
           ${catsHtml}
           <span class="badge badge-age">適合 ${escapeHtml(item.age_text || '全齡')}</span>
@@ -816,7 +993,7 @@
             <span>📍</span> Google Maps 導航
           </a>
           <a href="${getGoogleReviewUrl(item)}" target="_blank" rel="noopener" class="detail-action-btn btn-greview">
-            <span>⭐</span> 睇 Google 評價
+            <span>⭐</span> Google看地點/評分
           </a>
         </div>
 
@@ -1181,6 +1358,7 @@
   function resetAllFilters() {
     state.filters = {
       category: 'all',
+      openOnly: false,
       indoorOnly: false,
       freeOnly: false,
       limitedOnly: false,
@@ -1300,6 +1478,7 @@
     $$('.quick-pill').forEach((btn) => {
       btn.addEventListener('click', () => {
         const key = btn.dataset.quick;
+        if (key === 'open') state.filters.openOnly = !state.filters.openOnly;
         if (key === 'indoor') state.filters.indoorOnly = !state.filters.indoorOnly;
         if (key === 'free') state.filters.freeOnly = !state.filters.freeOnly;
         if (key === 'limited') state.filters.limitedOnly = !state.filters.limitedOnly;

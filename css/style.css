@@ -1686,3 +1686,40 @@ button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
   padding: 2px 8px;
   border-radius: 999px;
 }
+
+
+/* =========================================================
+   STEP 5: LIVE OPEN-NOW FILTER & STATUS BADGES
+   ========================================================= */
+.quick-pill.active.pill-open {
+  background: #DCFCE7;
+  border-color: #16A34A;
+  color: #15803D;
+}
+
+.open-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+.open-badge-open {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.open-badge-soon {
+  background: #FFEDD5;
+  color: #C2410C;
+}
+
+.open-badge-closed {
+  background: #F4F4F5;
+  color: #71717A;
+}

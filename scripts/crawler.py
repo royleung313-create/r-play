@@ -116,9 +116,9 @@ TELEMETRY = {
     "geocoded_als": 0,
     "photos_resolved": 0,
     "ai_nodes": {
-        "gemini": {"name": "Google AI Studio (Gemini)", "role": "主力", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
-        "groq": {"name": "Groq (Llama 3.3)", "role": "第一後備", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
-        "cloudflare": {"name": "Cloudflare Workers AI", "role": "第二後備", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
+        "gemini": {"name": "Google AI Studio (Gemini 3)", "role": "輪替分流 #1", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
+        "groq": {"name": "Groq (GPT-OSS / Qwen3.8)", "role": "輪替分流 #2", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
+        "cloudflare": {"name": "Cloudflare Workers AI", "role": "輪替分流 #3", "status": "standby", "latency_ms": None, "ok_count": 0, "error": None},
     },
     "active_ai_provider": "規則備援模式（AI 暫未連通）",
     "fallback_triggered": False,
@@ -598,29 +598,133 @@ def record_ai_failure(node_key: str, err_msg: str) -> None:
     node["error"] = err_msg
 
 
+# Runtime provider state (dynamic model auto-discovery + permanent-error skip + round-robin counter)
+AI_RUNTIME = {
+    "gemini_models": None,
+    "groq_models": None,
+    "disabled_providers": set(),
+    "batch_counter": 0,
+}
+
+
+def discover_gemini_models(api_key: str) -> List[str]:
+    """
+    Dynamically queries Google AI Studio /v1beta/models so we NEVER get stuck on retired models.
+    Prefers current Gemini 3.5 / 3.8 Flash-Lite & Flash models.
+    """
+    if AI_RUNTIME["gemini_models"] is not None:
+        return AI_RUNTIME["gemini_models"]
+
+    preferred = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.1-flash-lite",
+    ]
+    discovered: List[str] = []
+    try:
+        resp = requests.get(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
+            timeout=12,
+        )
+        if resp.status_code == 200:
+            for m in resp.json().get("models", []):
+                methods = m.get("supportedGenerationMethods", [])
+                if "generateContent" not in methods:
+                    continue
+                mid = (m.get("name") or "").replace("models/", "").strip()
+                low = mid.lower()
+                # Exclude audio/tts/image/live/embedding/vision/retired 2.x models
+                if any(skip in low for skip in ("tts", "live", "image", "embed", "audio", "computer-use", "2.0", "2.5", "1.5", "1.0", "nano-banana")):
+                    continue
+                if "flash" in low or "gemma" in low:
+                    discovered.append(mid)
+    except Exception:
+        pass
+
+    # Merge: preferred active models first (if available or as fallback), then any newly discovered models
+    final_list: List[str] = []
+    for p in preferred:
+        if not discovered or p in discovered:
+            final_list.append(p)
+    for d in discovered:
+        if d not in final_list:
+            final_list.append(d)
+    if not final_list:
+        final_list = preferred
+
+    AI_RUNTIME["gemini_models"] = final_list[:4]
+    return AI_RUNTIME["gemini_models"]
+
+
+def discover_groq_models(api_key: str) -> List[str]:
+    """
+    Dynamically queries Groq /openai/v1/models so retired Llama 3.1/3.3 models are NEVER called.
+    Prefers current active free-tier Groq models (openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b).
+    """
+    if AI_RUNTIME["groq_models"] is not None:
+        return AI_RUNTIME["groq_models"]
+
+    preferred = [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b",
+    ]
+    discovered: List[str] = []
+    try:
+        resp = requests.get(
+            "https://api.groq.com/openai/v1/models",
+            headers={"Authorization": f"Bearer {api_key}"},
+            timeout=12,
+        )
+        if resp.status_code == 200:
+            for m in resp.json().get("data", []):
+                mid = (m.get("id") or "").strip()
+                low = mid.lower()
+                if any(skip in low for skip in ("whisper", "tts", "guard", "safeguard", "orpheus", "embed", "playai", "compound", "prompt-guard")):
+                    continue
+                if mid:
+                    discovered.append(mid)
+    except Exception:
+        pass
+
+    final_list: List[str] = []
+    for p in preferred:
+        if not discovered or p in discovered:
+            final_list.append(p)
+    for d in discovered:
+        if d not in final_list:
+            final_list.append(d)
+    if not final_list:
+        final_list = preferred
+
+    AI_RUNTIME["groq_models"] = final_list[:4]
+    return AI_RUNTIME["groq_models"]
+
+
 def call_gemini_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
+    if "gemini" in AI_RUNTIME["disabled_providers"]:
+        return None
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         record_ai_failure("gemini", "未設定 GEMINI_API_KEY")
+        AI_RUNTIME["disabled_providers"].add("gemini")
         return None
 
-    models = [
-        ("gemini-2.5-flash", {"thinkingConfig": {"thinkingBudget": 0}}),
-        ("gemini-2.0-flash", {}),
-        ("gemini-2.5-flash-lite", {}),
-    ]
+    models = discover_gemini_models(api_key)
     last_err = None
 
-    for model_name, extra_cfg in models:
+    for model_name in models:
         t0 = time.time()
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
-        gen_cfg = {"temperature": 0.1, "responseMimeType": "application/json"}
-        gen_cfg.update(extra_cfg)
+        # Gemini 3 API compliance: omit deprecated temperature / top_p / top_k / thinkingBudget
         payload = {
             "contents": [
                 {"role": "user", "parts": [{"text": BATCH_SYSTEM_PROMPT + "\n\n---\n原始資料陣列：\n" + batch_prompt}]}
             ],
-            "generationConfig": gen_cfg,
+            "generationConfig": {
+                "responseMimeType": "application/json",
+            },
         }
         try:
             resp = requests.post(url, json=payload, timeout=35)
@@ -634,12 +738,16 @@ def call_gemini_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
                     return parsed["results"]
                 last_err = f"{model_name} JSON 結構不符"
             else:
-                msg = resp.text[:100].replace("\n", " ")
-                last_err = f"{model_name} HTTP {resp.status_code}: {msg}"
-                if resp.status_code in (400, 401, 403):
-                    # If 400 was due to thinkingConfig, let next model try; if 401/403 stop immediately
-                    if resp.status_code in (401, 403):
-                        break
+                raw_err = resp.text[:140].replace("\n", " ")
+                if resp.status_code == 403 and "free tier is not available" in raw_err.lower():
+                    last_err = f"{model_name} 403：此 Google 專案未開放免費額度（已自動交由 Groq / CF 處理）"
+                    AI_RUNTIME["disabled_providers"].add("gemini")
+                    break
+                if resp.status_code in (401, 403):
+                    last_err = f"{model_name} HTTP {resp.status_code}: API Key 權限無效"
+                    AI_RUNTIME["disabled_providers"].add("gemini")
+                    break
+                last_err = f"{model_name} HTTP {resp.status_code}: {raw_err[:80]}"
         except Exception as e:
             last_err = f"{model_name} 連線異常: {str(e)[:60]}"
 
@@ -648,12 +756,15 @@ def call_gemini_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
 
 
 def call_groq_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
+    if "groq" in AI_RUNTIME["disabled_providers"]:
+        return None
     api_key = os.getenv("GROQ_API_KEY", "").strip()
     if not api_key:
         record_ai_failure("groq", "未設定 GROQ_API_KEY")
+        AI_RUNTIME["disabled_providers"].add("groq")
         return None
 
-    models = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
+    models = discover_groq_models(api_key)
     last_err = None
 
     for model_name in models:
@@ -663,10 +774,11 @@ def call_groq_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
         payload = {
             "model": model_name,
             "temperature": 0.1,
+            "max_completion_tokens": 2800,
             "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": BATCH_SYSTEM_PROMPT},
-                {"role": "user", "content": "請回傳 JSON 物件 {\"results\": [...]}：\n" + batch_prompt[:5500]},
+                {"role": "user", "content": "請嚴格只回傳 JSON 物件 {\"results\": [...]}：\n" + batch_prompt[:5500]},
             ],
         }
         try:
@@ -676,13 +788,14 @@ def call_groq_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
                 text = resp.json()["choices"][0]["message"]["content"]
                 parsed = extract_json_object(text)
                 if parsed and isinstance(parsed.get("results"), list):
-                    record_ai_success("groq", f"Groq ({model_name})", latency, is_fallback=True)
+                    record_ai_success("groq", f"Groq ({model_name})", latency, is_fallback=False)
                     return parsed["results"]
                 last_err = f"{model_name} JSON 結構不符"
             else:
-                msg = resp.text[:100].replace("\n", " ")
+                msg = resp.text[:110].replace("\n", " ")
                 last_err = f"{model_name} HTTP {resp.status_code}: {msg}"
                 if resp.status_code in (401, 403):
+                    AI_RUNTIME["disabled_providers"].add("groq")
                     break
         except Exception as e:
             last_err = f"{model_name} 連線異常: {str(e)[:60]}"
@@ -692,36 +805,52 @@ def call_groq_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
 
 
 def call_cloudflare_batch(batch_prompt: str) -> Optional[List[Dict[str, Any]]]:
+    if "cloudflare" in AI_RUNTIME["disabled_providers"]:
+        return None
     account_id = os.getenv("CF_ACCOUNT_ID", "").strip()
     api_token = os.getenv("CF_API_TOKEN", "").strip()
     if not account_id or not api_token:
         record_ai_failure("cloudflare", "未設定 CF_ACCOUNT_ID / CF_API_TOKEN")
+        AI_RUNTIME["disabled_providers"].add("cloudflare")
         return None
 
-    t0 = time.time()
-    url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/@cf/meta/llama-3.1-8b-instruct"
-    headers = {"Authorization": f"Bearer {api_token}", "Content-Type": "application/json"}
-    payload = {
-        "max_tokens": 2048,
-        "messages": [
-            {"role": "system", "content": BATCH_SYSTEM_PROMPT},
-            {"role": "user", "content": "只回傳 JSON 物件 {\"results\": [...]}：\n" + batch_prompt[:3800]},
-        ],
-    }
-    try:
-        resp = requests.post(url, headers=headers, json=payload, timeout=35)
-        latency = int((time.time() - t0) * 1000)
-        if resp.status_code == 200:
-            raw_resp = resp.json().get("result", {}).get("response", "")
-            parsed = extract_json_object(raw_resp)
-            if parsed and isinstance(parsed.get("results"), list):
-                record_ai_success("cloudflare", "Cloudflare Workers AI", latency, is_fallback=True)
-                return parsed["results"]
-            record_ai_failure("cloudflare", "回應非標準 JSON 陣列")
-        else:
-            record_ai_failure("cloudflare", f"HTTP {resp.status_code}: {resp.text[:80]}")
-    except Exception as e:
-        record_ai_failure("cloudflare", f"連線異常: {str(e)[:60]}")
+    cf_models = [
+        "@cf/meta/llama-3.1-8b-instruct",
+        "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    ]
+    last_err = None
+
+    for cf_model in cf_models:
+        t0 = time.time()
+        url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{cf_model}"
+        headers = {"Authorization": f"Bearer {api_token}", "Content-Type": "application/json"}
+        payload = {
+            "max_tokens": 2048,
+            "messages": [
+                {"role": "system", "content": BATCH_SYSTEM_PROMPT},
+                {"role": "user", "content": "只回傳 JSON 物件 {\"results\": [...]}：\n" + batch_prompt[:3800]},
+            ],
+        }
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=35)
+            latency = int((time.time() - t0) * 1000)
+            if resp.status_code == 200:
+                raw_resp = resp.json().get("result", {}).get("response", "")
+                parsed = extract_json_object(raw_resp)
+                if parsed and isinstance(parsed.get("results"), list):
+                    short_name = cf_model.split("/")[-1]
+                    record_ai_success("cloudflare", f"Cloudflare AI ({short_name})", latency, is_fallback=False)
+                    return parsed["results"]
+                last_err = f"{cf_model}: 回應非標準 JSON 陣列"
+            else:
+                last_err = f"HTTP {resp.status_code}: {resp.text[:90]}"
+                if resp.status_code in (401, 403):
+                    AI_RUNTIME["disabled_providers"].add("cloudflare")
+                    break
+        except Exception as e:
+            last_err = f"連線異常: {str(e)[:60]}"
+
+    record_ai_failure("cloudflare", last_err or "未知錯誤")
     return None
 
 
@@ -796,7 +925,7 @@ def rule_based_fallback_one(idx: int, cand: Dict[str, Any], page_info: Dict[str,
         "start_date": TODAY_STR,
         "end_date": (NOW_HKT + timedelta(days=30)).strftime("%Y-%m-%d"),
         "summary": (cand.get("raw_desc") or title)[:90],
-        "organizer": None,  # Never put news publisher as organizer!
+        "organizer": None,
         "phone": page_info.get("phone"),
         "whatsapp": page_info.get("whatsapp"),
         "facebook": page_info.get("facebook"),
@@ -806,7 +935,8 @@ def rule_based_fallback_one(idx: int, cand: Dict[str, Any], page_info: Dict[str,
 
 def clean_batch_with_ai(batch: List[Tuple[int, Dict[str, Any], Dict[str, Any]]]) -> Dict[int, Dict[str, Any]]:
     """
-    Sends 4-5 candidates together in ONE structured JSON request.
+    True Round-Robin AI Load-Balancing across Gemini 3 / Groq / Cloudflare Workers AI.
+    Distributes batches evenly so no single free-tier quota gets hammered!
     """
     payload_list = []
     for idx, cand, page_info in batch:
@@ -819,11 +949,17 @@ def clean_batch_with_ai(batch: List[Tuple[int, Dict[str, Any], Dict[str, Any]]])
         })
     batch_prompt = json.dumps(payload_list, ensure_ascii=False)
 
+    # Round-Robin rotation order: rotates start provider each batch!
+    providers = [call_groq_batch, call_gemini_batch, call_cloudflare_batch]
+    offset = AI_RUNTIME["batch_counter"] % len(providers)
+    rotated = providers[offset:] + providers[:offset]
+    AI_RUNTIME["batch_counter"] += 1
+
     ai_results = None
-    for fn in (call_gemini_batch, call_groq_batch, call_cloudflare_batch):
+    for fn in rotated:
         ai_results = fn(batch_prompt)
         if ai_results is not None:
-            time.sleep(2.0)  # Gentle spacing between batches
+            time.sleep(1.5)
             break
 
     mapped: Dict[int, Dict[str, Any]] = {}
@@ -1119,7 +1255,9 @@ def main() -> None:
         "political_blocked": TELEMETRY["political_blocked"],
         "photos_resolved": TELEMETRY["photos_resolved"],
         "ai_pipeline": {
-            "active_provider": TELEMETRY["active_ai_provider"],
+            "active_provider": " + ".join(
+                n["name"] for n in TELEMETRY["ai_nodes"].values() if n.get("ok_count", 0) > 0
+            ) or TELEMETRY["active_ai_provider"],
             "status": ai_overall_status,
             "fallback_triggered": TELEMETRY["fallback_triggered"],
             "fallback_chain": [
