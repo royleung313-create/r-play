@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="g_farm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g_farm)"/>
+  <circle cx="348" cy="42" r="68" fill="#4ADE80" fill-opacity="0.22"/>
+  <circle cx="52" cy="208" r="82" fill="#16A34A" fill-opacity="0.11"/>
+  <rect x="132" y="52" width="136" height="136" rx="34" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="238" cy="84" r="14" fill="#FACC15"/>
+        <path d="M150 156 Q200 132 250 156 L250 168 L150 168 Z" fill="#22C55E"/>
+        <polygon points="168,116 200,88 232,116" fill="#DC2626"/>
+        <rect x="174" y="116" width="52" height="36" fill="#EF4444"/>
+        <rect x="190" y="128" width="20" height="24" rx="2" fill="#FEF3C7"/>
+        <line x1="190" y1="128" x2="210" y2="152" stroke="#B45309" stroke-width="2.5"/>
+        <line x1="210" y1="128" x2="190" y2="152" stroke="#B45309" stroke-width="2.5"/>
+</svg>

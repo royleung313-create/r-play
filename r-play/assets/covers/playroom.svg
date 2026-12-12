@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="g_playroom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g_playroom)"/>
+  <circle cx="348" cy="42" r="68" fill="#38BDF8" fill-opacity="0.22"/>
+  <circle cx="52" cy="208" r="82" fill="#0284C7" fill-opacity="0.11"/>
+  <rect x="132" y="52" width="136" height="136" rx="34" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="160" y="114" width="38" height="38" rx="8" fill="#38BDF8" stroke="#0284C7" stroke-width="3"/>
+        <rect x="202" y="114" width="38" height="38" rx="8" fill="#FB923C" stroke="#EA580C" stroke-width="3"/>
+        <rect x="181" y="76" width="38" height="38" rx="8" fill="#FACC15" stroke="#CA8A04" stroke-width="3"/>
+        <circle cx="179" cy="133" r="8" fill="#FFFFFF"/>
+        <polygon points="221,123 231,142 211,142" fill="#FFFFFF"/>
+        <circle cx="200" cy="95" r="8" fill="#EF4444"/>
+        <circle cx="156" cy="158" r="9" fill="#EC4899"/>
+        <circle cx="244" cy="158" r="9" fill="#22C55E"/>
+</svg>
