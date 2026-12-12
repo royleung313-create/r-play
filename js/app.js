@@ -20,7 +20,7 @@
   ];
 
   // Fallback data ONLY used when user double-clicks index.html via file:// protocol
-  const LOCAL_FILE_FALLBACK_ACTIVITIES = {"updated_at": "2026-12-12T05:17:00+08:00", "items": [{"id": "rp-001", "title": "元朗錦田陶藝小築：親子手拉坯體驗班", "categories": ["diy", "art"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 260, "price_text": "HK$260 / 一大一小", "district": "元朗區", "address": "元朗錦田水尾村紅磚屋 12 號鋪", "transport_tip": "港鐵錦上路站 B 出口步行 8 分鐘・設免費泊車", "lat": 22.4446, "lng": 114.0631, "opening_hours": "週二至日 10:30 - 18:30", "age_groups": ["3-6", "6+"], "age_text": "3歲或以上", "is_limited": true, "start_date": "2026-12-01", "end_date": "2027-01-31", "image_url": "assets/covers/diy.svg", "summary": "小型獨立陶藝工作室，導師手把手教小朋友體驗拉坯及彩繪，費用已包燒窯及一件成品，雨天放電一流。", "source_name": "art-mate", "source_url": "https://www.art-mate.net/", "created_at": "2026-12-11", "contact": {"organizer": "錦田陶藝小築 Studio", "booking_url": "https://www.art-mate.net/", "phone": "2477 8120", "whatsapp": "85291234561", "instagram": "kamtin_pottery_demo"}}, {"id": "rp-002", "title": "大棠有機生態園：冬季士多啤梨園 + 親親草泥馬", "categories": ["farm", "bbq"], "indoor_outdoor": "outdoor", "price_type": "paid", "price_min": 90, "price_text": "HK$90 起（入場+套票）", "district": "元朗區", "address": "元朗大棠山道 11 號", "transport_tip": "港鐵朗屏站轉乘 K66 巴士・園內設大型收費停車場", "lat": 22.4193, "lng": 114.0185, "opening_hours": "每日 09:00 - 18:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/farm.svg", "summary": "佔地廣闊嘅老牌親子農莊，可以餵山羊同草泥馬、坐牛牛車、任玩繩網陣，仲有戶外親子燒烤場同季節限定摘士多啤梨。", "source_name": "Holimood", "source_url": "https://holimood.com/", "created_at": "2026-12-10", "contact": {"organizer": "大棠有機生態園", "booking_url": "https://holimood.com/", "phone": "2470 2201", "whatsapp": "85298765432", "instagram": null}}, {"id": "rp-003", "title": "南豐紗廠 The Mills：小小麵包師聖誕曲奇烘焙坊", "categories": ["cooking", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 220, "price_text": "HK$220 / 親子組", "district": "荃灣區", "address": "荃灣白田壩街 45 號南豐紗廠 2 樓工作坊室", "transport_tip": "港鐵荃灣站 A3 出口步行 10 分鐘・商場設時租泊車", "lat": 22.3752, "lng": 114.1095, "opening_hours": "逢星期六、日 11:00 - 17:30（分時段）", "age_groups": ["3-6", "6+"], "age_text": "3-10歲", "is_limited": true, "start_date": "2026-12-05", "end_date": "2026-12-28", "image_url": "assets/covers/cooking.svg", "summary": "由本地獨立烘焙導師主理，教小朋友由搓麵糰、印模到糖霜裝飾整出聖誕造型牛油曲奇，完成後即場打包帶走。", "source_name": "南豐紗廠官網", "source_url": "https://www.themills.com.hk/", "created_at": "2026-12-12", "contact": {"organizer": "南豐紗廠 The Mills × 小小麵包工房", "booking_url": "https://www.themills.com.hk/", "phone": "3979 2300", "whatsapp": "85261238890", "instagram": "themills_hk"}}, {"id": "rp-004", "title": "沙田香港文化博物館：兒童探知館免費放電", "categories": ["exhibition", "playroom"], "indoor_outdoor": "indoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "沙田區", "address": "沙田文林路 1 號香港文化博物館地下", "transport_tip": "港鐵車公廟站 A 出口步行 5 分鐘・館外設公眾咪錶及停車場", "lat": 22.3771, "lng": 114.1856, "opening_hours": "週一、三至五 10:00 - 18:00；週末 10:00 - 19:00（週二休館）", "age_groups": ["0-2", "3-6", "6+"], "age_text": "2-10歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/exhibition.svg", "summary": "全室內冷氣免費放電必去！設有米埔濕地互動區、香江童玩懷舊玩具展、考古掘沙體驗，落雨天最穩陣。", "source_name": "康文署 LCSD", "source_url": "https://www.heritagemuseum.gov.hk/", "created_at": "2026-12-08", "contact": {"organizer": "康樂及文化事務署｜香港文化博物館", "booking_url": "https://www.heritagemuseum.gov.hk/", "phone": "2180 8188", "whatsapp": null, "instagram": null}}, {"id": "rp-005", "title": "PMQ 元創方：霓虹流體畫與拼貼藝術小畫室", "categories": ["art", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 180, "price_text": "HK$180 / 位", "district": "中西區", "address": "中環鴨巴甸街 35 號 PMQ 元創方 B 座 S308", "transport_tip": "港鐵上環站 E2 或中環站 C 出口步行 8 分鐘", "lat": 22.2835, "lng": 114.1518, "opening_hours": "週三至日 12:00 - 19:00", "age_groups": ["3-6", "6+"], "age_text": "4-12歲", "is_limited": true, "start_date": "2026-12-01", "end_date": "2027-02-15", "image_url": "assets/covers/art.svg", "summary": "隱身於元創方嘅小型獨立畫室，主打無毒環保顏料流體畫同立體熊創作，零繪畫基礎小朋友都輕鬆畫出靚作品。", "source_name": "PMQ 官網", "source_url": "https://www.pmq.org.hk/", "created_at": "2026-12-11", "contact": {"organizer": "PMQ 元創方｜ColorFlow 小畫室", "booking_url": "https://www.pmq.org.hk/", "phone": "2870 2335", "whatsapp": "85293345566", "instagram": "pmqhkdesign"}}, {"id": "rp-006", "title": "屯門公園共融遊樂場：爬蟲館 + 水景荷花池放電", "categories": ["park"], "indoor_outdoor": "outdoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "屯門區", "address": "屯門鄉事會路屯門公園", "transport_tip": "港鐵屯門站 B 出口步行 3 分鐘・鄰近 V city 停車場", "lat": 22.3924, "lng": 113.9736, "opening_hours": "遊樂場 07:00 - 23:00；爬蟲館 09:00 - 18:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/park.svg", "summary": "全港最具代表性免費共融公園，劃分南北兩大主題區，有大型攀爬塔、玩沙池、音樂敲擊區同免費室內爬蟲館。", "source_name": "康文署 LCSD", "source_url": "https://www.lcsd.gov.hk/", "created_at": "2026-12-05", "contact": {"organizer": "康樂及文化事務署｜屯門公園", "booking_url": "https://www.lcsd.gov.hk/", "phone": "2451 1144", "whatsapp": null, "instagram": null}}, {"id": "rp-007", "title": "大埔白鷺湖互動中心：湖畔親子任食 BBQ + 充氣彈床", "categories": ["bbq", "playroom"], "indoor_outdoor": "both", "price_type": "paid", "price_min": 168, "price_text": "小童 HK$168 / 成人 HK$238", "district": "大埔區", "address": "大埔紅林路 2 號白鷺湖互動中心", "transport_tip": "港鐵大埔墟站轉的士 6 分鐘・設免費住客/訪客車位（先到先得）", "lat": 22.4355, "lng": 114.1887, "opening_hours": "週五至日及公眾假期 11:30 - 21:00", "age_groups": ["3-6", "6+"], "age_text": "3歲或以上", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/bbq.svg", "summary": "對住靚湖景燒嘢食！場內設有大型遮雨棚唔怕微雨，同場有充氣彈床、水上單車租借，大人歎燒烤細路狂放電。", "source_name": "01空間", "source_url": "https://space.hk01.com/", "created_at": "2026-12-09", "contact": {"organizer": "白鷺湖互動中心 Lake Egret", "booking_url": "https://space.hk01.com/", "phone": "2657 6657", "whatsapp": "85296657788", "instagram": null}}, {"id": "rp-008", "title": "啟德空中森林親子遊樂場：超大波波池與職業體驗屋", "categories": ["playroom"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 150, "price_text": "HK$150 / 一大一小（2小時）", "district": "九龍城區", "address": "啟德協調道 2 號 AIRSIDE 4 樓", "transport_tip": "港鐵啟德站 C 出口直達・商場設有蓋停車場", "lat": 22.3316, "lng": 114.1981, "opening_hours": "每日 10:00 - 20:30", "age_groups": ["0-2", "3-6"], "age_text": "1-8歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/playroom.svg", "summary": "過萬呎木系自然風室內 Playroom，設 BB 專屬感官爬行區、巨型滑梯波波池、小廚師超市同消防員體驗站，全程有冷氣。", "source_name": "Klook 親子", "source_url": "https://www.klook.com/zh-HK/", "created_at": "2026-12-11", "contact": {"organizer": "空中森林親子樂園（AIRSIDE 店）", "booking_url": "https://www.klook.com/zh-HK/", "phone": "2388 9901", "whatsapp": "85268889901", "instagram": "airside_kids_demo"}}, {"id": "rp-009", "title": "西九文化區藝術公園：週末草地親子市集 & 免費繪本角", "categories": ["park", "exhibition"], "indoor_outdoor": "outdoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "油尖旺區", "address": "西九龍博物館道西九藝術公園海濱大草坪", "transport_tip": "港鐵九龍站 E4/E5 出口步行 10 分鐘・設藝術公園停車場", "lat": 22.301, "lng": 114.1567, "opening_hours": "週末市集 11:00 - 19:00；公園 06:00 - 23:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": true, "start_date": "2026-12-12", "end_date": "2026-12-20", "image_url": "assets/covers/park.svg", "summary": "維港海景大草地野餐首選！本週末限定設親子手作市集、免費兒童繪本借閱區同街頭泡泡表演，仲可以帶滑板車放電。", "source_name": "西九文化區", "source_url": "https://www.westk.hk/", "created_at": "2026-12-12", "contact": {"organizer": "西九文化區管理局", "booking_url": "https://www.westk.hk/", "phone": "2200 0217", "whatsapp": null, "instagram": "westk.hk"}}, {"id": "rp-010", "title": "觀塘小廚神親子工房：手工薄餅 + 意式雪糕班", "categories": ["cooking"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 290, "price_text": "HK$290 / 一大一小", "district": "觀塘區", "address": "觀塘開源道 62 號駱駝漆大廈 2 座 5 樓", "transport_tip": "港鐵觀塘站 B2 出口步行 4 分鐘", "lat": 22.3106, "lng": 114.2256, "opening_hours": "週三至日 10:30 - 19:00（需預約）", "age_groups": ["3-6", "6+"], "age_text": "3-12歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/cooking.svg", "summary": "人氣工廈獨立烹飪工作室，提供兒童專用圍裙同安全廚具，親手拋薄餅底、鋪料焗製，即焗即食再配一杯自製雪糕。", "source_name": "Eventbrite HK", "source_url": "https://www.eventbrite.hk/", "created_at": "2026-12-07", "contact": {"organizer": "小廚神親子工房（觀塘店）", "booking_url": "https://www.eventbrite.hk/", "phone": null, "whatsapp": "85294456677", "instagram": "littlechef_kt_demo"}}, {"id": "rp-011", "title": "西貢小清新海景有機農莊：撈金魚 + 手工木窯薄餅", "categories": ["farm", "cooking"], "indoor_outdoor": "outdoor", "price_type": "paid", "price_min": 130, "price_text": "HK$130 起", "district": "西貢區", "address": "西貢大網仔路沙下村側", "transport_tip": "西貢市中心乘小巴 5 分鐘・附設週末泊車位", "lat": 22.3879, "lng": 114.2794, "opening_hours": "週六、日及公眾假期 10:00 - 17:30", "age_groups": ["0-2", "3-6", "6+"], "age_text": "2歲或以上", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/farm.svg", "summary": "遠離繁囂嘅小型海邊農莊，小朋友可以體驗落田拔有機蘿蔔、餵兔仔、傳統紙網撈金魚，同埋柴火窯烤薄餅。", "source_name": "Timable", "source_url": "https://timable.com/", "created_at": "2026-12-06", "contact": {"organizer": "西貢沙下海景農莊", "booking_url": "https://timable.com/", "phone": "2792 3344", "whatsapp": "85297923344", "instagram": null}}, {"id": "rp-012", "title": "尖沙咀香港科學館：極速恐龍與光影科學互動展", "categories": ["exhibition", "playroom"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 20, "price_text": "成人 HK$20（4歲以下免費・週三免費）", "district": "油尖旺區", "address": "尖沙咀東部科學館道 2 號", "transport_tip": "港鐵紅磡站 D1 或尖東站 P2 出口步行 10 分鐘", "lat": 22.3011, "lng": 114.1776, "opening_hours": "週一至三、五 10:00 - 19:00；週末 10:00 - 21:00（週四休館）", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": true, "start_date": "2026-11-15", "end_date": "2027-03-15", "image_url": "assets/covers/exhibition.svg", "summary": "樓高四層嘅室內放電聖地！三樓兒童天地最受幼稚園生歡迎，加上期間限定互動科學展覽，性價比極高。", "source_name": "康文署 LCSD", "source_url": "https://hk.science.museum/", "created_at": "2026-12-09", "contact": {"organizer": "康樂及文化事務署｜香港科學館", "booking_url": "https://hk.science.museum/", "phone": "2732 3232", "whatsapp": null, "instagram": null}}, {"id": "rp-013", "title": "灣仔合和商場限定：Sensory Play 感官探索小鎮", "categories": ["playroom", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 140, "price_text": "HK$140 / 節（60分鐘）", "district": "灣仔區", "address": "灣仔皇后大道東 183 號合和商場 3 樓中庭", "transport_tip": "港鐵灣仔站 D 出口步行 4 分鐘・商場設停車場", "lat": 22.2747, "lng": 114.1718, "opening_hours": "每日 10:30 - 19:30", "age_groups": ["0-2", "3-6"], "age_text": "6個月-4歲", "is_limited": true, "start_date": "2026-12-01", "end_date": "2026-12-16", "image_url": "assets/covers/playroom.svg", "summary": "專為嬰幼兒設計嘅期間限定感官遊戲室，設有食用級彩米池、光影積木牆、泡泡探索區，最後數日！", "source_name": "Sunday Kiss", "source_url": "https://www.sundaykiss.com/", "created_at": "2026-12-12", "contact": {"organizer": "合和商場 × Sensory Town HK", "booking_url": "https://www.sundaykiss.com/", "phone": "2528 4975", "whatsapp": "85265554321", "instagram": "sensorytown_hk_demo"}}, {"id": "rp-014-expired", "title": "【測試過期自動隱藏】萬聖節限定南瓜燈工作坊", "categories": ["diy"], "indoor_outdoor": "indoor", "price_type": "free", "price_min": 0, "price_text": "免費", "district": "中西區", "address": "中環皇后大道中 1 號", "transport_tip": "港鐵中環站", "lat": 22.28, "lng": 114.1588, "opening_hours": "10:00 - 18:00", "age_groups": ["3-6"], "age_text": "3-6歲", "is_limited": true, "start_date": "2026-10-15", "end_date": "2026-10-31", "image_url": "assets/covers/diy.svg", "summary": "此筆為測試用過期資料，前端載入時會自動隱藏，並在暗門監察面板顯示「已自動過濾過期活動：1 筆」。", "source_name": "系統測試", "source_url": "https://example.com", "created_at": "2026-10-10", "contact": {"organizer": "系統測試主辦方", "booking_url": "https://example.com", "phone": null, "whatsapp": null, "instagram": null}}]};
+  const LOCAL_FILE_FALLBACK_ACTIVITIES = {"updated_at": "2026-12-12T05:17:00+08:00", "items": [{"id": "rp-001", "title": "元朗錦田陶藝小築：親子手拉坯體驗班", "categories": ["diy", "art"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 260, "price_text": "HK$260 / 一大一小", "district": "元朗區", "address": "元朗錦田水尾村紅磚屋 12 號鋪", "transport_tip": "港鐵錦上路站 B 出口步行 8 分鐘・設免費泊車", "lat": 22.4446, "lng": 114.0631, "opening_hours": "週二至日 10:30 - 18:30", "age_groups": ["3-6", "6+"], "age_text": "3歲或以上", "is_limited": true, "start_date": "2026-12-01", "end_date": "2027-01-31", "image_url": "assets/covers/diy.svg", "summary": "小型獨立陶藝工作室，導師手把手教小朋友體驗拉坯及彩繪，費用已包燒窯及一件成品，雨天放電一流。", "source_name": "art-mate", "source_url": "https://www.art-mate.net/", "created_at": "2026-12-11", "contact": {"organizer": "錦田紅磚屋親子市集／手作工作室", "booking_url": "https://www.art-mate.net/", "phone": null, "whatsapp": null, "facebook": "https://www.facebook.com/RedBrickHouseKamTin/", "instagram": null}}, {"id": "rp-002", "title": "大棠有機生態園：冬季士多啤梨園 + 親親草泥馬", "categories": ["farm", "bbq"], "indoor_outdoor": "outdoor", "price_type": "paid", "price_min": 90, "price_text": "HK$90 起（入場+套票）", "district": "元朗區", "address": "元朗大棠山道 11 號", "transport_tip": "港鐵朗屏站轉乘 K66 巴士・園內設大型收費停車場", "lat": 22.4193, "lng": 114.0185, "opening_hours": "每日 09:00 - 18:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/farm.svg", "summary": "佔地廣闊嘅老牌親子農莊，可以餵山羊同草泥馬、坐牛牛車、任玩繩網陣，仲有戶外親子燒烤場同季節限定摘士多啤梨。", "source_name": "Holimood", "source_url": "https://holimood.com/", "created_at": "2026-12-10", "contact": {"organizer": "大棠有機生態園", "booking_url": "https://ttlv.hk/", "phone": "2470 2201", "whatsapp": null, "facebook": "https://www.facebook.com/TaiTongOrganicEcoPark/", "instagram": null}}, {"id": "rp-003", "title": "南豐紗廠 The Mills：小小麵包師聖誕曲奇烘焙坊", "categories": ["cooking", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 220, "price_text": "HK$220 / 親子組", "district": "荃灣區", "address": "荃灣白田壩街 45 號南豐紗廠 2 樓工作坊室", "transport_tip": "港鐵荃灣站 A3 出口步行 10 分鐘・商場設時租泊車", "lat": 22.3752, "lng": 114.1095, "opening_hours": "逢星期六、日 11:00 - 17:30（分時段）", "age_groups": ["3-6", "6+"], "age_text": "3-10歲", "is_limited": true, "start_date": "2026-12-05", "end_date": "2026-12-28", "image_url": "assets/covers/cooking.svg", "summary": "由本地獨立烘焙導師主理，教小朋友由搓麵糰、印模到糖霜裝飾整出聖誕造型牛油曲奇，完成後即場打包帶走。", "source_name": "南豐紗廠官網", "source_url": "https://www.themills.com.hk/", "created_at": "2026-12-12", "contact": {"organizer": "南豐紗廠 The Mills", "booking_url": "https://www.themills.com.hk/", "phone": "3979 2300", "whatsapp": null, "facebook": "https://www.facebook.com/themillshk/", "instagram": "themills_hk"}}, {"id": "rp-004", "title": "沙田香港文化博物館：兒童探知館免費放電", "categories": ["exhibition", "playroom"], "indoor_outdoor": "indoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "沙田區", "address": "沙田文林路 1 號香港文化博物館地下", "transport_tip": "港鐵車公廟站 A 出口步行 5 分鐘・館外設公眾咪錶及停車場", "lat": 22.3771, "lng": 114.1856, "opening_hours": "週一、三至五 10:00 - 18:00；週末 10:00 - 19:00（週二休館）", "age_groups": ["0-2", "3-6", "6+"], "age_text": "2-10歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/exhibition.svg", "summary": "全室內冷氣免費放電必去！設有米埔濕地互動區、香江童玩懷舊玩具展、考古掘沙體驗，落雨天最穩陣。", "source_name": "康文署 LCSD", "source_url": "https://www.heritagemuseum.gov.hk/", "created_at": "2026-12-08", "contact": {"organizer": "康樂及文化事務署｜香港文化博物館", "booking_url": "https://www.heritagemuseum.gov.hk/", "phone": "2180 8188", "whatsapp": null, "facebook": "https://www.facebook.com/hkheritagemuseum/", "instagram": null}}, {"id": "rp-005", "title": "PMQ 元創方：霓虹流體畫與拼貼藝術小畫室", "categories": ["art", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 180, "price_text": "HK$180 / 位", "district": "中西區", "address": "中環鴨巴甸街 35 號 PMQ 元創方 B 座 S308", "transport_tip": "港鐵上環站 E2 或中環站 C 出口步行 8 分鐘", "lat": 22.2835, "lng": 114.1518, "opening_hours": "週三至日 12:00 - 19:00", "age_groups": ["3-6", "6+"], "age_text": "4-12歲", "is_limited": true, "start_date": "2026-12-01", "end_date": "2027-02-15", "image_url": "assets/covers/art.svg", "summary": "隱身於元創方嘅小型獨立畫室，主打無毒環保顏料流體畫同立體熊創作，零繪畫基礎小朋友都輕鬆畫出靚作品。", "source_name": "PMQ 官網", "source_url": "https://www.pmq.org.hk/", "created_at": "2026-12-11", "contact": {"organizer": "PMQ 元創方", "booking_url": "https://www.pmq.org.hk/", "phone": "2870 2335", "whatsapp": null, "facebook": "https://www.facebook.com/PMQHK/", "instagram": "pmqhkdesign"}}, {"id": "rp-006", "title": "屯門公園共融遊樂場：爬蟲館 + 水景荷花池放電", "categories": ["park"], "indoor_outdoor": "outdoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "屯門區", "address": "屯門鄉事會路屯門公園", "transport_tip": "港鐵屯門站 B 出口步行 3 分鐘・鄰近 V city 停車場", "lat": 22.3924, "lng": 113.9736, "opening_hours": "遊樂場 07:00 - 23:00；爬蟲館 09:00 - 18:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/park.svg", "summary": "全港最具代表性免費共融公園，劃分南北兩大主題區，有大型攀爬塔、玩沙池、音樂敲擊區同免費室內爬蟲館。", "source_name": "康文署 LCSD", "source_url": "https://www.lcsd.gov.hk/", "created_at": "2026-12-05", "contact": {"organizer": "康樂及文化事務署｜屯門公園", "booking_url": "https://www.lcsd.gov.hk/tc/parks/tmp/index.html", "phone": "2451 1144", "whatsapp": null, "facebook": null, "instagram": null}}, {"id": "rp-007", "title": "大埔白鷺湖互動中心：湖畔親子任食 BBQ + 充氣彈床", "categories": ["bbq", "playroom"], "indoor_outdoor": "both", "price_type": "paid", "price_min": 168, "price_text": "小童 HK$168 / 成人 HK$238", "district": "大埔區", "address": "大埔紅林路 2 號白鷺湖互動中心", "transport_tip": "港鐵大埔墟站轉的士 6 分鐘・設免費住客/訪客車位（先到先得）", "lat": 22.4355, "lng": 114.1887, "opening_hours": "週五至日及公眾假期 11:30 - 21:00", "age_groups": ["3-6", "6+"], "age_text": "3歲或以上", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/bbq.svg", "summary": "對住靚湖景燒嘢食！場內設有大型遮雨棚唔怕微雨，同場有充氣彈床、水上單車租借，大人歎燒烤細路狂放電。", "source_name": "01空間", "source_url": "https://space.hk01.com/", "created_at": "2026-12-09", "contact": {"organizer": "白鷺湖互動中心 Lake Egret", "booking_url": "https://www.facebook.com/LakeEgretNaturePark/", "phone": "2657 6657", "whatsapp": null, "facebook": "https://www.facebook.com/LakeEgretNaturePark/", "instagram": null}}, {"id": "rp-008", "title": "啟德空中森林親子遊樂場：超大波波池與職業體驗屋", "categories": ["playroom"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 150, "price_text": "HK$150 / 一大一小（2小時）", "district": "九龍城區", "address": "啟德協調道 2 號 AIRSIDE 4 樓", "transport_tip": "港鐵啟德站 C 出口直達・商場設有蓋停車場", "lat": 22.3316, "lng": 114.1981, "opening_hours": "每日 10:00 - 20:30", "age_groups": ["0-2", "3-6"], "age_text": "1-8歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/playroom.svg", "summary": "過萬呎木系自然風室內 Playroom，設 BB 專屬感官爬行區、巨型滑梯波波池、小廚師超市同消防員體驗站，全程有冷氣。", "source_name": "Klook 親子", "source_url": "https://www.klook.com/zh-HK/", "created_at": "2026-12-11", "contact": {"organizer": "AIRSIDE 啟德親子活動空間", "booking_url": "https://www.airside.com.hk/", "phone": "2117 2368", "whatsapp": null, "facebook": "https://www.facebook.com/AIRSIDEHK/", "instagram": "airsidehk"}}, {"id": "rp-009", "title": "西九文化區藝術公園：週末草地親子市集 & 免費繪本角", "categories": ["park", "exhibition"], "indoor_outdoor": "outdoor", "price_type": "free", "price_min": 0, "price_text": "免費入場", "district": "油尖旺區", "address": "西九龍博物館道西九藝術公園海濱大草坪", "transport_tip": "港鐵九龍站 E4/E5 出口步行 10 分鐘・設藝術公園停車場", "lat": 22.301, "lng": 114.1567, "opening_hours": "週末市集 11:00 - 19:00；公園 06:00 - 23:00", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": true, "start_date": "2026-12-12", "end_date": "2026-12-20", "image_url": "assets/covers/park.svg", "summary": "維港海景大草地野餐首選！本週末限定設親子手作市集、免費兒童繪本借閱區同街頭泡泡表演，仲可以帶滑板車放電。", "source_name": "西九文化區", "source_url": "https://www.westk.hk/", "created_at": "2026-12-12", "contact": {"organizer": "西九文化區管理局", "booking_url": "https://www.westk.hk/", "phone": "2200 0217", "whatsapp": null, "facebook": "https://www.facebook.com/westkowloon/", "instagram": "westk.hk"}}, {"id": "rp-010", "title": "觀塘小廚神親子工房：手工薄餅 + 意式雪糕班", "categories": ["cooking"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 290, "price_text": "HK$290 / 一大一小", "district": "觀塘區", "address": "觀塘開源道 62 號駱駝漆大廈 2 座 5 樓", "transport_tip": "港鐵觀塘站 B2 出口步行 4 分鐘", "lat": 22.3106, "lng": 114.2256, "opening_hours": "週三至日 10:30 - 19:00（需預約）", "age_groups": ["3-6", "6+"], "age_text": "3-12歲", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/cooking.svg", "summary": "人氣工廈獨立烹飪工作室，提供兒童專用圍裙同安全廚具，親手拋薄餅底、鋪料焗製，即焗即食再配一杯自製雪糕。", "source_name": "Eventbrite HK", "source_url": "https://www.eventbrite.hk/", "created_at": "2026-12-07", "contact": {"organizer": "觀塘親子烘焙工作坊（經 Eventbrite HK）", "booking_url": "https://www.eventbrite.hk/d/hong-kong/family/", "phone": null, "whatsapp": null, "facebook": null, "instagram": null}}, {"id": "rp-011", "title": "西貢小清新海景有機農莊：撈金魚 + 手工木窯薄餅", "categories": ["farm", "cooking"], "indoor_outdoor": "outdoor", "price_type": "paid", "price_min": 130, "price_text": "HK$130 起", "district": "西貢區", "address": "西貢大網仔路沙下村側", "transport_tip": "西貢市中心乘小巴 5 分鐘・附設週末泊車位", "lat": 22.3879, "lng": 114.2794, "opening_hours": "週六、日及公眾假期 10:00 - 17:30", "age_groups": ["0-2", "3-6", "6+"], "age_text": "2歲或以上", "is_limited": false, "start_date": null, "end_date": null, "image_url": "assets/covers/farm.svg", "summary": "遠離繁囂嘅小型海邊農莊，小朋友可以體驗落田拔有機蘿蔔、餵兔仔、傳統紙網撈金魚，同埋柴火窯烤薄餅。", "source_name": "Timable", "source_url": "https://timable.com/", "created_at": "2026-12-06", "contact": {"organizer": "西貢親子農莊體驗", "booking_url": "https://timable.com/hk/search?q=%E8%A6%AA%E5%AD%90", "phone": null, "whatsapp": null, "facebook": null, "instagram": null}}, {"id": "rp-012", "title": "尖沙咀香港科學館：極速恐龍與光影科學互動展", "categories": ["exhibition", "playroom"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 20, "price_text": "成人 HK$20（4歲以下免費・週三免費）", "district": "油尖旺區", "address": "尖沙咀東部科學館道 2 號", "transport_tip": "港鐵紅磡站 D1 或尖東站 P2 出口步行 10 分鐘", "lat": 22.3011, "lng": 114.1776, "opening_hours": "週一至三、五 10:00 - 19:00；週末 10:00 - 21:00（週四休館）", "age_groups": ["0-2", "3-6", "6+"], "age_text": "全齡適合", "is_limited": true, "start_date": "2026-11-15", "end_date": "2027-03-15", "image_url": "assets/covers/exhibition.svg", "summary": "樓高四層嘅室內放電聖地！三樓兒童天地最受幼稚園生歡迎，加上期間限定互動科學展覽，性價比極高。", "source_name": "康文署 LCSD", "source_url": "https://hk.science.museum/", "created_at": "2026-12-09", "contact": {"organizer": "康樂及文化事務署｜香港科學館", "booking_url": "https://hk.science.museum/", "phone": "2732 3232", "whatsapp": null, "facebook": "https://www.facebook.com/hksciencemuseum/", "instagram": "hksciencemuseum"}}, {"id": "rp-013", "title": "灣仔合和商場限定：Sensory Play 感官探索小鎮", "categories": ["playroom", "diy"], "indoor_outdoor": "indoor", "price_type": "paid", "price_min": 140, "price_text": "HK$140 / 節（60分鐘）", "district": "灣仔區", "address": "灣仔皇后大道東 183 號合和商場 3 樓中庭", "transport_tip": "港鐵灣仔站 D 出口步行 4 分鐘・商場設停車場", "lat": 22.2747, "lng": 114.1718, "opening_hours": "每日 10:30 - 19:30", "age_groups": ["0-2", "3-6"], "age_text": "6個月-4歲", "is_limited": true, "start_date": "2026-12-01", "end_date": "2026-12-16", "image_url": "assets/covers/playroom.svg", "summary": "專為嬰幼兒設計嘅期間限定感官遊戲室，設有食用級彩米池、光影積木牆、泡泡探索區，最後數日！", "source_name": "Sunday Kiss", "source_url": "https://www.sundaykiss.com/", "created_at": "2026-12-12", "contact": {"organizer": "合和商場 Hopewell Mall", "booking_url": "https://www.hopewellmall.com/", "phone": "2528 4975", "whatsapp": null, "facebook": "https://www.facebook.com/HopewellMallHK/", "instagram": null}}, {"id": "rp-014-expired", "title": "【測試過期自動隱藏】萬聖節限定南瓜燈工作坊", "categories": ["diy"], "indoor_outdoor": "indoor", "price_type": "free", "price_min": 0, "price_text": "免費", "district": "中西區", "address": "中環皇后大道中 1 號", "transport_tip": "港鐵中環站", "lat": 22.28, "lng": 114.1588, "opening_hours": "10:00 - 18:00", "age_groups": ["3-6"], "age_text": "3-6歲", "is_limited": true, "start_date": "2026-10-15", "end_date": "2026-10-31", "image_url": "assets/covers/diy.svg", "summary": "此筆為測試用過期資料，前端載入時會自動隱藏，並在暗門監察面板顯示「已自動過濾過期活動：1 筆」。", "source_name": "系統測試", "source_url": "https://example.com", "created_at": "2026-10-10", "contact": {"organizer": "系統測試主辦方", "booking_url": "https://example.com", "phone": null, "whatsapp": null, "facebook": null, "instagram": null}}]};
   const LOCAL_FILE_FALLBACK_STATUS = {"system_mode": "STEP_1_DEMO_DATA", "last_run_hkt": "2026-12-12 05:17:24 HKT", "next_run_hkt": "2026-12-13 05:17:00 HKT", "duration_sec": 38.4, "ai_pipeline": {"active_provider": "Google AI Studio (Gemini 2.5 Flash)", "status": "ok", "fallback_triggered": false, "fallback_chain": [{"name": "Google AI Studio", "role": "主力", "status": "ok", "latency_ms": 840}, {"name": "Groq (Llama 3.3)", "role": "第一後備", "status": "standby", "latency_ms": null}, {"name": "Cloudflare Workers AI", "role": "第二後備", "status": "standby", "latency_ms": null}], "items_cleaned": 14, "geocoded_ok": 14, "geocoder": "香港地政總署 ALS API"}, "sources": [{"name": "康文署 LCSD / DATA.GOV.HK", "type": "官方開放數據", "status": "ok", "fetched": 3, "message": "HTTP 200 OK"}, {"name": "art-mate / Eventbrite HK", "type": "小型工作室票務", "status": "ok", "fetched": 3, "message": "HTTP 200 OK"}, {"name": "PMQ / 南豐紗廠 / 西九", "type": "文創地標官網", "status": "ok", "fetched": 3, "message": "HTTP 200 OK"}, {"name": "Holimood / 01空間 / Klook", "type": "農莊與室內場", "status": "ok", "fetched": 3, "message": "HTTP 200 OK"}, {"name": "Timable / Google News RSS", "type": "親子媒體補漏", "status": "warn", "fetched": 2, "message": "Step 1 模擬資料模式（待接駁 Step 2 真實爬蟲）"}]};
 
   // LocalStorage Keys (100% Client-Side, No Login Required)
@@ -571,11 +571,19 @@
   }
 
   // ---------- Activity Detail Modal ----------
+  function isSafeHttpUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    const trimmed = url.trim();
+    if (!/^https?:\/\//i.test(trimmed)) return false;
+    if (/example\.com|_demo/i.test(trimmed)) return false;
+    return true;
+  }
+
   function getMerchantWhatsappUrl(item) {
     const wa = item.contact && item.contact.whatsapp;
     if (!wa) return null;
     const digits = String(wa).replace(/[^0-9]/g, '');
-    if (!digits) return null;
+    if (digits.length < 8) return null;
     const prefill = `你好，我喺 R! Play 見到「${item.title}」，想查詢報名同最新詳情。`;
     return `https://wa.me/${digits}?text=${encodeURIComponent(prefill)}`;
   }
@@ -583,7 +591,35 @@
   function getPhoneHref(phone) {
     if (!phone) return null;
     const clean = String(phone).replace(/[^0-9+]/g, '');
-    return clean ? `tel:${clean}` : null;
+    return clean.length >= 8 ? `tel:${clean}` : null;
+  }
+
+  function getFacebookUrl(fb) {
+    if (!fb || typeof fb !== 'string') return null;
+    const trimmed = fb.trim();
+    if (!trimmed || /_demo|example/i.test(trimmed)) return null;
+    if (/^https?:\/\/(www\.|m\.)?(facebook\.com|fb\.com|fb\.me)\//i.test(trimmed)) {
+      return trimmed;
+    }
+    // Plain Facebook page slug
+    if (/^[a-zA-Z0-9._-]{3,60}$/.test(trimmed)) {
+      return `https://www.facebook.com/${encodeURIComponent(trimmed)}/`;
+    }
+    return null;
+  }
+
+  function getInstagramUrl(ig) {
+    if (!ig || typeof ig !== 'string') return null;
+    const trimmed = ig.trim();
+    if (!trimmed || /_demo|example/i.test(trimmed)) return null;
+    if (/^https?:\/\/(www\.)?instagram\.com\//i.test(trimmed)) {
+      return trimmed;
+    }
+    const handle = trimmed.replace(/^@/, '');
+    if (/^[a-zA-Z0-9._]{2,30}$/.test(handle)) {
+      return `https://www.instagram.com/${encodeURIComponent(handle)}/`;
+    }
+    return null;
   }
 
   function openDetailModal(itemId) {
@@ -596,10 +632,12 @@
     const fallbackSrc = getFallbackCover(item);
     const contact = item.contact || {};
     const organizer = contact.organizer || item.source_name || '活動主辦方';
-    const bookingUrl = contact.booking_url || item.source_url || '';
+    const rawBookingUrl = contact.booking_url || item.source_url || '';
+    const bookingUrl = isSafeHttpUrl(rawBookingUrl) ? rawBookingUrl : '';
     const phoneHref = getPhoneHref(contact.phone);
     const merchantWaUrl = getMerchantWhatsappUrl(item);
-    const igHandle = contact.instagram ? String(contact.instagram).replace(/^@/, '') : null;
+    const fbUrl = getFacebookUrl(contact.facebook);
+    const igUrl = getInstagramUrl(contact.instagram);
 
     const catsHtml = (item.categories || [])
       .map((c) => {
@@ -612,11 +650,11 @@
       ? `<div class="detail-info-row"><span class="detail-info-icon">⏳</span><span><strong>期間限定：</strong>${escapeHtml(item.start_date || '即日起')} 至 ${escapeHtml(item.end_date)}</span></div>`
       : '';
 
-    const phoneInfoLine = contact.phone
+    const phoneInfoLine = phoneHref
       ? `<div class="detail-info-row"><span class="detail-info-icon">📞</span><span><strong>查詢電話：</strong><a href="${phoneHref}" style="color:#E52521;font-weight:700;text-decoration:none;">${escapeHtml(contact.phone)}</a></span></div>`
       : '';
 
-    // Build dynamic direct contact buttons (WhatsApp Merchant / Call / IG)
+    // Build dynamic direct contact buttons (only render verified/valid links; hide missing or broken ones)
     const channelBtns = [];
     if (merchantWaUrl) {
       channelBtns.push(`
@@ -632,17 +670,26 @@
         </a>
       `);
     }
-    if (igHandle) {
+    if (fbUrl) {
       channelBtns.push(`
-        <a href="https://www.instagram.com/${encodeURIComponent(igHandle)}/" target="_blank" rel="noopener" class="contact-chip-btn chip-ig">
-          <span>📸</span> IG 專頁
+        <a href="${escapeHtml(fbUrl)}" target="_blank" rel="noopener" class="contact-chip-btn chip-fb">
+          <span>📘</span> Facebook
+        </a>
+      `);
+    }
+    if (igUrl) {
+      channelBtns.push(`
+        <a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener" class="contact-chip-btn chip-ig">
+          <span>📸</span> Instagram
         </a>
       `);
     }
 
     const bookingBtnLabel = item.price_type === 'free'
       ? '🌐 前往官方頁面 / 活動詳情'
-      : '🎟️ 立即報名 / 官網購票';
+      : '🎟️ 立即報名 / 官網詳情';
+
+    const hasContactBox = Boolean(bookingUrl || channelBtns.length);
 
     $('#detailModalBody').innerHTML = `
       <img
@@ -674,23 +721,25 @@
 
         <p class="detail-summary">${escapeHtml(item.summary)}</p>
 
-        <!-- DIRECT MERCHANT CONTACT & BOOKING BOX -->
-        <div class="contact-box">
-          <div class="contact-box-header">
-            <span class="contact-box-title">📩 預約報名 / 聯絡商家</span>
-            <span class="contact-organizer-name">${escapeHtml(organizer)}</span>
-          </div>
-          ${bookingUrl ? `
-            <a href="${escapeHtml(bookingUrl)}" target="_blank" rel="noopener" class="btn-book-primary">
-              ${bookingBtnLabel}
-            </a>
-          ` : ''}
-          ${channelBtns.length ? `
-            <div class="contact-channels-row">
-              ${channelBtns.join('')}
+        ${hasContactBox ? `
+          <!-- DIRECT MERCHANT CONTACT & BOOKING BOX -->
+          <div class="contact-box">
+            <div class="contact-box-header">
+              <span class="contact-box-title">📩 預約報名 / 聯絡商家</span>
+              <span class="contact-organizer-name">${escapeHtml(organizer)}</span>
             </div>
-          ` : ''}
-        </div>
+            ${bookingUrl ? `
+              <a href="${escapeHtml(bookingUrl)}" target="_blank" rel="noopener" class="btn-book-primary">
+                ${bookingBtnLabel}
+              </a>
+            ` : ''}
+            ${channelBtns.length ? `
+              <div class="contact-channels-row">
+                ${channelBtns.join('')}
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
 
         <!-- NAVIGATION & REVIEWS -->
         <div class="detail-section-label">前往地點與評價</div>
@@ -724,7 +773,7 @@
         </div>
 
         <div class="detail-footer-meta">
-          <span>收錄來源：<a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener" style="color:#52525B;">${escapeHtml(item.source_name)}</a></span>
+          <span>收錄來源：${isSafeHttpUrl(item.source_url) ? `<a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener" style="color:#52525B;">${escapeHtml(item.source_name)}</a>` : escapeHtml(item.source_name || 'R! Play')}</span>
           <button type="button" class="report-btn" id="detailReportBtn">回報資料有誤 / 已結業</button>
         </div>
       </div>
@@ -970,6 +1019,7 @@
         <div class="admin-kv"><span>下次預計執行</span><span>${escapeHtml(s.next_run_hkt || '每日 05:17 HKT')}</span></div>
         <div class="admin-kv"><span>目前上架活動</span><span style="color:#4ADE80;font-weight:800;">${state.activeItems.length} 筆</span></div>
         <div class="admin-kv"><span>已自動隱藏過期活動</span><span style="color:#FACC15;font-weight:800;">${state.expiredHiddenCount} 筆</span></div>
+        <div class="admin-kv"><span>已自動清除失效社交/網址</span><span style="color:#38BDF8;font-weight:800;">${s.dead_links_removed ?? 0} 條</span></div>
       </div>
 
       <div class="admin-card">

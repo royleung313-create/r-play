@@ -1617,3 +1617,10 @@ body.mode-map .main-content {
   color: var(--r-red-dark);
   border: 1px solid #FECACA;
 }
+
+
+.chip-fb {
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border-color: #BFDBFE;
+}

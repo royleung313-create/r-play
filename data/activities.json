@@ -32,11 +32,12 @@
       "source_url": "https://www.art-mate.net/",
       "created_at": "2026-12-11",
       "contact": {
-        "organizer": "錦田陶藝小築 Studio",
+        "organizer": "錦田紅磚屋親子市集／手作工作室",
         "booking_url": "https://www.art-mate.net/",
-        "phone": "2477 8120",
-        "whatsapp": "85291234561",
-        "instagram": "kamtin_pottery_demo"
+        "phone": null,
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/RedBrickHouseKamTin/",
+        "instagram": null
       }
     },
     {
@@ -72,9 +73,10 @@
       "created_at": "2026-12-10",
       "contact": {
         "organizer": "大棠有機生態園",
-        "booking_url": "https://holimood.com/",
+        "booking_url": "https://ttlv.hk/",
         "phone": "2470 2201",
-        "whatsapp": "85298765432",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/TaiTongOrganicEcoPark/",
         "instagram": null
       }
     },
@@ -109,10 +111,11 @@
       "source_url": "https://www.themills.com.hk/",
       "created_at": "2026-12-12",
       "contact": {
-        "organizer": "南豐紗廠 The Mills × 小小麵包工房",
+        "organizer": "南豐紗廠 The Mills",
         "booking_url": "https://www.themills.com.hk/",
         "phone": "3979 2300",
-        "whatsapp": "85261238890",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/themillshk/",
         "instagram": "themills_hk"
       }
     },
@@ -152,6 +155,7 @@
         "booking_url": "https://www.heritagemuseum.gov.hk/",
         "phone": "2180 8188",
         "whatsapp": null,
+        "facebook": "https://www.facebook.com/hkheritagemuseum/",
         "instagram": null
       }
     },
@@ -186,10 +190,11 @@
       "source_url": "https://www.pmq.org.hk/",
       "created_at": "2026-12-11",
       "contact": {
-        "organizer": "PMQ 元創方｜ColorFlow 小畫室",
+        "organizer": "PMQ 元創方",
         "booking_url": "https://www.pmq.org.hk/",
         "phone": "2870 2335",
-        "whatsapp": "85293345566",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/PMQHK/",
         "instagram": "pmqhkdesign"
       }
     },
@@ -225,9 +230,10 @@
       "created_at": "2026-12-05",
       "contact": {
         "organizer": "康樂及文化事務署｜屯門公園",
-        "booking_url": "https://www.lcsd.gov.hk/",
+        "booking_url": "https://www.lcsd.gov.hk/tc/parks/tmp/index.html",
         "phone": "2451 1144",
         "whatsapp": null,
+        "facebook": null,
         "instagram": null
       }
     },
@@ -263,9 +269,10 @@
       "created_at": "2026-12-09",
       "contact": {
         "organizer": "白鷺湖互動中心 Lake Egret",
-        "booking_url": "https://space.hk01.com/",
+        "booking_url": "https://www.facebook.com/LakeEgretNaturePark/",
         "phone": "2657 6657",
-        "whatsapp": "85296657788",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/LakeEgretNaturePark/",
         "instagram": null
       }
     },
@@ -299,11 +306,12 @@
       "source_url": "https://www.klook.com/zh-HK/",
       "created_at": "2026-12-11",
       "contact": {
-        "organizer": "空中森林親子樂園（AIRSIDE 店）",
-        "booking_url": "https://www.klook.com/zh-HK/",
-        "phone": "2388 9901",
-        "whatsapp": "85268889901",
-        "instagram": "airside_kids_demo"
+        "organizer": "AIRSIDE 啟德親子活動空間",
+        "booking_url": "https://www.airside.com.hk/",
+        "phone": "2117 2368",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/AIRSIDEHK/",
+        "instagram": "airsidehk"
       }
     },
     {
@@ -342,6 +350,7 @@
         "booking_url": "https://www.westk.hk/",
         "phone": "2200 0217",
         "whatsapp": null,
+        "facebook": "https://www.facebook.com/westkowloon/",
         "instagram": "westk.hk"
       }
     },
@@ -375,11 +384,12 @@
       "source_url": "https://www.eventbrite.hk/",
       "created_at": "2026-12-07",
       "contact": {
-        "organizer": "小廚神親子工房（觀塘店）",
-        "booking_url": "https://www.eventbrite.hk/",
+        "organizer": "觀塘親子烘焙工作坊（經 Eventbrite HK）",
+        "booking_url": "https://www.eventbrite.hk/d/hong-kong/family/",
         "phone": null,
-        "whatsapp": "85294456677",
-        "instagram": "littlechef_kt_demo"
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
       }
     },
     {
@@ -414,10 +424,11 @@
       "source_url": "https://timable.com/",
       "created_at": "2026-12-06",
       "contact": {
-        "organizer": "西貢沙下海景農莊",
-        "booking_url": "https://timable.com/",
-        "phone": "2792 3344",
-        "whatsapp": "85297923344",
+        "organizer": "西貢親子農莊體驗",
+        "booking_url": "https://timable.com/hk/search?q=%E8%A6%AA%E5%AD%90",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
         "instagram": null
       }
     },
@@ -457,7 +468,8 @@
         "booking_url": "https://hk.science.museum/",
         "phone": "2732 3232",
         "whatsapp": null,
-        "instagram": null
+        "facebook": "https://www.facebook.com/hksciencemuseum/",
+        "instagram": "hksciencemuseum"
       }
     },
     {
@@ -491,11 +503,12 @@
       "source_url": "https://www.sundaykiss.com/",
       "created_at": "2026-12-12",
       "contact": {
-        "organizer": "合和商場 × Sensory Town HK",
-        "booking_url": "https://www.sundaykiss.com/",
+        "organizer": "合和商場 Hopewell Mall",
+        "booking_url": "https://www.hopewellmall.com/",
         "phone": "2528 4975",
-        "whatsapp": "85265554321",
-        "instagram": "sensorytown_hk_demo"
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/HopewellMallHK/",
+        "instagram": null
       }
     },
     {
@@ -531,6 +544,7 @@
         "booking_url": "https://example.com",
         "phone": null,
         "whatsapp": null,
+        "facebook": null,
         "instagram": null
       }
     }

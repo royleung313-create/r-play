@@ -1,0 +1,311 @@
+[
+  {
+    "id": "eg-hk-heritage-museum",
+    "title": "香港文化博物館：兒童探知館免費室內放電",
+    "categories": [
+      "exhibition",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "free",
+    "price_min": 0,
+    "price_text": "免費入場",
+    "district": "沙田區",
+    "address": "沙田文林路 1 號香港文化博物館地下",
+    "transport_tip": "港鐵車公廟站 A 出口步行 5 分鐘・館外設公眾停車場",
+    "lat": 22.3771,
+    "lng": 114.1856,
+    "opening_hours": "週一、三至五 10:00 - 18:00；週末 10:00 - 19:00（週二休館）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "2-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "全室內冷氣免費放電必去！兒童探知館設米埔濕地互動區、考古掘沙體驗及香江童玩展覽，落雨天最穩陣。",
+    "source_name": "康文署 LCSD",
+    "source_url": "https://www.heritagemuseum.gov.hk/tc/web/hm/exhibitions/data/exid210.html",
+    "contact": {
+      "organizer": "康文署｜香港文化博物館",
+      "booking_url": "https://www.heritagemuseum.gov.hk/",
+      "phone": "2180 8188",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/hkheritagemuseum/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-hk-science-museum",
+    "title": "香港科學館：三樓兒童天地及互動科學展",
+    "categories": [
+      "exhibition",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 20,
+    "price_text": "成人 HK$20（4歲以下免費・週三免費）",
+    "district": "油尖旺區",
+    "address": "尖沙咀東部科學館道 2 號",
+    "transport_tip": "港鐵紅磡站 D1 或尖東站 P2 出口步行 10 分鐘",
+    "lat": 22.3011,
+    "lng": 114.1776,
+    "opening_hours": "週一至三、五 10:00 - 19:00；週末 10:00 - 21:00（週四休館）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "樓高四層室內親子科學放電聖地！三樓兒童天地專為小朋友設計，小小工程師、滾球過山車百玩不厭。",
+    "source_name": "康文署 LCSD",
+    "source_url": "https://hk.science.museum/",
+    "contact": {
+      "organizer": "康文署｜香港科學館",
+      "booking_url": "https://hk.science.museum/",
+      "phone": "2732 3232",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/hksciencemuseum/",
+      "instagram": "hksciencemuseum"
+    }
+  },
+  {
+    "id": "eg-tuen-mun-park",
+    "title": "屯門公園共融遊樂場：爬蟲館 + 免費大型遊樂設施",
+    "categories": [
+      "park"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "free",
+    "price_min": 0,
+    "price_text": "免費入場",
+    "district": "屯門區",
+    "address": "屯門鄉事會路屯門公園",
+    "transport_tip": "港鐵屯門站 B 出口步行 3 分鐘・鄰近 V city 停車場",
+    "lat": 22.3924,
+    "lng": 113.9736,
+    "opening_hours": "遊樂場 07:00 - 23:00；爬蟲館 09:00 - 18:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "全港最具代表性免費共融兒童遊樂場，設有攀爬塔、玩沙池、彈床區、音樂敲擊區及免費室內爬蟲館。",
+    "source_name": "康文署 LCSD",
+    "source_url": "https://www.lcsd.gov.hk/tc/parks/tmp/index.html",
+    "contact": {
+      "organizer": "康文署｜屯門公園",
+      "booking_url": "https://www.lcsd.gov.hk/tc/parks/tmp/index.html",
+      "phone": "2451 1144",
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-tai-tong-ecopark",
+    "title": "大棠有機生態園：餵羊仔草泥馬 + 親子燒烤場",
+    "categories": [
+      "farm",
+      "bbq"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "paid",
+    "price_min": 90,
+    "price_text": "HK$90 起（入場+套票）",
+    "district": "元朗區",
+    "address": "元朗大棠山道 11 號",
+    "transport_tip": "港鐵朗屏站轉乘 K66 巴士・園內設收費停車場",
+    "lat": 22.4193,
+    "lng": 114.0185,
+    "opening_hours": "每日 09:00 - 18:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "元朗老牌大型親子有機農莊，可親近山羊及草泥馬、坐牛牛車、玩繩網陣，場內同時設有親子 BBQ 燒烤場。",
+    "source_name": "常駐農莊名單",
+    "source_url": "https://ttlv.hk/",
+    "contact": {
+      "organizer": "大棠有機生態園",
+      "booking_url": "https://ttlv.hk/",
+      "phone": "2470 2201",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/TaiTongOrganicEcoPark/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jordan-valley-park",
+    "title": "觀塘佐敦谷公園：大草地野餐 + 迷宮花園 + 遙控車場",
+    "categories": [
+      "park"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "free",
+    "price_min": 0,
+    "price_text": "免費入場",
+    "district": "觀塘區",
+    "address": "九龍觀塘新清水灣道 71 號",
+    "transport_tip": "港鐵彩虹站 B 出口乘小巴 54S・園內設公眾收費停車場",
+    "lat": 22.3304,
+    "lng": 114.2216,
+    "opening_hours": "每日 05:00 - 23:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "九龍東人氣免費草地公園，設有兩大片野餐草坪、兒童遊樂場、灌木迷宮花園及國際級模型車場。",
+    "source_name": "康文署 LCSD",
+    "source_url": "https://www.lcsd.gov.hk/tc/parks/jvp/index.html",
+    "contact": {
+      "organizer": "康文署｜佐敦谷公園",
+      "booking_url": "https://www.lcsd.gov.hk/tc/parks/jvp/index.html",
+      "phone": "2342 2241",
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-westk-art-park",
+    "title": "西九文化區藝術公園：海濱大草地野餐及單車放電",
+    "categories": [
+      "park",
+      "exhibition"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "free",
+    "price_min": 0,
+    "price_text": "免費入場",
+    "district": "油尖旺區",
+    "address": "西九龍博物館道西九藝術公園",
+    "transport_tip": "港鐵九龍站 E4/E5 出口步行 10 分鐘・設藝術公園停車場",
+    "lat": 22.301,
+    "lng": 114.1567,
+    "opening_hours": "每日 06:00 - 23:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "維港無敵海景大草地，週末適合野餐、踩單車、玩滑板車，旁邊仲有 M+ 博物館同海濱親子餐廳。",
+    "source_name": "西九文化區",
+    "source_url": "https://www.westk.hk/",
+    "contact": {
+      "organizer": "西九文化區管理局",
+      "booking_url": "https://www.westk.hk/",
+      "phone": "2200 0217",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/westkowloon/",
+      "instagram": "westk.hk"
+    }
+  },
+  {
+    "id": "eg-kadoorie-farm",
+    "title": "大埔嘉道理農場暨植物園：親親野生動物與自然探索",
+    "categories": [
+      "farm",
+      "park"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "paid",
+    "price_min": 25,
+    "price_text": "小童 HK$25 / 成人 HK$50（4歲以下免費）",
+    "district": "大埔區",
+    "address": "新界大埔林錦公路",
+    "transport_tip": "港鐵大埔墟站或太和站乘 64K 巴士直達門外",
+    "lat": 22.4329,
+    "lng": 114.1173,
+    "opening_hours": "每日 09:30 - 17:00（16:00 停止入場）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "高性價比親子自然教育農莊，可以近距離睇豬仔、猛禽、爬行動物同紅鶴，仲可搭園內觀光巴士上山睇風景。",
+    "source_name": "常駐農莊名單",
+    "source_url": "https://www.kfbg.org/tc/",
+    "contact": {
+      "organizer": "嘉道理農場暨植物園",
+      "booking_url": "https://www.kfbg.org/tc/",
+      "phone": "2483 7200",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/kadooriefarmandbotanicgarden/",
+      "instagram": "kadooriefarm"
+    }
+  },
+  {
+    "id": "eg-tai-mei-tuk-bbq",
+    "title": "大埔大尾篤汀角海景親子 BBQ + 踏單車放電",
+    "categories": [
+      "bbq",
+      "park"
+    ],
+    "indoor_outdoor": "outdoor",
+    "price_type": "paid",
+    "price_min": 140,
+    "price_text": "小童 HK$140 起 / 成人 HK$200 起",
+    "district": "大埔區",
+    "address": "大埔汀角路大尾篤龍尾村一帶",
+    "transport_tip": "港鐵大埔墟站乘 75K 巴士或 20C 小巴・周邊設多個泊車場",
+    "lat": 22.4718,
+    "lng": 114.2361,
+    "opening_hours": "每日 11:00 - 22:00（視乎各燒烤場場次）",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "3歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "大尾篤一帶集齊多間人氣港式任食親子燒烤場，附近有龍尾灘玩沙、家樂徑同踩單車去船灣淡水湖主壩。",
+    "source_name": "常駐BBQ名單",
+    "source_url": "https://www.lcsd.gov.hk/tc/beach/index/beach-location-nt/beach-address-tp.html",
+    "contact": {
+      "organizer": "大尾篤親子燒烤及龍尾灘區",
+      "booking_url": "https://www.lcsd.gov.hk/tc/beach/index/beach-location-nt/beach-address-tp.html",
+      "phone": null,
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  }
+]
