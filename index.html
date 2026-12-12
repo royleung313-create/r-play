@@ -25,6 +25,22 @@
 
     <!-- SOLID TOP HEADER (Safe-Area Aware, No Blur Artifacts on iOS PWA) -->
     <header class="app-header">
+      <!-- Festive Carnival Bunting (Only visible in 🎡 樂園 theme) -->
+      <div class="park-bunting" aria-hidden="true">
+        <svg viewBox="0 0 420 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,2 Q105,14 210,4 T420,4" fill="none" stroke="#FCA5A5" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <polygon points="18,4 38,6 27,19" fill="#FB7185"/>
+          <polygon points="58,7 78,8 67,20" fill="#FBBF24"/>
+          <polygon points="98,8 118,8 108,21" fill="#38BDF8"/>
+          <polygon points="138,7 158,6 149,19" fill="#4ADE80"/>
+          <polygon points="178,5 198,4 189,18" fill="#C084FC"/>
+          <polygon points="222,4 242,5 231,18" fill="#FB923C"/>
+          <polygon points="262,6 282,7 271,20" fill="#F472B6"/>
+          <polygon points="302,7 322,7 312,20" fill="#FACC15"/>
+          <polygon points="342,6 362,5 353,19" fill="#34D399"/>
+          <polygon points="382,4 402,3 393,17" fill="#60A5FA"/>
+        </svg>
+      </div>
       <div class="header-top">
         <!-- Tap 3 times within 1.5s to open Hidden System Monitor -->
         <button type="button" id="brandLogoBtn" class="brand-btn" aria-label="R! Play 標誌">
@@ -60,13 +76,18 @@
         </button>
 
         <div class="header-actions">
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn" title="切換「簡約」或「樂園」主題">
+            <span id="themeToggleIcon">✨</span>
+            <span id="themeToggleText">簡約</span>
+          </button>
+          <button type="button" id="sfxToggleBtn" class="sfx-toggle-btn" title="開啟或靜音輕巧互動音效" aria-label="音效開關">🔇</button>
           <button type="button" id="diceBtn" class="icon-pill-btn" title="今日去邊好？隨機推薦">
             <span>🎲</span>
-            <span class="hide-xs">隨機</span>
+            <span class="hide-sm">隨機</span>
           </button>
-          <button type="button" id="gpsHeaderBtn" class="gps-chip-btn" title="定位我附近">
+          <button type="button" id="gpsHeaderBtn" class="gps-chip-btn" title="開關附近定位">
             <span class="gps-dot" id="gpsDot"></span>
-            <span id="gpsHeaderText">定位附近</span>
+            <span id="gpsHeaderText">定位</span>
           </button>
         </div>
       </div>
@@ -79,7 +100,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="搜尋活動、元朗、陶藝、BBQ、免費..."
+            placeholder="搜尋 Playhouse、親子餐廳、冒險樂園、農莊、免費..."
             autocomplete="off"
             enterkeyhint="search"
           />
@@ -128,6 +149,7 @@
 
       <!-- VIEW 1: LIST VIEW -->
       <section id="view-list" class="view-pane active">
+        <div id="jumpinModeBannerList" class="jumpin-mode-banner hidden"></div>
         <div class="result-meta-bar">
           <span id="resultCountText">載入中...</span>
           <button type="button" id="resetFiltersBtn" class="text-link-btn hidden">重設全部篩選</button>
@@ -139,6 +161,7 @@
 
       <!-- VIEW 2: MAP VIEW (HK Lands Department Official Free Chinese Map) -->
       <section id="view-map" class="view-pane map-pane">
+        <div id="jumpinModeBannerMap" class="jumpin-mode-banner jumpin-mode-banner-floating hidden"></div>
         <div id="leafletMap" class="leaflet-container-box"></div>
 
         <button type="button" id="mapLocateBtn" class="map-locate-fab" aria-label="定位我目前位置" title="定位我目前位置">

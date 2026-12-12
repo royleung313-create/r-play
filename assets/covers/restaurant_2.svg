@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_restaurant_2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+    <clipPath id="clip_restaurant_2">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_restaurant_2)">
+    <rect width="400" height="260" fill="url(#bg_restaurant_2)"/>
+    
+  <circle cx="70" cy="52" r="54" fill="#FDE047" fill-opacity="0.42"/>
+  <rect x="44" y="184" width="312" height="22" rx="11" fill="#D97706" fill-opacity="0.22"/>
+  <!-- Cozy Kids Cafe Awning + Cup & Pancakes -->
+  <path d="M90 54 L310 54 L322 92 L78 92 Z" fill="#FB7185"/>
+  <rect x="116" y="54" width="36" height="38" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="182" y="54" width="36" height="38" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="248" y="54" width="36" height="38" fill="#FFFFFF" fill-opacity="0.85"/>
+  <!-- Pancake stack -->
+  <ellipse cx="174" cy="172" rx="48" ry="14" fill="#F59E0B"/>
+  <ellipse cx="174" cy="156" rx="46" ry="13" fill="#FBBF24"/>
+  <ellipse cx="174" cy="140" rx="44" ry="12" fill="#FCD34D"/>
+  <rect x="164" y="128" width="20" height="10" rx="3" fill="#FEF9C3"/>
+  <circle cx="256" cy="156" r="26" fill="#38BDF8"/>
+  <rect x="234" y="146" width="44" height="38" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="4"/>
+  <path d="M278 154 C294 154 294 174 278 174" fill="none" stroke="#0284C7" stroke-width="4"/>
+
+    <rect x="290" y="222" width="98" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.9"/>
+    <circle cx="305" cy="235" r="4" fill="#BE123C"/>
+    <text x="346" y="240" text-anchor="middle" fill="#BE123C" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">Kids Cafe</text>
+  </g>
+</svg>

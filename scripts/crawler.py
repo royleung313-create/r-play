@@ -47,7 +47,7 @@ NOW_HKT = datetime.now(HKT)
 TODAY_STR = NOW_HKT.strftime("%Y-%m-%d")
 
 VALID_CATEGORIES = {
-    "diy", "cooking", "art", "playroom", "farm", "bbq", "fishing", "deals", "park", "exhibition"
+    "diy", "cooking", "art", "playroom", "restaurant", "farm", "bbq", "fishing", "deals", "park", "exhibition"
 }
 
 HK_DISTRICTS = [
@@ -115,7 +115,7 @@ ACTIVITY_TITLE_WHITELIST = [
     "公園", "博物館", "展覽", "市集", "體驗日", "體驗館", "放電", "畫畫", "繪畫", "陶藝",
     "烘焙", "烹飪", "買一送一", "免費玩", "免費入場", "門票", "樂園", "嘉年華", "打卡",
     "主題展", "商場", "兒童", "小朋友", "小童", "繪本", "恐龍", "海洋公園", "迪士尼",
-    "滑梯", "露營", "野餐", "優惠", "換領", "工作坊", "劇場", "音樂會", "魔術"
+    "滑梯", "露營", "野餐", "優惠", "換領", "工作坊", "劇場", "音樂會", "魔術", "親子餐廳", "Kids Cafe", "Playhouse", "playhouse", "冒險樂園", "兒童餐"
 ]
 
 BAD_IMAGE_PATTERNS = [
@@ -619,7 +619,7 @@ BATCH_SYSTEM_PROMPT = f"""你是香港親子活動資訊編輯（R! Play 專用�
   "is_valid": true 或 false,
   "venue_name": "純場地或商場名（如：南豐紗廠）",
   "title": "吸引嘅香港繁體中文標題（最多 36 字）",
-  "categories": ["由 diy, cooking, art, playroom, farm, bbq, fishing, deals, park, exhibition 揀 1-2 個"],
+  "categories": ["由 diy, cooking, art, playroom, restaurant, farm, bbq, fishing, deals, park, exhibition 揀 1-2 個（親子餐廳選 restaurant，Playhouse/冒險樂園選 playroom）"],
   "indoor_outdoor": "indoor / outdoor / both",
   "price_type": "free / paid",
   "price_min": 數字（免費填 0）,
@@ -1144,7 +1144,7 @@ def main() -> None:
         evergreen_list = json.loads(EVERGREEN_FILE.read_text(encoding="utf-8"))
         for venue in evergreen_list:
             v = dict(venue)
-            v["contact"] = validate_and_clean_contact(v.get("contact") or {})
+            v["contact"] = v.get("contact") or {} if v.get("is_jumpin_gym") else validate_and_clean_contact(v.get("contact") or {})
             v["created_at"] = v.get("created_at") or TODAY_STR
 
             img = v.get("image_url")
@@ -1155,7 +1155,7 @@ def main() -> None:
                 else:
                     if v.get("wiki_search"):
                         img = fetch_wikimedia_photo(v["wiki_search"], photo_cache)
-                    if not is_valid_photo_url(img) and v.get("source_url") and "facebook.com" not in str(v.get("source_url")):
+                    if not is_valid_photo_url(img) and not v.get("is_jumpin_gym") and v.get("source_url") and "facebook.com" not in str(v.get("source_url")):
                         pinfo = inspect_activity_page(v["source_url"])
                         if is_valid_photo_url(pinfo.get("image_url")):
                             img = pinfo["image_url"]
@@ -1170,7 +1170,7 @@ def main() -> None:
     # 2) Crawl live diversified HK sources
     source_reports: List[Dict[str, Any]] = [
         {
-            "name": "香港精選常駐場地（全港18區・農莊/魚排/BBQ/公園/商場/博物館）",
+            "name": "香港精選常駐場地（全港18區・Playhouse/親子餐廳/38間冒險樂園/農莊/魚排/BBQ/公園）",
             "type": "常駐多元基本盤 + 實景相片",
             "status": "ok",
             "fetched": evergreen_ok,
@@ -1186,6 +1186,8 @@ def main() -> None:
         lambda: fetch_google_news_hk("香港 親子 好去處 OR 室內遊樂場 OR 親子農莊", "香港親子好去處情報", limit=7),
         lambda: fetch_google_news_hk("香港 親子 優惠 OR 買一送一 OR 商場活動", "香港商場親子優惠", limit=6),
         lambda: fetch_google_news_hk("香港 親子 魚排 OR 釣魚 OR 親子BBQ", "香港魚排與BBQ情報", limit=5),
+        lambda: fetch_google_news_hk("香港 親子餐廳 OR \"Kids Cafe\" 推介 OR 新開", "香港親子餐廳情報", limit=6),
+        lambda: fetch_google_news_hk("香港 Playhouse OR 室內遊樂場 新開 OR 買一送一", "香港 Playhouse 情報", limit=6),
     ]
 
     for job in fetch_jobs:

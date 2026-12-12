@@ -3316,5 +3316,2775 @@
       "facebook": "https://www.facebook.com/cityplazahk/",
       "instagram": "cityplazahk"
     }
+  },
+  {
+    "id": "eg-rest-origami-kaitak",
+    "venue_name": "紙飛機親子餐廳 Origami Kids Cafe",
+    "title": "啟德郵輪碼頭紙飛機親子餐廳：無敵海景 + 戶外草地踩車 + 室內木系遊樂場",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "both",
+    "price_type": "paid",
+    "price_min": 138,
+    "price_text": "小童入場連餐飲低消約 HK$138 起",
+    "district": "九龍城區",
+    "address": "九龍灣承豐道 33 號啟德郵輪碼頭 B 區北面平台 N305 號舖",
+    "transport_tip": "港鐵九龍灣站轉乘 86 號專線小巴直達郵輪碼頭・設大型停車場",
+    "lat": 22.3071,
+    "lng": 114.2128,
+    "opening_hours": "每日 10:30 - 20:30（建議提前網上預約時段）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "0-8歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Kai Tak Cruise Terminal Hong Kong",
+    "summary": "全港最人氣海景木系親子餐廳！室內設夢幻木製廚房、沙池同滑梯，出面就係萬呎郵輪碼頭空中花園草地，供應少油少味精中式及兒童餐。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.origamikidscafe.com/",
+    "contact": {
+      "organizer": "Origami Kids Cafe 紙飛機親子餐廳",
+      "booking_url": "https://www.origamikidscafe.com/",
+      "phone": "6063 7470",
+      "whatsapp": "85260637470",
+      "facebook": "https://www.facebook.com/origamikidscafe/",
+      "instagram": "origamikidscafe"
+    }
+  },
+  {
+    "id": "eg-rest-mrtree-lck",
+    "venue_name": "大樹先生的家 Mr. Tree 荔枝角",
+    "title": "荔枝角 D2 Place 大樹先生的家：人氣巨型波波池 + 樹屋滑梯親子餐廳",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 120,
+    "price_text": "大人低消 HK$120 / 小童清潔費 HK$59 起",
+    "district": "深水埗區",
+    "address": "荔枝角長順街 15 號 D2 Place 二期 1 樓",
+    "transport_tip": "港鐵荔枝角站 D2 出口步行 2 分鐘",
+    "lat": 22.3366,
+    "lng": 114.1476,
+    "opening_hours": "每日 12:00 - 21:00（分三段場次，建議預約）",
+    "age_groups": [
+      "0-2",
+      "3-6"
+    ],
+    "age_text": "0-6歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "D2 Place Lai Chi Kok Hong Kong",
+    "summary": "台灣過江龍經典親子餐廳！設有定時消毒大波波池、0-24 個月專屬幼兒爬行區、扮家家酒廚房及水池，大人可以安心歎西餐睇實小朋友玩。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.facebook.com/Mr.Tree38HK/",
+    "contact": {
+      "organizer": "大樹先生的家 Mr. Tree",
+      "booking_url": "https://www.facebook.com/Mr.Tree38HK/",
+      "phone": "3184 0033",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/Mr.Tree38HK/",
+      "instagram": "mrtree38hk"
+    }
+  },
+  {
+    "id": "eg-rest-jello-mellow",
+    "venue_name": "Jello & Mellow 鰂魚涌",
+    "title": "鰂魚涌 Jello & Mellow：5,700呎北歐風親子餐廳 + 互動廚房滑梯波波池",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 150,
+    "price_text": "人均低消約 HK$150 起（按場次收費）",
+    "district": "東區",
+    "address": "鰂魚涌英皇道 1001 號 1001 King's Road 9 樓",
+    "transport_tip": "港鐵太古站 B 出口或鰂魚涌站 A 出口步行約 5 分鐘",
+    "lat": 22.2856,
+    "lng": 114.2131,
+    "opening_hours": "每日 10:00 - 20:30（建議提前預約）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "0-8歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Quarry Bay Hong Kong",
+    "summary": "港島東超靚打卡北歐系親子餐廳！空間極闊落，設有粉彩色波波池、感官互動牆、主題滑梯及專屬兒童烘焙角，食物質素高兼啱辦生日會。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.jelloandmellow.com/",
+    "contact": {
+      "organizer": "Jello & Mellow",
+      "booking_url": "https://www.jelloandmellow.com/",
+      "phone": "5111 4895",
+      "whatsapp": "85251114895",
+      "facebook": "https://www.facebook.com/jelloandmellowhk/",
+      "instagram": "jelloandmellowhk"
+    }
+  },
+  {
+    "id": "eg-rest-meokbang-kwuntong",
+    "venue_name": "炑八韓烤親子餐廳 觀塘",
+    "title": "觀塘炑八韓烤親子餐廳：邊食韓國燒肉邊玩波波池、小廚房及玩具車",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 160,
+    "price_text": "成人低消約 HK$160 起（設兒童套餐）",
+    "district": "觀塘區",
+    "address": "九龍觀塘鴻圖道 90 號 2 樓",
+    "transport_tip": "港鐵觀塘站 B2 出口步行約 6 分鐘",
+    "lat": 22.3095,
+    "lng": 114.2252,
+    "opening_hours": "每日 11:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Kwun Tong Hong Kong",
+    "summary": "爸媽想歎韓燒又怕細路坐唔定首選！餐廳內設大型兒童遊樂區，有波波池、滑梯、迷你廚房、化妝枱同韓服打卡，大人終於可以慢慢燒肉。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.facebook.com/meokbangkidzone/",
+    "contact": {
+      "organizer": "炑八韓烤親子餐廳",
+      "booking_url": "https://www.facebook.com/meokbangkidzone/",
+      "phone": "2326 2220",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/meokbangkidzone/",
+      "instagram": "meokbangkidzone"
+    }
+  },
+  {
+    "id": "eg-rest-meokbang-dpark",
+    "venue_name": "炑八韓烤親子餐廳 愉景新城",
+    "title": "荃灣 D·PARK 愉景新城炑八韓烤親子餐廳：商場直達韓燒 + 兒童放電角",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 160,
+    "price_text": "人均約 HK$160 起（設可愛兒童餐）",
+    "district": "荃灣區",
+    "address": "荃灣青山公路荃灣段 398 號愉景新城 1 樓 1009A 號舖",
+    "transport_tip": "港鐵荃灣站 A3 出口步行 5 分鐘・商場設停車場",
+    "lat": 22.3765,
+    "lng": 114.1119,
+    "opening_hours": "每日 11:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "D Park Discovery Park Tsuen Wan",
+    "summary": "位於愉景新城親子商場內，食完韓燒即場有兒童波波池同玩具區俾細路放電，仲有超可愛卡通造型兒童飯團套餐，一站式解決食同玩。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.facebook.com/meokbangkidzone/",
+    "contact": {
+      "organizer": "炑八韓烤親子餐廳",
+      "booking_url": "https://www.facebook.com/meokbangkidzone/",
+      "phone": "2362 9380",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/meokbangkidzone/",
+      "instagram": "meokbangkidzone"
+    }
+  },
+  {
+    "id": "eg-rest-one-small-step",
+    "venue_name": "One Small Step 灣仔合和商場",
+    "title": "灣仔合和商場 One Small Step：全港首間專為 0-4 歲嬰幼兒設計北歐親子餐廳",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 150,
+    "price_text": "按時段及餐飲套票約 HK$150 起",
+    "district": "灣仔區",
+    "address": "灣仔皇后大道東 183 號合和商場 6 樓 612 號舖",
+    "transport_tip": "港鐵灣仔站 D 出口步行約 5 分鐘",
+    "lat": 22.2747,
+    "lng": 114.1717,
+    "opening_hours": "每日 10:00 - 20:00（建議預約）",
+    "age_groups": [
+      "0-2",
+      "3-6"
+    ],
+    "age_text": "0-4歲嬰幼兒首選",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Hopewell Centre Wan Chai Hong Kong",
+    "summary": "專為學行同幼兒設計嘅夢幻北歐親子 Cafe！全場軟墊安全防護、無大細路橫衝直撞，提供健康 BB 輔食餐單，新手爸媽湊 B 聚會最安心。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.instagram.com/onesmallstep.hk/",
+    "contact": {
+      "organizer": "One Small Step",
+      "booking_url": null,
+      "phone": "6931 1731",
+      "whatsapp": "85269311731",
+      "facebook": null,
+      "instagram": "onesmallstep.hk"
+    }
+  },
+  {
+    "id": "eg-rest-qtime-cafe",
+    "venue_name": "Q Time Café 鰂魚涌",
+    "title": "鰂魚涌 Q Time Café 親子餐廳：滑梯波波池 + 繪本館 + 兒童 DIY Pizza",
+    "categories": [
+      "restaurant",
+      "cooking"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 140,
+    "price_text": "每人一份套餐為低消（約 HK$140 起）",
+    "district": "東區",
+    "address": "鰂魚涌英皇道 1001 號 12 樓 01 室",
+    "transport_tip": "港鐵太古站 B 出口或鰂魚涌站 A 出口步行約 5 分鐘",
+    "lat": 22.2856,
+    "lng": 114.2132,
+    "opening_hours": "每日 10:30 - 20:30（建議提前訂座）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "0-8歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Quarry Bay Hong Kong",
+    "summary": "港島東高性價比親子餐廳！內設兒童遊樂區、小型圖書館，除咗大人西餐同嬰兒 BB 餐，仲可以點「Kids DIY Pizza」俾小朋友自己落手整薄餅。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "Q Time Café 親子餐廳",
+      "booking_url": null,
+      "phone": "2383 3322",
+      "whatsapp": "85290926580",
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-cafe-med-megabox",
+    "venue_name": "熊小館 Cafe MED MegaBox",
+    "title": "九龍灣 MegaBox 熊小館 Cafe MED：超可愛熊仔兒童餐 + 免費兒童繪本角",
+    "categories": [
+      "restaurant"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 98,
+    "price_text": "兒童套餐約 HK$88 起 / 成人主菜約 HK$138 起",
+    "district": "觀塘區",
+    "address": "九龍灣宏照道 38 號企業廣場五期 MegaBox 11 樓",
+    "transport_tip": "港鐵九龍灣站乘免費穿梭巴士直達 MegaBox・設大型停車場",
+    "lat": 22.3198,
+    "lng": 114.2088,
+    "opening_hours": "每日 11:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "MegaBox Kowloon Bay Hong Kong",
+    "summary": "九龍灣極受家長歡迎嘅熊仔主題西餐廳！座位寬敞極啱推 BB 車，免費借閱兒童繪本，必叫熊仔造型漢堡同甜品，食完仲可以行 MegaBox 玩具反斗城。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "熊小館 Cafe MED",
+      "booking_url": null,
+      "phone": "3421 2213",
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-senye-chaiwan",
+    "venue_name": "森野荟 柴灣",
+    "title": "柴灣森野荟：8,000呎日式古風山景親子餐廳 + 室內攀岩 + 手工區波波池",
+    "categories": [
+      "restaurant",
+      "playroom",
+      "diy"
+    ],
+    "indoor_outdoor": "both",
+    "price_type": "paid",
+    "price_min": 150,
+    "price_text": "入場連餐飲約 HK$150 起（建議網上預約）",
+    "district": "東區",
+    "address": "柴灣利眾街富城工業大廈 B 座 1 樓 B1",
+    "transport_tip": "港鐵柴灣站 C 出口步行約 5 分鐘",
+    "lat": 22.2654,
+    "lng": 114.2367,
+    "opening_hours": "每日 10:30 - 20:30（建議提前預約）",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "1-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Chai Wan Park Hong Kong",
+    "summary": "佔地 8,000 呎兼背靠柴灣公園山景庭院！日式木系裝潢配有兒童圖書館、手工創作區、室內攀岩牆同波波池，打卡同放電兩不誤。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "森野荟",
+      "booking_url": null,
+      "phone": "5956 8969",
+      "whatsapp": "85259568969",
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-mro-csw",
+    "venue_name": "Mr.O Restaurant 長沙灣廣場",
+    "title": "長沙灣廣場 Mr.O 親子西餐廳：專設兒童餐 + 親子 DIY Pizza 蛋糕體驗",
+    "categories": [
+      "restaurant",
+      "cooking"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 110,
+    "price_text": "人均約 HK$110 起（DIY 套票另計）",
+    "district": "深水埗區",
+    "address": "長沙灣長沙灣道 833 號長沙灣廣場 3 樓 301 號舖",
+    "transport_tip": "港鐵荔枝角站 A 出口直達長沙灣廣場",
+    "lat": 22.3372,
+    "lng": 114.1486,
+    "opening_hours": "每日 11:30 - 21:30",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "3歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Cheung Sha Wan Plaza Hong Kong",
+    "summary": "地鐵站上蓋極就腳親子西餐廳！小朋友除咗食豐富兒童餐，仲可以喺座位落手整 DIY 薄餅、蛋糕或節日薑餅屋，有得食又有得玩。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "Mr.O Restaurant",
+      "booking_url": null,
+      "phone": "9861 8812",
+      "whatsapp": "85298618812",
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-shentang-tm",
+    "venue_name": "神燈會館 屯門市廣場",
+    "title": "屯門市廣場神燈會館：特大兒童 Play Corner（滑梯波波池 + 模擬超市）",
+    "categories": [
+      "restaurant",
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 120,
+    "price_text": "餐廳正常消費（設兒童遊樂區）",
+    "district": "屯門區",
+    "address": "屯門屯順街 1 號屯門市廣場 1 期 3 樓 3230 號舖",
+    "transport_tip": "港鐵屯門站 B 出口步行 5 分鐘・商場設大型停車場",
+    "lat": 22.3929,
+    "lng": 113.9765,
+    "opening_hours": "每日 11:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Tuen Mun Town Plaza Hong Kong",
+    "summary": "屯門區家長必收寶藏餐廳！場內特別劃出寬敞兒童 Play Corner，有齊模擬超市廚房、滑梯同波波池，一家大細食中菜點心完全唔使趕頭趕命。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "神燈會館 屯門市廣場店",
+      "booking_url": null,
+      "phone": null,
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-salted-pig",
+    "venue_name": "The Salted Pig MegaBox",
+    "title": "九龍灣 MegaBox The Salted Pig 豬門店：週末親子友善西餐 + 兒童餐優惠",
+    "categories": [
+      "restaurant",
+      "deals"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 140,
+    "price_text": "兒童餐 HK$78（週末滿額常享免費兒童餐優惠）",
+    "district": "觀塘區",
+    "address": "九龍灣宏照道 38 號企業廣場五期 MegaBox 11 樓 12 號舖",
+    "transport_tip": "港鐵九龍灣站免費穿梭巴士直達・設大型停車場",
+    "lat": 22.3199,
+    "lng": 114.2089,
+    "opening_hours": "每日 11:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "MegaBox Kowloon Bay Hong Kong",
+    "summary": "超受家庭客歡迎嘅高質西餐廳！卡座闊落舒服，兒童餐包主菜、薯條、蔬菜、果汁同雪糕，逢週末堂食滿額仲經常免費送兒童餐一份。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.thesaltedpig.com.hk/",
+    "contact": {
+      "organizer": "The Salted Pig",
+      "booking_url": "https://www.thesaltedpig.com.hk/",
+      "phone": "2770 2702",
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-subtle-island",
+    "venue_name": "Subtle Island 旺角",
+    "title": "旺角 Subtle Island 沙灘主題親子餐廳：全室內人造幼白沙灘玩沙食飯",
+    "categories": [
+      "restaurant"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 130,
+    "price_text": "人均約 HK$130 起",
+    "district": "油尖旺區",
+    "address": "旺角西洋菜南街 51 號友誠商業中心 4 樓",
+    "transport_tip": "港鐵旺角站 E2 出口步行 2 分鐘",
+    "lat": 22.3175,
+    "lng": 114.1704,
+    "opening_hours": "每日 12:00 - 22:00",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "3歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Mong Kok Sai Yeung Choi Street South",
+    "summary": "旺角鬧市中嘅室內沙灘泳池主題 Cafe！唔使怕曬唔使怕落雨，小朋友喺冷氣環境赤腳踩人造白沙堆城堡，打卡感爆燈。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "Subtle Island",
+      "booking_url": null,
+      "phone": "5348 1417",
+      "whatsapp": "85253481417",
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-rest-feast-east",
+    "venue_name": "FEAST 香港東隅酒店",
+    "title": "太古香港東隅酒店 FEAST：高質親子半自助餐 + 寬敞家庭聚餐空間",
+    "categories": [
+      "restaurant"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 250,
+    "price_text": "半自助餐約 HK$250 起（設小童價）",
+    "district": "東區",
+    "address": "鰂魚涌太古城道 29 號香港東隅 1 樓",
+    "transport_tip": "港鐵太古站 D1 出口步行 2 分鐘即達",
+    "lat": 22.2856,
+    "lng": 114.2165,
+    "opening_hours": "每日 12:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Taikoo Shing Hong Kong",
+    "summary": "港島東口碑極高嘅家庭友善酒店半自助餐！環境開揚樓底高，既有小朋友至愛甜品雪糕吧，大人又可以歎高質主菜，慶祝生日節日一流。",
+    "source_name": "香港親子餐廳名單",
+    "source_url": "https://www.easthotels.com/tc/hongkong/restaurants-and-bars/feast/",
+    "contact": {
+      "organizer": "香港東隅 FEAST",
+      "booking_url": "https://www.easthotels.com/tc/hongkong/restaurants-and-bars/feast/",
+      "phone": "3968 3777",
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-big-things",
+    "venue_name": "The Big Things Playground 南豐紗廠",
+    "title": "荃灣南豐紗廠 The Big Things：18大芬蘭自然木系主題室內 Playhouse",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 160,
+    "price_text": "HK$160 起（一大一小）",
+    "district": "荃灣區",
+    "address": "荃灣白田壩街 45 號南豐紗廠 2 樓 205-207 號舖",
+    "transport_tip": "港鐵荃灣站 A3 出口步行 10 分鐘，或荃灣西站轉免費穿梭巴士",
+    "lat": 22.3752,
+    "lng": 114.1095,
+    "opening_hours": "每日 10:00 - 18:30",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "1-8歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "The Mills Tsuen Wan Hong Kong",
+    "summary": "由芬蘭頂尖團隊設計嘅大自然主題室內 Playhouse！18 個遊戲區全用天然松木建造，包括巨型火山滑梯、賽車場同互動投影遊戲，乾淨有品味。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": "https://www.thebigthings.com/",
+    "contact": {
+      "organizer": "The Big Things Playground",
+      "booking_url": "https://www.thebigthings.com/",
+      "phone": "6292 1808",
+      "whatsapp": "85262921808",
+      "facebook": "https://www.facebook.com/thebigthingshk/",
+      "instagram": "thebigthingshk"
+    }
+  },
+  {
+    "id": "eg-ph-sooper-yoo",
+    "venue_name": "Sooper Yoo 西寶城",
+    "title": "堅尼地城西寶城 Sooper Yoo：10,000呎高科技感官互動大型 Playhouse",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 250,
+    "price_text": "HK$250 起（一大一小 2 小時）",
+    "district": "中西區",
+    "address": "香港堅尼地城卑路乍街 8 號西寶城 1 樓",
+    "transport_tip": "港鐵香港大學站 C2 出口直達西寶城",
+    "lat": 22.2862,
+    "lng": 114.1352,
+    "opening_hours": "每日 10:00 - 19:30（最後入場 17:30）",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "4-12歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "The Westwood Kennedy Town Hong Kong",
+    "summary": "港島西旗艦級萬呎 Playhouse！主打體能攀爬迷宮、一級方程式單車賽、互動投影跑道同益智光影牆，適合精力爆棚大小朋友徹底放電。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": "https://www.sooperyoo.com/",
+    "contact": {
+      "organizer": "Sooper Yoo",
+      "booking_url": "https://www.sooperyoo.com/",
+      "phone": null,
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/sooperyoohk/",
+      "instagram": "sooperyoo"
+    }
+  },
+  {
+    "id": "eg-ph-100fun-lamtin",
+    "venue_name": "100FUN 樂滿紛 啟田商場",
+    "title": "藍田啟田商場 100FUN 樂滿紛：萬呎港式主題室內 Playhouse 任玩波波池",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 140,
+    "price_text": "HK$140 起（一大一小）",
+    "district": "觀塘區",
+    "address": "藍田啟田道 50 號啟田商場 3 樓 328-329 號舖",
+    "transport_tip": "港鐵藍田站 A 出口步行約 5 分鐘",
+    "lat": 22.3084,
+    "lng": 114.2345,
+    "opening_hours": "每日 11:00 - 20:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "1-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Kai Tin Shopping Centre Lam Tin",
+    "summary": "九龍東超人氣萬呎室內 Playhouse！場內設巨型波波池滑梯、模擬職業小鎮、積木沙池同 AR 互動屏幕，價錢親民兼唔使過海。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "100FUN 樂滿紛",
+      "booking_url": null,
+      "phone": null,
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/100FUNHK/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-ryze-hk",
+    "venue_name": "Ryze Hong Kong 彈床樂園",
+    "title": "鰂魚涌 Ryze Hong Kong：18,000呎全港最大室內極限彈床海綿池樂園",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 130,
+    "price_text": "小童 HK$130 起 / 成人 HK$180 起（1小時）",
+    "district": "東區",
+    "address": "鰂魚涌渣華道 321 號柯達大廈 1 期 3 樓",
+    "transport_tip": "港鐵鰂魚涌站 C 出口步行 3 分鐘",
+    "lat": 22.2908,
+    "lng": 114.2102,
+    "opening_hours": "每日 10:00 - 20:00",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "3歲或以上（設幼兒專區）",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Quarry Bay Java Road Hong Kong",
+    "summary": "全港最爽嘅室內大彈床 Playhouse！超過 40 張連體彈床、忍者障礙賽、海綿池、空中飛索同攀石牆，保證小朋友跳 1 個鐘即刻斷電。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": "https://www.ryzehongkong.com/",
+    "contact": {
+      "organizer": "Ryze Hong Kong",
+      "booking_url": "https://www.ryzehongkong.com/",
+      "phone": "2337 8191",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/ryzehongkong/",
+      "instagram": "ryzehongkong"
+    }
+  },
+  {
+    "id": "eg-ph-powerplay-d2",
+    "venue_name": "PowerPlay Arena D2 Place",
+    "title": "荔枝角 D2 Place PowerPlay Arena：室內飄移車 + 巨型夾公仔 + 嘉年華遊樂場",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 80,
+    "price_text": "飄移車及遊戲套票 HK$80 起",
+    "district": "深水埗區",
+    "address": "荔枝角長順街 15 號 D2 Place 二期 2 樓及 3 樓",
+    "transport_tip": "港鐵荔枝角站 D2 出口步行 2 分鐘",
+    "lat": 22.3366,
+    "lng": 114.1476,
+    "opening_hours": "每日 11:30 - 21:30",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "4歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "D2 Place Lai Chi Kok Hong Kong",
+    "summary": "室內電動飄移賽車場！仲有過百部夾公仔機、擲彩虹攤位同派對房，大小朋友同爸爸媽媽一齊落場鬥車超刺激。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": "https://www.pp-arena.com/",
+    "contact": {
+      "organizer": "PowerPlay Arena",
+      "booking_url": "https://www.pp-arena.com/",
+      "phone": "3165 1628",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/PowerPlayArenaHK/",
+      "instagram": "powerplayarena"
+    }
+  },
+  {
+    "id": "eg-ph-triangle-plus",
+    "venue_name": "Triangle Plus 歷險樂園 荃灣",
+    "title": "荃灣 Plaza 88 Triangle Plus：30,000呎全港最大室內歷奇攀爬 Playhouse",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 218,
+    "price_text": "HK$218 起 / 節",
+    "district": "荃灣區",
+    "address": "荃灣楊屋道 88 號 Plaza 88 7 樓全層及 8 樓",
+    "transport_tip": "港鐵荃灣西站 D 出口步行約 6 分鐘",
+    "lat": 22.3688,
+    "lng": 114.1157,
+    "opening_hours": "每日 11:00 - 20:00",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "4歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Tsuen Wan West Hong Kong",
+    "summary": "全港最大室內歷險攀岩 Playhouse！設 6 大挑戰區包括抱石牆、魔鬼滑梯、洞穴探險及繩網陣，有專業教練駐場確保安全。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": "https://www.triangleplus.com.hk/",
+    "contact": {
+      "organizer": "Triangle Plus",
+      "booking_url": "https://www.triangleplus.com.hk/",
+      "phone": "2682 3288",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/triangleplushk/",
+      "instagram": "triangleplushk"
+    }
+  },
+  {
+    "id": "eg-ph-childlike-dpark",
+    "venue_name": "Childlike 童心樂園 愉景新城",
+    "title": "荃灣 D·PARK Childlike 童心樂園：8,000呎 MR 互動投影 + 鴨仔船室內 Playhouse",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 180,
+    "price_text": "HK$180 起（一大一小 2 小時）",
+    "district": "荃灣區",
+    "address": "荃灣青山公路荃灣段 398 號愉景新城 L1 層 1029-1030 號舖",
+    "transport_tip": "港鐵荃灣站 A3 出口步行 5 分鐘",
+    "lat": 22.3765,
+    "lng": 114.1118,
+    "opening_hours": "每日 11:00 - 20:30",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "1-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "D Park Discovery Park Tsuen Wan",
+    "summary": "荃灣人氣極高嘅室內大型 Playhouse！設 18 個主題區，竟然有室內划鴨仔船、全港少見 MR 互動體驗區、波波池滑梯同幼兒砂池。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "Childlike 童心樂園",
+      "booking_url": null,
+      "phone": "5409 8555",
+      "whatsapp": "85254098555",
+      "facebook": "https://www.facebook.com/childlikehk/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-real-expert-cwb",
+    "venue_name": "百田遊園 銅鑼灣皇室堡",
+    "title": "銅鑼灣皇室堡百田遊園：人氣室內 Playhouse 連電動旋轉木馬、波波池滑梯",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 210,
+    "price_text": "一大一小約 HK$210 起（夜場優惠 HK$140 起）",
+    "district": "灣仔區",
+    "address": "銅鑼灣告士打道 311 號皇室堡 13 樓 1301-1305 號舖",
+    "transport_tip": "港鐵銅鑼灣站 E 出口步行 2 分鐘",
+    "lat": 22.2804,
+    "lng": 114.1866,
+    "opening_hours": "每日 10:00 - 21:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "0-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Windsor House Causeway Bay Hong Kong",
+    "summary": "香港連鎖人氣 Playhouse！銅鑼灣分店交通極方便，有齊電動設施、波波池滑梯、模擬廚房、育嬰室及輕食區，夜場價錢更抵玩。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "百田遊園",
+      "booking_url": null,
+      "phone": "6600 7013",
+      "whatsapp": "85266007013",
+      "facebook": "https://www.facebook.com/realexpertplayhouse/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-real-expert-tm",
+    "venue_name": "百田遊園 屯門愛定商場",
+    "title": "屯門愛定商場百田遊園：新界西大型室內 Playhouse + 電動設施沙池",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 210,
+    "price_text": "一大一小約 HK$210 起（優惠場 HK$140 起）",
+    "district": "屯門區",
+    "address": "屯門鄉事會路 2A 號愛定商場 A 區 3 樓 A301A, 302-304 號舖",
+    "transport_tip": "輕鐵安定站步行 2 分鐘，或港鐵屯門站轉輕鐵",
+    "lat": 22.3886,
+    "lng": 113.9772,
+    "opening_hours": "每日 10:00 - 21:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "0-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "H.A.N.D.S Tuen Mun Hong Kong",
+    "summary": "屯門街坊至愛大型室內 Playhouse！佔地寬敞，有波波池、長滑梯、電動車同角色扮演區，落雨天帶小朋友去玩足半日超輕鬆。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "百田遊園 屯門店",
+      "booking_url": null,
+      "phone": "6600 7013",
+      "whatsapp": "85266007013",
+      "facebook": "https://www.facebook.com/realexpertplayhouse/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-nobinobi-yt",
+    "venue_name": "nobi nobi 夢幻樂園 油塘大本型",
+    "title": "油塘大本型 nobi nobi 夢幻樂園：日式親子室內 Playhouse + 波波池彈床",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 130,
+    "price_text": "HK$130 起（一大一小）",
+    "district": "觀塘區",
+    "address": "九龍油塘高超道 38 號大本型 3 樓 301 & 305 號舖",
+    "transport_tip": "港鐵油塘站 A 出口直達大本型商場",
+    "lat": 22.2956,
+    "lng": 114.2381,
+    "opening_hours": "每日 11:00 - 20:30",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "1-10歲",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "Domain Mall Yau Tong Hong Kong",
+    "summary": "港鐵站直達嘅日式夢幻室內遊樂場！色彩繽紛，主打大波波池、滑梯、迷你超市及夾公仔機，適合 1–10 歲小朋友放電。",
+    "source_name": "香港 Playhouse 名單",
+    "source_url": null,
+    "contact": {
+      "organizer": "nobi nobi 夢幻樂園",
+      "booking_url": null,
+      "phone": null,
+      "whatsapp": null,
+      "facebook": null,
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-ph-monopoly-peak",
+    "venue_name": "香港大富翁夢想世界 山頂廣場",
+    "title": "山頂廣場大富翁夢想世界：全球首間大富翁主題館 + 4D 影院互動遊戲",
+    "categories": [
+      "playroom",
+      "exhibition"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 176,
+    "price_text": "小童 HK$176 起 / 成人 HK$208 起",
+    "district": "中西區",
+    "address": "香港山頂道 118 號山頂廣場 3 樓 301 號舖",
+    "transport_tip": "中環搭山頂纜車或 15 號巴士直達山頂廣場",
+    "lat": 22.2709,
+    "lng": 114.1501,
+    "opening_hours": "每日 10:00 - 20:00",
+    "age_groups": [
+      "3-6",
+      "6+"
+    ],
+    "age_text": "3歲或以上",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "wiki_search": "The Peak Galleria Hong Kong",
+    "summary": "搭山頂纜車必配行程！將經典大富翁棋盤 1:1 立體化，設有銀行金庫抓錢機、4D 動感影院、水務局互動遊戲同地契印製體驗。",
+    "source_name": "香港主題樂園名單",
+    "source_url": "https://www.monopolydreams.com/hk/tc/",
+    "contact": {
+      "organizer": "香港大富翁夢想世界",
+      "booking_url": "https://www.monopolydreams.com/hk/tc/",
+      "phone": "5632 9329",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/MonopolyDreamsHK/",
+      "instagram": "monopolydreamshk"
+    }
+  },
+  {
+    "id": "eg-jg-taikoo",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "彈跳迷宮",
+      "生日派對",
+      "主題彩虹"
+    ],
+    "venue_name": "美國冒險樂園 太古城中心",
+    "title": "美國冒險樂園（太古城中心分店）：彈跳迷宮 · 生日派對 · 主題彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（彈跳迷宮/機動遊戲另計）",
+    "district": "東區",
+    "address": "太古城中心第二期 103B 舖",
+    "transport_tip": "港鐵太古站 D2 出口直達",
+    "lat": 22.2862,
+    "lng": 114.2175,
+    "opening_hours": "週一至五 10:30 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園太古城中心分店，全室內冷氣落雨保底放電皇牌！主打 彈跳迷宮 · 生日派對 · 主題彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜太古城中心分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2560 0003",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-northpoint",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "擲彩虹",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 北角匯二期",
+    "title": "美國冒險樂園（北角匯二期分店）：擲彩虹 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "東區",
+    "address": "北角匯二期 1 樓 114-115 號舖",
+    "transport_tip": "港鐵北角站 A1 出口步行 2 分鐘",
+    "lat": 22.2925,
+    "lng": 114.2005,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園北角匯二期分店，全室內冷氣落雨保底放電皇牌！主打 擲彩虹 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜北角匯二期分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2730 9618",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-siusaiwan",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "擲彩虹",
+      "親子機動"
+    ],
+    "venue_name": "美國冒險樂園 小西灣藍灣廣場",
+    "title": "美國冒險樂園（小西灣藍灣廣場分店）：擲彩虹 · 親子機動",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "東區",
+    "address": "小西灣藍灣廣場 1 樓 101B 號舖",
+    "transport_tip": "小西灣藍灣半島巴士總站上蓋",
+    "lat": 22.2662,
+    "lng": 114.2504,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園小西灣藍灣廣場分店，全室內冷氣落雨保底放電皇牌！主打 擲彩虹 · 親子機動，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜小西灣藍灣廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2264 1433",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-leepalace",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "擲彩虹",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 銅鑼灣利舞臺",
+    "title": "美國冒險樂園（銅鑼灣利舞臺分店）：擲彩虹 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "灣仔區",
+    "address": "銅鑼灣波斯富街 99 號利舞臺 4 樓",
+    "transport_tip": "港鐵銅鑼灣站 A 出口步行 3 分鐘",
+    "lat": 22.2782,
+    "lng": 114.1833,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園銅鑼灣利舞臺分店，全室內冷氣落雨保底放電皇牌！主打 擲彩虹 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜銅鑼灣利舞臺分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2642 6166",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-islandbeverley",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "夾公仔機",
+      "大型電玩"
+    ],
+    "venue_name": "美國冒險樂園 銅鑼灣金百利",
+    "title": "美國冒險樂園（銅鑼灣金百利分店）：夾公仔機 · 大型電玩",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "灣仔區",
+    "address": "銅鑼灣記利佐治街 1 號金百利地庫 1-2 樓",
+    "transport_tip": "港鐵銅鑼灣站 E 出口即達",
+    "lat": 22.2804,
+    "lng": 114.1852,
+    "opening_hours": "週一至五 12:00 - 23:00；週末 11:30 - 23:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園銅鑼灣金百利分店，全室內冷氣落雨保底放電皇牌！主打 夾公仔機 · 大型電玩，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜銅鑼灣金百利分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3568 1956",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-southside",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "新開分店",
+      "親子放電"
+    ],
+    "venue_name": "美國冒險樂園 黃竹坑 THE SOUTHSIDE",
+    "title": "美國冒險樂園（黃竹坑 THE SOUTHSIDE 分店）：新開分店 · 親子放電",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "南區",
+    "address": "黃竹坑香葉道 11 號 THE SOUTHSIDE 地下 G14-15 號舖",
+    "transport_tip": "港鐵黃竹坑站 B 出口直達",
+    "lat": 22.2484,
+    "lng": 114.1682,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園黃竹坑 THE SOUTHSIDE 分店，全室內冷氣落雨保底放電皇牌！主打 新開分店 · 親子放電，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜黃竹坑 THE SOUTHSIDE 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2332 1468",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-whampoa",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "彈跳迷宮",
+      "海盜船",
+      "碰碰車",
+      "瘋狂跑車手",
+      "生日派對"
+    ],
+    "venue_name": "美國冒險樂園 黃埔花園",
+    "title": "美國冒險樂園（黃埔花園旗艦店）：彈跳迷宮 · 海盜船 · 碰碰車 · 瘋狂跑車手 · 生日派對",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（彈跳迷宮/機動遊戲另計）",
+    "district": "九龍城區",
+    "address": "紅磡黃埔花園十一期聚寶坊地庫",
+    "transport_tip": "港鐵黃埔站 C1 出口直達",
+    "lat": 22.3046,
+    "lng": 114.1904,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園黃埔花園旗艦店，全室內冷氣落雨保底放電皇牌！主打 彈跳迷宮 · 海盜船 · 碰碰車 · 瘋狂跑車手 · 生日派對，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜黃埔花園旗艦店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2362 3855",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-lokfu",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "彈跳迷宮",
+      "生日派對"
+    ],
+    "venue_name": "美國冒險樂園 樂富廣場",
+    "title": "美國冒險樂園（樂富廣場分店）：彈跳迷宮 · 生日派對",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（彈跳迷宮/機動遊戲另計）",
+    "district": "黃大仙區",
+    "address": "橫頭磡聯合道 198 號樂富廣場 3 樓 3203-3208 號舖",
+    "transport_tip": "港鐵樂富站 A 出口直達",
+    "lat": 22.3378,
+    "lng": 114.1872,
+    "opening_hours": "每日 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園樂富廣場分店，全室內冷氣落雨保底放電皇牌！主打 彈跳迷宮 · 生日派對，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜樂富廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2955 5400",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-airside",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "彈跳迷宮",
+      "生日派對"
+    ],
+    "venue_name": "美國冒險樂園 啟德 AIRSIDE",
+    "title": "美國冒險樂園（啟德 AIRSIDE 分店）：彈跳迷宮 · 生日派對",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（彈跳迷宮/機動遊戲另計）",
+    "district": "九龍城區",
+    "address": "九龍啟德協調道 2 號 AIRSIDE 4 樓 412-415 號舖",
+    "transport_tip": "港鐵啟德站 C 出口直達",
+    "lat": 22.3316,
+    "lng": 114.1981,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園啟德 AIRSIDE 分店，全室內冷氣落雨保底放電皇牌！主打 彈跳迷宮 · 生日派對，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜啟德 AIRSIDE 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2713 3305",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-kaitak-sport",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "新開分店",
+      "親子遊樂"
+    ],
+    "venue_name": "美國冒險樂園 啟德體育園零售館",
+    "title": "美國冒險樂園（啟德體育園零售館分店）：新開分店 · 親子遊樂",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "九龍城區",
+    "address": "啟德體育園啟德零售館 2 2 樓 M2-202-203 號舖",
+    "transport_tip": "港鐵宋皇臺站或啟德站步行約 8 分鐘",
+    "lat": 22.3237,
+    "lng": 114.1972,
+    "opening_hours": "每日 11:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園啟德體育園零售館分店，全室內冷氣落雨保底放電皇牌！主打 新開分店 · 親子遊樂，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜啟德體育園零售館分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3565 6560",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-oceanterminal",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "親子必行",
+      "KidX 鄰近"
+    ],
+    "venue_name": "美國冒險樂園 尖沙咀海運大廈",
+    "title": "美國冒險樂園（尖沙咀海運大廈分店）：親子必行 · KidX 鄰近",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "尖沙咀海運大廈地下 OT G11 號舖",
+    "transport_tip": "港鐵尖沙咀站 A1 出口步行 6 分鐘",
+    "lat": 22.2952,
+    "lng": 114.1678,
+    "opening_hours": "每日 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園尖沙咀海運大廈分店，全室內冷氣落雨保底放電皇牌！主打 親子必行 · KidX 鄰近，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜尖沙咀海運大廈分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2377 9551",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-k11musea",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "商場放電",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 尖沙咀 K11 MUSEA",
+    "title": "美國冒險樂園（尖沙咀 K11 MUSEA 分店）：商場放電 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "尖沙咀梳士巴利道 18 號 K11 MUSEA B233 號舖",
+    "transport_tip": "港鐵尖東站 J 出口直達",
+    "lat": 22.2943,
+    "lng": 114.1744,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園尖沙咀 K11 MUSEA 分店，全室內冷氣落雨保底放電皇牌！主打 商場放電 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜尖沙咀 K11 MUSEA 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3568 5718",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-k11artmall",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "擲彩虹",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 尖沙咀 K11 Art Mall",
+    "title": "美國冒險樂園（尖沙咀 K11 Art Mall 分店）：擲彩虹 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "尖沙咀河內道 18 號 K11 Art Mall 1 樓 107 號舖",
+    "transport_tip": "港鐵尖沙咀站 D3 出口直達",
+    "lat": 22.2975,
+    "lng": 114.1737,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園尖沙咀 K11 Art Mall 分店，全室內冷氣落雨保底放電皇牌！主打 擲彩虹 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜尖沙咀 K11 Art Mall 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3549 8729",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-moko",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "親子放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 旺角 MOKO 新世紀廣場",
+    "title": "美國冒險樂園（旺角 MOKO 新世紀廣場分店）：親子放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "旺角太子道西 193 號 MOKO 新世紀廣場 4 樓 445 號舖",
+    "transport_tip": "港鐵旺角東站 D 出口直達",
+    "lat": 22.3227,
+    "lng": 114.1725,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園旺角 MOKO 新世紀廣場分店，全室內冷氣落雨保底放電皇牌！主打 親子放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜旺角 MOKO 新世紀廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2337 4622",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-pioneer",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "擲彩虹",
+      "推銀機"
+    ],
+    "venue_name": "美國冒險樂園 旺角始創中心",
+    "title": "美國冒險樂園（旺角始創中心分店）：擲彩虹 · 推銀機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "旺角彌敦道 750 號始創中心地庫 B01A 號舖",
+    "transport_tip": "港鐵太子站 B2 出口步行 2 分鐘",
+    "lat": 22.3223,
+    "lng": 114.1689,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園旺角始創中心分店，全室內冷氣落雨保底放電皇牌！主打 擲彩虹 · 推銀機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜旺角始創中心分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2365 7633",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-top-mk",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "夾公仔機",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 旺角 T.O.P",
+    "title": "美國冒險樂園（旺角 T.O.P 分店）：夾公仔機 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "旺角彌敦道 700 號 T.O.P MTR 層 M06A, M12-13 號舖",
+    "transport_tip": "港鐵旺角站 B4 出口直達",
+    "lat": 22.3204,
+    "lng": 114.1695,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園旺角 T.O.P 分店，全室內冷氣落雨保底放電皇牌！主打 夾公仔機 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜旺角 T.O.P 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3956 9875",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-olympian",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "親子商場",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 大角咀奧海城二期",
+    "title": "美國冒險樂園（大角咀奧海城二期分店）：親子商場 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "油尖旺區",
+    "address": "西九龍海庭道 18 號奧海城二期 1 樓 146 F-H 號舖",
+    "transport_tip": "港鐵奧運站 D 出口直達",
+    "lat": 22.3168,
+    "lng": 114.162,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園大角咀奧海城二期分店，全室內冷氣落雨保底放電皇牌！主打 親子商場 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜大角咀奧海城二期分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3520 3387",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-dragoncentre",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "主題彩虹",
+      "禮品機"
+    ],
+    "venue_name": "美國冒險樂園 深水埗西九龍中心",
+    "title": "美國冒險樂園（深水埗西九龍中心分店）：主題彩虹 · 禮品機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "深水埗區",
+    "address": "深水埗欽州街 37K 號西九龍中心 6 樓 601B 號舖",
+    "transport_tip": "港鐵深水埗站 C1 出口步行 3 分鐘",
+    "lat": 22.3311,
+    "lng": 114.1597,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園深水埗西九龍中心分店，全室內冷氣落雨保底放電皇牌！主打 主題彩虹 · 禮品機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜深水埗西九龍中心分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2361 6108",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-vwalk",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "地鐵直達",
+      "親子遊樂"
+    ],
+    "venue_name": "美國冒險樂園 南昌 V Walk",
+    "title": "美國冒險樂園（南昌 V Walk 分店）：地鐵直達 · 親子遊樂",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "深水埗區",
+    "address": "深水埗深旺道 28 號 V Walk 2 樓 139a 號舖",
+    "transport_tip": "港鐵南昌站 A2 出口直達",
+    "lat": 22.3271,
+    "lng": 114.1536,
+    "opening_hours": "週一至五 10:30 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園南昌 V Walk 分店，全室內冷氣落雨保底放電皇牌！主打 地鐵直達 · 親子遊樂，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜南昌 V Walk 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3956 9635",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-liberteria",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "街坊放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 荔枝角宇晴滙",
+    "title": "美國冒險樂園（荔枝角宇晴滙分店）：街坊放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "深水埗區",
+    "address": "荔枝角深盛路 9 號宇晴滙商場 2 樓 91-93 號舖",
+    "transport_tip": "港鐵荔枝角站 D3 出口步行 5 分鐘",
+    "lat": 22.334,
+    "lng": 114.1489,
+    "opening_hours": "週一至五 11:00 - 22:00；週末 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園荔枝角宇晴滙分店，全室內冷氣落雨保底放電皇牌！主打 街坊放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜荔枝角宇晴滙分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2267 8973",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-festivalwalk",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "商場放電",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 九龍塘又一城",
+    "title": "美國冒險樂園（九龍塘又一城分店）：商場放電 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "深水埗區",
+    "address": "九龍塘達之路 80 號又一城 L2 層 11 & 13 號舖",
+    "transport_tip": "港鐵九龍塘站 C2 出口直達",
+    "lat": 22.3372,
+    "lng": 114.1745,
+    "opening_hours": "每日 11:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園九龍塘又一城分店，全室內冷氣落雨保底放電皇牌！主打 商場放電 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜九龍塘又一城分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2610 4173",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-plazahollywood",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "主題彩虹",
+      "禮品機"
+    ],
+    "venue_name": "美國冒險樂園 鑽石山荷里活廣場",
+    "title": "美國冒險樂園（鑽石山荷里活廣場分店）：主題彩虹 · 禮品機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "黃大仙區",
+    "address": "鑽石山龍蟠街 3 號荷里活廣場 3 樓 316-317 號舖",
+    "transport_tip": "港鐵鑽石山站 C2 出口直達",
+    "lat": 22.3407,
+    "lng": 114.2022,
+    "opening_hours": "週一至五 10:30 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園鑽石山荷里活廣場分店，全室內冷氣落雨保底放電皇牌！主打 主題彩虹 · 禮品機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜鑽石山荷里活廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2955 5200",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-tws",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "街坊放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 慈雲山中心",
+    "title": "美國冒險樂園（慈雲山中心分店）：街坊放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "黃大仙區",
+    "address": "九龍慈雲山毓華街 23 號慈雲山中心 6 樓 608-610 號舖",
+    "transport_tip": "慈雲山中心小巴/巴士總站",
+    "lat": 22.3482,
+    "lng": 114.2007,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園慈雲山中心分店，全室內冷氣落雨保底放電皇牌！主打 街坊放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜慈雲山中心分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2267 7396",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-amoy",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "親子放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 九龍灣淘大商場",
+    "title": "美國冒險樂園（九龍灣淘大商場分店）：親子放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "觀塘區",
+    "address": "九龍灣牛頭角道 77 號淘大商場三期 1 樓 F205-208 號舖",
+    "transport_tip": "港鐵九龍灣站 B 出口步行 5 分鐘",
+    "lat": 22.3243,
+    "lng": 114.2162,
+    "opening_hours": "週一至五 10:30 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園九龍灣淘大商場分店，全室內冷氣落雨保底放電皇牌！主打 親子放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜九龍灣淘大商場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2677 3823",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-ym2",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "地鐵附近",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 觀塘裕民坊 YM²",
+    "title": "美國冒險樂園（觀塘裕民坊 YM² 分店）：地鐵附近 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "觀塘區",
+    "address": "觀塘協和街 33 號裕民坊 2 樓 203 號舖",
+    "transport_tip": "港鐵觀塘站 A1 出口步行 3 分鐘",
+    "lat": 22.3137,
+    "lng": 114.2254,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園觀塘裕民坊 YM² 分店，全室內冷氣落雨保底放電皇牌！主打 地鐵附近 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜觀塘裕民坊 YM² 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2789 4088",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-kaitin",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "鄰近Playhouse",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 藍田啟田商場",
+    "title": "美國冒險樂園（藍田啟田商場分店）：鄰近Playhouse · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "觀塘區",
+    "address": "藍田啟田道 50 號啟田商場 L325-327 號舖",
+    "transport_tip": "港鐵藍田站 A 出口步行 5 分鐘",
+    "lat": 22.3084,
+    "lng": 114.2345,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園藍田啟田商場分店，全室內冷氣落雨保底放電皇牌！主打 鄰近Playhouse · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜藍田啟田商場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3521 0006",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-leiyuemun",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "地鐵直達",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 油塘鯉魚門廣場",
+    "title": "美國冒險樂園（油塘鯉魚門廣場分店）：地鐵直達 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "觀塘區",
+    "address": "油塘鯉魚門道 80 號鯉魚門廣場 2 樓 213-218 號舖",
+    "transport_tip": "港鐵油塘站 A1 出口步行 2 分鐘",
+    "lat": 22.2952,
+    "lng": 114.2377,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園油塘鯉魚門廣場分店，全室內冷氣落雨保底放電皇牌！主打 地鐵直達 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜油塘鯉魚門廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2488 5736",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-papillons",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "彈跳迷宮",
+      "瘋狂跑車手",
+      "生日派對"
+    ],
+    "venue_name": "美國冒險樂園 將軍澳翩滙坊旗艦",
+    "title": "美國冒險樂園（將軍澳翩滙坊旗艦分店）：彈跳迷宮 · 瘋狂跑車手 · 生日派對",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（彈跳迷宮/機動遊戲另計）",
+    "district": "西貢區",
+    "address": "將軍澳唐俊街 21 號翩滙坊地庫 Shop 1 & 2",
+    "transport_tip": "港鐵將軍澳站 A2 出口步行 6 分鐘",
+    "lat": 22.3042,
+    "lng": 114.2608,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園將軍澳翩滙坊旗艦分店，全室內冷氣落雨保底放電皇牌！主打 彈跳迷宮 · 瘋狂跑車手 · 生日派對，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜將軍澳翩滙坊旗艦分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2824 1338",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-mcp2",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "地鐵直達",
+      "生日派對"
+    ],
+    "venue_name": "美國冒險樂園 將軍澳新都城二期",
+    "title": "美國冒險樂園（將軍澳新都城二期分店）：地鐵直達 · 生日派對",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "西貢區",
+    "address": "將軍澳欣景路 8 號新都城中心二期 1 樓 1046-47 號舖",
+    "transport_tip": "港鐵寶琳站 A2 出口直達",
+    "lat": 22.3231,
+    "lng": 114.2582,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園將軍澳新都城二期分店，全室內冷氣落雨保底放電皇牌！主打 地鐵直達 · 生日派對，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜將軍澳新都城二期分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2519 3266",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-eastpoint",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "親子商場",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 將軍澳東港城",
+    "title": "美國冒險樂園（將軍澳東港城分店）：親子商場 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "西貢區",
+    "address": "將軍澳重華路 8 號東港城 2 樓 237A-B 號舖",
+    "transport_tip": "港鐵坑口站 A1 出口直達",
+    "lat": 22.3161,
+    "lng": 114.2651,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園將軍澳東港城分店，全室內冷氣落雨保底放電皇牌！主打 親子商場 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜將軍澳東港城分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2387 9170",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-tkoplaza",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "商場放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 將軍澳廣場",
+    "title": "美國冒險樂園（將軍澳廣場分店）：商場放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "西貢區",
+    "address": "將軍澳唐德街 1 號將軍澳廣場 1 樓 1-082 至 084 號舖",
+    "transport_tip": "港鐵將軍澳站 A2 出口直達",
+    "lat": 22.3091,
+    "lng": 114.2614,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園將軍澳廣場分店，全室內冷氣落雨保底放電皇牌！主打 商場放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜將軍澳廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2407 2611",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-metrotown",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "地鐵直達",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 調景嶺都會駅",
+    "title": "美國冒險樂園（調景嶺都會駅分店）：地鐵直達 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "西貢區",
+    "address": "調景嶺景嶺路 8 號都會駅 L2 層 041 號舖",
+    "transport_tip": "港鐵調景嶺站 B 出口直達",
+    "lat": 22.3048,
+    "lng": 114.2528,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園調景嶺都會駅分店，全室內冷氣落雨保底放電皇牌！主打 地鐵直達 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜調景嶺都會駅分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2389 6654",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-yuenlong",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "元朗必去",
+      "擲彩虹",
+      "夾公仔機"
+    ],
+    "venue_name": "美國冒險樂園 元朗廣場",
+    "title": "美國冒險樂園（元朗廣場分店）：元朗必去 · 擲彩虹 · 夾公仔機",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "元朗區",
+    "address": "元朗青山公路 249-251 號元朗廣場 3 樓 349-350 號舖",
+    "transport_tip": "港鐵朗屏站 B2 出口步行 5 分鐘・輕鐵豐年路站即達",
+    "lat": 22.4451,
+    "lng": 114.0243,
+    "opening_hours": "每日 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園元朗廣場分店，全室內冷氣落雨保底放電皇牌！主打 元朗必去 · 擲彩虹 · 夾公仔機，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜元朗廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2305 5277",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-tsuenwanplaza",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "商場放電",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 荃灣廣場",
+    "title": "美國冒險樂園（荃灣廣場分店）：商場放電 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "荃灣區",
+    "address": "荃灣大壩街 4-30 號荃灣廣場 5 樓 513-516 號舖",
+    "transport_tip": "港鐵荃灣西站 A2 出口步行 4 分鐘",
+    "lat": 22.3711,
+    "lng": 114.1112,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園荃灣廣場分店，全室內冷氣落雨保底放電皇牌！主打 商場放電 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜荃灣廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2492 3118",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-citywalk",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "鄰近如心園",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 荃灣荃新天地",
+    "title": "美國冒險樂園（荃灣荃新天地分店）：鄰近如心園 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "荃灣區",
+    "address": "荃灣楊屋道 1 號荃新天地 1 期 1 樓 127B-D 號舖",
+    "transport_tip": "港鐵荃灣西站 E1 出口步行 8 分鐘",
+    "lat": 22.3702,
+    "lng": 114.1141,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園荃灣荃新天地分店，全室內冷氣落雨保底放電皇牌！主打 鄰近如心園 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜荃灣荃新天地分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2941 0511",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-metroplaza",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "碰碰車",
+      "大型機動"
+    ],
+    "venue_name": "美國冒險樂園 葵芳新都會廣場",
+    "title": "美國冒險樂園（葵芳新都會廣場分店）：碰碰車 · 大型機動",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "葵青區",
+    "address": "葵芳興芳路 223 號新都會廣場 3 樓 339 號舖",
+    "transport_tip": "港鐵葵芳站 D 出口直達",
+    "lat": 22.3574,
+    "lng": 114.1264,
+    "opening_hours": "週一至五 11:00 - 22:00；週末及假期 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園葵芳新都會廣場分店，全室內冷氣落雨保底放電皇牌！主打 碰碰車 · 大型機動，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜葵芳新都會廣場分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2433 4428",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-newtownplaza",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "沙田放電",
+      "親子商場"
+    ],
+    "venue_name": "美國冒險樂園 沙田新城市廣場三期",
+    "title": "美國冒險樂園（沙田新城市廣場三期分店）：沙田放電 · 親子商場",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "沙田區",
+    "address": "沙田正街 2-8 號新城市廣場三期 1 樓 A119A 號舖",
+    "transport_tip": "港鐵沙田站 A 出口經商場步行 4 分鐘",
+    "lat": 22.3806,
+    "lng": 114.1873,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園沙田新城市廣場三期分店，全室內冷氣落雨保底放電皇牌！主打 沙田放電 · 親子商場，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜沙田新城市廣場三期分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3521 1630",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-thewai",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "新開分店",
+      "地鐵直達"
+    ],
+    "venue_name": "美國冒險樂園 大圍圍方 The Wai",
+    "title": "美國冒險樂園（大圍圍方 The Wai 分店）：新開分店 · 地鐵直達",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "沙田區",
+    "address": "沙田大圍車公廟路 18 號圍方 L5 層",
+    "transport_tip": "港鐵大圍站 B 出口直達",
+    "lat": 22.3728,
+    "lng": 114.1786,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園大圍圍方 The Wai 分店，全室內冷氣落雨保底放電皇牌！主打 新開分店 · 地鐵直達，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜大圍圍方 The Wai 分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "3568 2018",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-taipomega",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "大埔必去",
+      "擲彩虹"
+    ],
+    "venue_name": "美國冒險樂園 大埔超級城",
+    "title": "美國冒險樂園（大埔超級城分店）：大埔必去 · 擲彩虹",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "大埔區",
+    "address": "大埔安邦路 8-10 號大埔超級城 B 區 2 樓 287-295 號舖",
+    "transport_tip": "港鐵大埔墟站轉 K12 巴士直達",
+    "lat": 22.4517,
+    "lng": 114.1704,
+    "opening_hours": "週一至五 10:30 - 22:00；週末及假期 10:00 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園大埔超級城分店，全室內冷氣落雨保底放電皇牌！主打 大埔必去 · 擲彩虹，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜大埔超級城分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2664 3136",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
+  },
+  {
+    "id": "eg-jg-citygate",
+    "is_jumpin_gym": true,
+    "facilities": [
+      "Outlet順路",
+      "親子遊樂"
+    ],
+    "venue_name": "美國冒險樂園 東涌東薈城名店倉",
+    "title": "美國冒險樂園（東涌東薈城名店倉分店）：Outlet順路 · 親子遊樂",
+    "categories": [
+      "playroom"
+    ],
+    "indoor_outdoor": "indoor",
+    "price_type": "paid",
+    "price_min": 50,
+    "price_text": "代幣制（會員換代幣即玩）",
+    "district": "離島區",
+    "address": "大嶼山東涌達東路 20 號東薈城名店倉",
+    "transport_tip": "港鐵東涌站 C 出口直達",
+    "lat": 22.2896,
+    "lng": 113.9409,
+    "opening_hours": "每日 10:30 - 22:00",
+    "age_groups": [
+      "0-2",
+      "3-6",
+      "6+"
+    ],
+    "age_text": "全齡適合",
+    "is_limited": false,
+    "start_date": null,
+    "end_date": null,
+    "image_url": null,
+    "summary": "美國冒險樂園東涌東薈城名店倉分店，全室內冷氣落雨保底放電皇牌！主打 Outlet順路 · 親子遊樂，適合一家大細隨時入場玩擲彩虹、夾公仔同親子機動遊戲。",
+    "source_name": "美國冒險樂園官網",
+    "source_url": "https://www.jumpingym.com/branches",
+    "contact": {
+      "organizer": "美國冒險樂園｜東涌東薈城名店倉分店",
+      "booking_url": "https://www.jumpingym.com/branches",
+      "phone": "2109 2238",
+      "whatsapp": null,
+      "facebook": "https://www.facebook.com/jumpingymusa/",
+      "instagram": null
+    }
   }
 ]

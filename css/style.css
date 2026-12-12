@@ -1818,3 +1818,389 @@ button, a, .brand-btn, .mode-tab, .cat-pill, .quick-pill, .nav-item {
   padding: 0;
   text-decoration: underline;
 }
+
+
+/* =========================================================
+   STEP 7: NEW CATEGORY (親子餐廳) + HEADER THEME/SFX CONTROLS
+   + OPTION A JUMPIN GYM CARD + 🎡「樂園」THEME & CONFETTI
+   ========================================================= */
+.cat-restaurant { background: #FFF7ED; color: #C2410C; }
+
+.header-actions {
+  gap: 5px;
+}
+
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid #E4E4E7;
+  background: #F4F4F5;
+  color: #27272A;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.theme-toggle-btn.is-park {
+  background: linear-gradient(135deg, #FF9F1C 0%, #FF595E 100%);
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(255, 89, 94, 0.32);
+}
+
+.sfx-toggle-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #E4E4E7;
+  background: #FFFFFF;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  touch-action: manipulation;
+}
+
+.sfx-toggle-btn.on {
+  background: #FEF3C7;
+  border-color: #F59E0B;
+}
+
+.icon-pill-btn {
+  height: 32px;
+  padding: 0 9px;
+  font-size: 12.5px;
+}
+
+.gps-chip-btn {
+  height: 32px;
+  padding: 0 9px;
+  font-size: 12.5px;
+}
+
+@media (max-width: 430px) {
+  .hide-sm { display: none; }
+}
+
+/* Carnival Bunting: hidden in 簡約 mode, shown in 樂園 mode */
+.park-bunting {
+  display: none;
+  position: absolute;
+  top: var(--safe-top);
+  left: 0;
+  right: 0;
+  height: 18px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.park-bunting svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* =========================================================
+   OPTION A: 美國冒險樂園 COLLAPSIBLE SUMMARY CARD & BANNER
+   ========================================================= */
+.jumpin-summary-card {
+  background: linear-gradient(135deg, #FFF7ED 0%, #FEF2F2 55%, #FFFBEB 100%);
+  border: 2px solid #FDBA74;
+  border-radius: 18px;
+  padding: 13px 14px;
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.12);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  touch-action: manipulation;
+}
+
+.jumpin-summary-card:active {
+  transform: scale(0.985);
+}
+
+.jumpin-summary-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #E52521 0%, #F97316 100%);
+  color: #FFFFFF;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(229, 37, 33, 0.28);
+}
+
+.jumpin-summary-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.jumpin-summary-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+
+.jumpin-summary-pill {
+  font-size: 10.5px;
+  font-weight: 800;
+  background: #E52521;
+  color: #FFFFFF;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.jumpin-summary-title {
+  margin: 0 0 3px;
+  font-size: 15.5px;
+  font-weight: 900;
+  color: #9A3412;
+  line-height: 1.3;
+}
+
+.jumpin-summary-sub {
+  font-size: 12px;
+  color: #7C2D12;
+  line-height: 1.4;
+}
+
+.jumpin-summary-nearest {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #15803D;
+}
+
+.jumpin-summary-cta {
+  flex-shrink: 0;
+  background: #E52521;
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 8px 11px;
+  border-radius: 12px;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(229, 37, 33, 0.25);
+}
+
+.jumpin-mode-banner {
+  margin: 10px 14px 2px;
+  padding: 11px 13px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #DC2626 0%, #EA580C 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: 0 6px 16px rgba(220, 38, 38, 0.24);
+}
+
+.jumpin-mode-banner-floating {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  right: 12px;
+  margin: 0;
+  z-index: 330;
+}
+
+.jumpin-banner-info {
+  min-width: 0;
+}
+
+.jumpin-banner-title {
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.jumpin-banner-sub {
+  font-size: 11.5px;
+  opacity: 0.92;
+  margin-top: 2px;
+}
+
+.jumpin-exit-btn {
+  flex-shrink: 0;
+  border: none;
+  background: #FFFFFF;
+  color: #DC2626;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 7px 11px;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   🎡「樂園」WONDERLAND THEME (`body.theme-park`)
+   Joyful, vibrant, carnival-inspired yet crisp & readable
+   ========================================================= */
+body.theme-park {
+  background: linear-gradient(180deg, #FFF7ED 0%, #FDF2F8 48%, #EFF6FF 100%);
+  background-attachment: fixed;
+}
+
+body.theme-park .app-shell {
+  background: transparent;
+}
+
+body.theme-park .park-bunting {
+  display: block;
+}
+
+body.theme-park .app-header {
+  background: linear-gradient(180deg, #FFF8EB 0%, #FFFFFF 100%);
+  padding-top: calc(var(--safe-top) + 18px);
+  border-bottom: 2px solid #FDE68A;
+  box-shadow: 0 4px 18px rgba(251, 146, 60, 0.12);
+}
+
+body.theme-park .search-box {
+  background: #FFFFFF;
+  border: 2px solid #FDE68A;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(245, 158, 11, 0.1);
+}
+
+body.theme-park .search-box:focus-within {
+  border-color: #FF595E;
+  box-shadow: 0 0 0 3px rgba(255, 89, 94, 0.14);
+}
+
+body.theme-park .mode-switch {
+  background: #FEF3C7;
+  padding: 4px;
+  border-radius: 15px;
+}
+
+body.theme-park .mode-tab.active {
+  background: linear-gradient(135deg, #FF595E 0%, #FF9F1C 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255, 89, 94, 0.34);
+}
+
+body.theme-park .filter-bar {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 2px dashed #FED7AA;
+}
+
+body.theme-park .cat-pill {
+  border-radius: 999px;
+  border-width: 2px;
+  box-shadow: 0 3px 0 rgba(15, 23, 42, 0.06);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+body.theme-park .cat-pill:active {
+  transform: scale(0.93) translateY(1px);
+}
+
+body.theme-park .cat-pill.active {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 5px 12px rgba(255, 89, 94, 0.18);
+}
+
+body.theme-park .quick-pill {
+  border-width: 1.5px;
+  border-color: #FDBA74;
+  box-shadow: 0 2px 0 rgba(251, 146, 60, 0.15);
+}
+
+body.theme-park .activity-card {
+  border-radius: 20px;
+  border: 2px solid #FFE4C4;
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.09), 0 2px 6px rgba(15, 23, 42, 0.04);
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease;
+}
+
+body.theme-park .activity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(249, 115, 22, 0.14);
+}
+
+body.theme-park .activity-card:active {
+  transform: scale(0.975);
+}
+
+body.theme-park .card-limited-ribbon {
+  background: linear-gradient(135deg, #EC4899 0%, #F97316 100%);
+  border-radius: 999px;
+  padding: 3px 9px;
+  box-shadow: 0 2px 6px rgba(236, 72, 153, 0.35);
+}
+
+body.theme-park .card-heart-btn {
+  background: #FFF1F2;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.theme-park .card-heart-btn:active {
+  transform: scale(1.25);
+}
+
+body.theme-park .bottom-nav {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF7ED 100%);
+  border-top: 2px solid #FED7AA;
+}
+
+body.theme-park .nav-item.active {
+  color: #E52521;
+}
+
+body.theme-park .nav-item.active .nav-icon {
+  transform: scale(1.16) translateY(-2px);
+  display: inline-block;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.theme-park .icon-pill-btn {
+  background: linear-gradient(135deg, #FEF08A 0%, #FDBA74 100%);
+  border-color: #F59E0B;
+  color: #7C2D12;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.25);
+}
+
+/* Lightweight Confetti Burst Particles */
+.confetti-piece {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform, opacity;
+  animation: confettiFly 0.78s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes confettiFly {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(0.55);
+    opacity: 0;
+  }
+}

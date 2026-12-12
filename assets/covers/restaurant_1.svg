@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bg_restaurant_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <clipPath id="clip_restaurant_1">
+      <rect width="400" height="260" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_restaurant_1)">
+    <rect width="400" height="260" fill="url(#bg_restaurant_1)"/>
+    
+  <circle cx="332" cy="52" r="56" fill="#FDBA74" fill-opacity="0.45"/>
+  <circle cx="64" cy="204" r="68" fill="#FCA5A5" fill-opacity="0.28"/>
+  <!-- Cute Bear Kids Meal Plate + Fork & Spoon -->
+  <circle cx="152" cy="84" r="24" fill="#FFFFFF" stroke="#FB923C" stroke-width="5"/>
+  <circle cx="248" cy="84" r="24" fill="#FFFFFF" stroke="#FB923C" stroke-width="5"/>
+  <circle cx="200" cy="136" r="68" fill="#FFFFFF" stroke="#FB923C" stroke-width="5"/>
+  <circle cx="200" cy="144" r="42" fill="#FEF08A"/>
+  <circle cx="184" cy="130" r="6" fill="#78350F"/>
+  <circle cx="216" cy="130" r="6" fill="#78350F"/>
+  <ellipse cx="200" cy="144" rx="11" ry="8" fill="#F97316"/>
+  <circle cx="172" cy="144" r="7" fill="#FDA4AF" fill-opacity="0.7"/>
+  <circle cx="228" cy="144" r="7" fill="#FDA4AF" fill-opacity="0.7"/>
+  <!-- Fork & Spoon -->
+  <rect x="92" y="112" width="10" height="86" rx="5" fill="#EA580C"/>
+  <rect x="86" y="88" width="22" height="30" rx="6" fill="#EA580C"/>
+  <rect x="298" y="118" width="10" height="80" rx="5" fill="#EA580C"/>
+  <ellipse cx="303" cy="100" rx="14" ry="20" fill="#EA580C"/>
+
+    <rect x="290" y="222" width="98" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.9"/>
+    <circle cx="305" cy="235" r="4" fill="#C2410C"/>
+    <text x="346" y="240" text-anchor="middle" fill="#C2410C" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-weight="800" font-size="11.5">親子餐廳</text>
+  </g>
+</svg>
