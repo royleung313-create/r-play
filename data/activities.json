@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:55:46+08:00",
+  "updated_at": "2026-12-17T20:47:48+08:00",
   "items": [
     {
       "id": "live-d26c89b870",
@@ -124,7 +124,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-bea9b3f8d3",
@@ -2058,7 +2058,7 @@
       "source_url": "https://www.lfv.com.hk/",
       "contact": {
         "organizer": "南丫島漁民文化村",
-        "booking_url": null,
+        "booking_url": "https://www.lfv.com.hk/",
         "phone": "2982 8585",
         "whatsapp": null,
         "facebook": "https://www.facebook.com/LammaFisherfolksVillage/",
@@ -3320,6 +3320,132 @@
       "created_at": "2026-12-17"
     },
     {
+      "id": "live-e814b92509",
+      "venue_name": "愉景新城",
+      "title": "炑八韓烤親子餐廳：愉景新城特色親子聚餐體驗",
+      "categories": [
+        "restaurant"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 200,
+      "price_text": "人均 HK$200 起",
+      "district": "荃灣區",
+      "address": "荃灣青山公路荃灣段398號愉景新城",
+      "transport_tip": "港鐵荃灣站 A3 出口",
+      "lat": 22.37641,
+      "lng": 114.11244,
+      "opening_hours": "11:30 - 22:00",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "適合幼兒及學童",
+      "is_limited": false,
+      "permanent_settled": true,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "位於愉景新城的炑八韓烤，設有親子友善設施，讓家長與小朋友可以舒適地享受韓式烤肉美食，是荃灣區熱門的親子聚餐選擇。",
+      "source_name": "U Lifestyle",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbExJWVNQaHkyTkwwY2VQSy14UnNPYk1pc0tGSnhmNzdNdGxoTFQwYWF4SGFCUXdwRDZsNC1paUVUMzhTY2IycF81ZjhUY1M0cGdxV0VIUG0wLUw3X3RvV0QwQWVnZUVDdEdxM3hZXzBZeUxzUEpVNFA1VmwxeUhzS3F6RkRlQzN2bFgzTFdRMGE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "炑八韓烤",
+        "booking_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbExJWVNQaHkyTkwwY2VQSy14UnNPYk1pc0tGSnhmNzdNdGxoTFQwYWF4SGFCUXdwRDZsNC1paUVUMzhTY2IycF81ZjhUY1M0cGdxV0VIUG0wLUw3X3RvV0QwQWVnZUVDdEdxM3hZXzBZeUxzUEpVNFA1VmwxeUhzS3F6RkRlQzN2bFgzTFdRMGE?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-17",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-e61526623b",
+      "venue_name": "海洋公園",
+      "title": "海洋公園 門票買1送1 拎優惠碼人均$245入園",
+      "categories": [
+        "park"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "paid",
+      "price_min": 245,
+      "price_text": "HK$245 起",
+      "district": "南區",
+      "address": "香港南區黃竹坑海洋公園",
+      "transport_tip": "港鐵南港島線海怡半島站A出口，轉巴士 629/629M",
+      "lat": 22.24647,
+      "lng": 114.17647,
+      "opening_hours": "10:00-18:00（週一休園）",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": false,
+      "permanent_settled": true,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "海洋公園提供刺激遊樂設施與海洋動物展覽，適合全家同樂，現有優惠碼可享每位HK$245入園。",
+      "source_name": "Oh!爸媽",
+      "source_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNmJWXzdxZmt3Sm5DVUQ3NnFrd25RMi1mUVlRcUtIMkMtbURPcy0zNE5WYkZmTFFqeUNWSzBFek00U3FYdlEyN0dWcm94QkliVUs3eXkycUZXZGtNUGxDcVZYdEU1QXVwU190WUNrZ0hjUEY2QkZNM3l5emNYNUV1SG9CdXRoMTRndXp5ZFZFNkpkbTlBVzR0d3BJUlBsbktRaHBmb3poclRvek8yU3NteDdBT2gyN2NLdFVmcmJseF9oVWUtZFB6S2E4cDNsQkk1VU1xakY3a3BGaVNESnhnM3Y5eXBlSERGXy11bEhkY0hFNWtVT3loYUxwd25tTDFvMjhuWFlyTmJ2OEFlMnA0ZFEwbzRVUm11UTZlUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "海洋公園",
+        "booking_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNmJWXzdxZmt3Sm5DVUQ3NnFrd25RMi1mUVlRcUtIMkMtbURPcy0zNE5WYkZmTFFqeUNWSzBFek00U3FYdlEyN0dWcm94QkliVUs3eXkycUZXZGtNUGxDcVZYdEU1QXVwU190WUNrZ0hjUEY2QkZNM3l5emNYNUV1SG9CdXRoMTRndXp5ZFZFNkpkbTlBVzR0d3BJUlBsbktRaHBmb3poclRvek8yU3NteDdBT2gyN2NLdFVmcmJseF9oVWUtZFB6S2E4cDNsQkk1VU1xakY3a3BGaVNESnhnM3Y5eXBlSERGXy11bEhkY0hFNWtVT3loYUxwd25tTDFvMjhuWFlyTmJ2OEFlMnA0ZFEwbzRVUm11UTZlUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": "2366 8800",
+        "whatsapp": null,
+        "facebook": "https://www.facebook.com/oceanpark/",
+        "instagram": "oceanparkhk"
+      },
+      "created_at": "2026-12-17",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-8ed7c5a8cb",
+      "venue_name": "香港青年會",
+      "title": "香港青年會免費秋冬親子手作工作坊",
+      "categories": [
+        "diy",
+        "art"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費",
+      "district": "中西區",
+      "address": "香港上環干諾道中",
+      "transport_tip": "港鐵上環站出口",
+      "lat": 22.28317,
+      "lng": 114.15756,
+      "opening_hours": "請預先查詢",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲以上",
+      "is_limited": false,
+      "permanent_settled": true,
+      "start_date": "2026-12-17",
+      "end_date": null,
+      "image_url": null,
+      "summary": "香港青年會舉辦秋冬親子工作坊，提供手作體驗活動，透過創意藝術活動增進親子關係，學習綠色生活及環保手作技巧。",
+      "source_name": "UHK 港生活",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQVnA3RDEtX19RWHZFTVJEMWlOWl9ISlNsWXdqWlZsZ05pWFRIR25GTzJyaEtoR2x6SGdJWlFlMlREMDM0UjJIVU1vOHZGal9mb19GWWVwZGVSaFhUZHFPeDZvVUVleUZlb1hlRy1iekl3MU1Fc2FVZkxUZ2lqUkhqT1M2QmFIdDhwaGd6NW84MlV5MC1neFJNVlByczlYR3dsN1JZZWRPS1lsTFdqYTFHQ3d5cXZqOFlyZ2pLT2VvSEkwb19WX1JvMWJEWlNmUkVfQmQxcWVGVnNnMTVjeVBDT2QzcU5ibGJxZk0tMk1ocXZnLVBxd25OTTFoRGwxVVZkZlpRXzl3TjZRUVk1SGJIcGo0Z21rY0F5anV5LXJIWXhjVWtEdmowSEc3SExGbVFSQXlpM2YyTmQ0S3RLM19felhiUDJtbW1nNUlqYzEtMEl5R0h6eGVWNF8tSHlSUWFCcjNVWGJqUU5wSGNvUzAtNjQ3bjdteUUxcFE?oc=5",
+      "contact": {
+        "organizer": "香港青年會",
+        "booking_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQVnA3RDEtX19RWHZFTVJEMWlOWl9ISlNsWXdqWlZsZ05pWFRIR25GTzJyaEtoR2x6SGdJWlFlMlREMDM0UjJIVU1vOHZGal9mb19GWWVwZGVSaFhUZHFPeDZvVUVleUZlb1hlRy1iekl3MU1Fc2FVZkxUZ2lqUkhqT1M2QmFIdDhwaGd6NW84MlV5MC1neFJNVlByczlYR3dsN1JZZWRPS1lsTFdqYTFHQ3d5cXZqOFlyZ2pLT2VvSEkwb19WX1JvMWJEWlNmUkVfQmQxcWVGVnNnMTVjeVBDT2QzcU5ibGJxZk0tMk1ocXZnLVBxd25OTTFoRGwxVVZkZlpRXzl3TjZRUVk1SGJIcGo0Z21rY0F5anV5LXJIWXhjVWtEdmowSEc3SExGbVFSQXlpM2YyTmQ0S3RLM19felhiUDJtbW1nNUlqYzEtMEl5R0h6eGVWNF8tSHlSUWFCcjNVWGJqUU5wSGNvUzAtNjQ3bjdteUUxcFE?oc=5",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-17",
+      "_missing_runs": 0
+    },
+    {
       "id": "live-68c3c63b68",
       "venue_name": "香港非物質文化遺產中心",
       "title": "香港非遺工作坊：親手體驗傳統工藝",
@@ -3352,6 +3478,89 @@
       "contact": {
         "organizer": "非物質文化遺產辦事處",
         "booking_url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOdWNZdnpnQ21ZMlc4NlN1ZjVjWnA2bHp1RkUzYVNGLTN0SXExMXNqMkJ6X0Zxb0YybG8wb2JoZXBpQzJQRGhRWWg3RTd4alFZQjQtYkdCb3V6MHIxSGRxSHA0OFVtdUlRRG5UQ0dXZExrNEszVmlLaUNLYjlab21McldPeEdBNVY5Vm4xZFZxTWZlM0dnT3V5cVczaXdjN2ZWRmlwc3Njb2s1LTB5Y1R3TWFhRHJTVFJnekxxWXNhUUtKNEpsWm1WYVp3WjBLRU50X1pXUU14elRLaVd2OHQzdEJiM1pyRHRKeW9VU0xtOFNZRllyc2dSXzhrWndRdFNrbjJ0ZU9sQ1dVOGtpN1BQaERtMkNLTGxVTl9FYnlhTkFLOWUzbkRLS1QyRFFJX3JmdHZpc2lKN0hXTUE0VThYV0ZJazhFMmhvUExveFVMS3gwc0Qwbzg5MFRHV2QtclZoeWZJVFc0WVhyZUZ4ZGZPTGpkOTMzWTFCWVNFRnUyRGFRLXFjY3lLTDBqWjRGX3ZVekVuQ08yNWhXckwwMTktR3R5M0UzVUx2VGt0elNqdTNfV3BZSzEwM2d5cm1iLTFGaVNobGFCeEVpTW1GNkNLYm9YMFRvdV9fYVRKS196WWZVZEhKaUFocUQ0SzNyNVlIR1ZPa3pwN0RUbk5oLXA4SVoyTDU2dk44dnNtcVYxQUxHT19LeUREX1A0ZzEtT3d1SGZuSEZPWnI2a084SExPNXN0QllQNlpZV3BhaXN3Q2o2Sm5SOUMzYjBoWGZFTnV2WG9JcVZKa3dlQlgyWGpGa1dQTXVlNmk0TkQ3UDgxSnFtdXJNTzlycmMtSVExQnFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-17",
+      "_missing_runs": 1
+    },
+    {
+      "id": "live-3a3265caff",
+      "venue_name": "黃竹坑室內遊樂場",
+      "title": "黃竹坑3萬呎大型室內遊樂場：挑戰全港最長兒童忍者道",
+      "categories": [
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 150,
+      "price_text": "HK$150 起",
+      "district": "南區",
+      "address": "黃竹坑（鄰近黃竹坑港鐵站）",
+      "transport_tip": "黃竹坑站步行2分鐘",
+      "lat": 22.24976,
+      "lng": 114.17375,
+      "opening_hours": "10:00 - 20:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3-12歲",
+      "is_limited": false,
+      "permanent_settled": true,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "黃竹坑新開幕的3萬呎大型室內遊樂場，提供多元化的玩樂設施。最引人注目的是全港最長的兒童忍者障礙賽道，讓小朋友可以在安全的環境下挑戰體能，非常適合放電，是親子週末放電的最佳好去處。",
+      "source_name": "Oh!爸媽",
+      "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPX1hVUUU5SlJvRS1kNm1NZl9HTFA4SnBDOW5GRE5QS0E2UWVHOVREWE9WNk16Q08za0VlSURsZDhfd3YtbmU0Y1VLWXA4T2Nka1VJajhDVm9lZW54WEZ2UzlROG1SWU50SHFfN0M2cHBJLWlUOGRBLWM4ZzVaUGJCYnZUdXNMQ3dSU1VqTGJLWFhLSEU0UVdwNU9MeUdxTGdJV005Mm9vTTlyWUdGd3NJazVyQWl3SEpjV3FyVHRDZ1lieUtQZFA4cnRrRERzdXdfdGF2VU1nMnAtVlVyLUo1M2dJdXR3SzY1QjVCX25rTVBlUFpWZk5wcEU3bjF4SHY2YkxJZHdGZ0RyNU13LXBTZUtRcElXbkp2RjFfT3U5TWhWRUY0eGVB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": null,
+        "booking_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPX1hVUUU5SlJvRS1kNm1NZl9HTFA4SnBDOW5GRE5QS0E2UWVHOVREWE9WNk16Q08za0VlSURsZDhfd3YtbmU0Y1VLWXA4T2Nka1VJajhDVm9lZW54WEZ2UzlROG1SWU50SHFfN0M2cHBJLWlUOGRBLWM4ZzVaUGJCYnZUdXNMQ3dSU1VqTGJLWFhLSEU0UVdwNU9MeUdxTGdJV005Mm9vTTlyWUdGd3NJazVyQWl3SEpjV3FyVHRDZ1lieUtQZFA4cnRrRERzdXdfdGF2VU1nMnAtVlVyLUo1M2dJdXR3SzY1QjVCX25rTVBlUFpWZk5wcEU3bjF4SHY2YkxJZHdGZ0RyNU13LXBTZUtRcElXbkp2RjFfT3U5TWhWRUY0eGVB?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-17",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-1fb1216aed",
+      "venue_name": "香港文物探知館",
+      "title": "《見龍在田 • 聖誕悠藝日》恐龍工作坊",
+      "categories": [
+        "art",
+        "exhibition"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場",
+      "district": "油尖旺區",
+      "address": "九龍尖沙咀海防道九龍公園",
+      "transport_tip": "尖沙咀站A1出口",
+      "lat": 22.30135,
+      "lng": 114.16771,
+      "opening_hours": "請參考活動具體排程",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲以上",
+      "is_limited": true,
+      "permanent_settled": false,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "香港文物探知館舉辦《見龍在田 • 聖誕悠藝日》，帶來恐龍工作坊、聖誕音樂會及魔術表演，讓家長與小朋友在假期共同參與文化體驗，享受充滿藝術氣息的聖誕氛圍。",
+      "source_name": "etnet 經濟通",
+      "source_url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOSHU2MFZWbHE2cVNsN2JEYV9pTDhyRFRtWEZvVzhxVDRUUjJaYzFuZV9CYW43clF6SFZGemhJY0ZfN1ViWXdEYmxBdzVpOG43bHVQMXF3N0FrTDJGV3owcHJpcHZYUDR4aWxYMlFYU2NHOWdOejJ2aFdvZVlpVkxXMG5jRndndTlUVG1qUTE3SXE1UV9FVGhjaXFfTUFiVDF5MDJ6QUw2RWxZNEt1YlhKZllMWWlnU25sQ3R1eWJkRTUyQ2tFZDJ3SmZ2QTFsT1p5OHZZX1o5OVAtSGR0UG1aR0R2SVM5MkUzOFc1VjVmWXFkT2RwTUFLWHlaOXpEUXZZNDlrMVJ1ODc2YzJiT3VZeGx5NU9Db09oREJjT3c1bGhsbXRlSVNMT0pKNUo1S1BtLXpSdE0walN5aTRGaEpHYlRKa2lxN1pHMlVwVEd0MzdWZkgzUkNsb1ktQk1jbjlCQUpfZm5jdUR0UnlrempSVmo1b2RZS21mQzlpSnpEZGlsS0hwaFhXQTRxekpFeGdTazhmV3M1d3RZR1ppakxpUmFwNDg1OTNtSGlEc2VQelhfX2NQWWdaVV9haXVvSFVDMFEwWU15eUZHNzRQWHBZOXN3X29qajVDRnl3SzlWRzR6YmRDM2stMW50VjR6TlJhbFhVYXBZS21GeDUxVTkzdU9UT3JvNHVKNlBpYUFjSDM5Z1l1OE5QSzYyQVJXM1djLW1jbGFQYWotcmlkc0ltXzRJd1FJWWJoR1M0b0JOdlVwdEtiVXlJcDBDakZXeXFMTG1xRGk0REFLbmZMaWdvSzJqT1VuanBiUVVTckVlSGxBVVJoNWw5VFpnSER0WXI3OGVwQmJSV2dMemxzTENpSFBHb2xpUm5VbDJOQ1hLdk5lckUxTXhHaWFiQ2g?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "香港文物探知館",
+        "booking_url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOSHU2MFZWbHE2cVNsN2JEYV9pTDhyRFRtWEZvVzhxVDRUUjJaYzFuZV9CYW43clF6SFZGemhJY0ZfN1ViWXdEYmxBdzVpOG43bHVQMXF3N0FrTDJGV3owcHJpcHZYUDR4aWxYMlFYU2NHOWdOejJ2aFdvZVlpVkxXMG5jRndndTlUVG1qUTE3SXE1UV9FVGhjaXFfTUFiVDF5MDJ6QUw2RWxZNEt1YlhKZllMWWlnU25sQ3R1eWJkRTUyQ2tFZDJ3SmZ2QTFsT1p5OHZZX1o5OVAtSGR0UG1aR0R2SVM5MkUzOFc1VjVmWXFkT2RwTUFLWHlaOXpEUXZZNDlrMVJ1ODc2YzJiT3VZeGx5NU9Db09oREJjT3c1bGhsbXRlSVNMT0pKNUo1S1BtLXpSdE0walN5aTRGaEpHYlRKa2lxN1pHMlVwVEd0MzdWZkgzUkNsb1ktQk1jbjlCQUpfZm5jdUR0UnlrempSVmo1b2RZS21mQzlpSnpEZGlsS0hwaFhXQTRxekpFeGdTazhmV3M1d3RZR1ppakxpUmFwNDg1OTNtSGlEc2VQelhfX2NQWWdaVV9haXVvSFVDMFEwWU15eUZHNzRQWHBZOXN3X29qajVDRnl3SzlWRzR6YmRDM2stMW50VjR6TlJhbFhVYXBZS21GeDUxVTkzdU9UT3JvNHVKNlBpYUFjSDM5Z1l1OE5QSzYyQVJXM1djLW1jbGFQYWotcmlkc0ltXzRJd1FJWWJoR1M0b0JOdlVwdEtiVXlJcDBDakZXeXFMTG1xRGk0REFLbmZMaWdvSzJqT1VuanBiUVVTckVlSGxBVVJoNWw5VFpnSER0WXI3OGVwQmJSV2dMemxzTENpSFBHb2xpUm5VbDJOQ1hLdk5lckUxTXhHaWFiQ2g?oc=5&hl=en-US&gl=US&ceid=US:en",
         "phone": null,
         "whatsapp": null,
         "facebook": null,
@@ -3442,48 +3651,6 @@
       },
       "created_at": "2026-12-16",
       "_missing_runs": 0
-    },
-    {
-      "id": "live-acf765f5df",
-      "venue_name": "Childlike / Kingdom",
-      "title": "荃灣Childlike與屯門Kingdom室內遊樂場快閃優惠",
-      "categories": [
-        "playroom"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 9,
-      "price_text": "低至$9起 / 買一送一",
-      "district": "荃灣區",
-      "address": "荃灣及屯門室內遊樂場",
-      "transport_tip": "近港鐵站",
-      "lat": 22.33945,
-      "lng": 114.15753,
-      "opening_hours": "星期一至日 10:00 - 20:00",
-      "age_groups": [
-        "0-2",
-        "3-6",
-        "6+"
-      ],
-      "age_text": "1-12歲",
-      "is_limited": true,
-      "permanent_settled": false,
-      "start_date": null,
-      "end_date": null,
-      "image_url": null,
-      "summary": "兩大室內遊樂場推出快閃優惠，荃灣Childlike可坐鴨仔船，屯門Kingdom設充氣城堡，門票低至$9或買一送一，極具吸引力。",
-      "source_name": "星島頭條",
-      "source_url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOZ24tS2hhdW10MXNiM29FVVJic2xmeE5BSXhwZnZmQWJhSWpKb01Ual9lVzN1ZWRGTlJlZ3ZxZ19KbVRfaXBHcEM5NzNnZ0RYNjhtb1MxWXJ5M3hRd3h5ZWdOQTNtQXM4SWs1TUJ4QUc4UnBJc0R4R2pja1RGX1NQaTMtMmxpQ1BwQTgtUGd0NmNITHJsZ2RDekN5WWQzd3g5cmtuV1ZacTRQT24xUnRSZFd3THAweVl4X0doZGtPeU5Ec19SOEpXZjJ6X1lIaUxTWXhLX09xUjNGeE5SaVUzUjhZeXhNVVROTExCd21NZEVManZpd1I1WjV6MklFaUpEU3NsbXl3M24xRVRTS2hQQWppeEh2T2FWMUJ4c1pGc2FxNEV2cEpVcThxaFM2M2YydjRlTlhtT1IwWTZZSDVCTlRzeUlRWVJIZURXdzJXVXJJMmJrakd5dVJrRUxNcm9YMTNYaWxBb1kwVGRpQlJMbGVZM09zTHJWX005d3lSNFlBNzhRRlE3NXBIbkJEaHBQaVZ4T1cwNDA4RUhOcjc2SmdTdzVfdlNiXy1sclFzdnl0ZzlpdjQ1ODhpSm1xMngyNHBQVDVBTEN2dmtXSXRRZk44NXljSDBvaXZkT3hraVBBRVEzdnp1dFpRcGxRVmRDbmZVOUFqeW54TWhYR0lIVS15ZHVhazhyajBDTGQ2Y3pLLUU4dDhyV2xnSWNhdmZrdTA5UWxGZnFvUnhGYWdsTnlOcW9yRlMxVnBCV0Z2emVsOUljWUs4aA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "contact": {
-        "organizer": "Childlike / Kingdom",
-        "booking_url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOZ24tS2hhdW10MXNiM29FVVJic2xmeE5BSXhwZnZmQWJhSWpKb01Ual9lVzN1ZWRGTlJlZ3ZxZ19KbVRfaXBHcEM5NzNnZ0RYNjhtb1MxWXJ5M3hRd3h5ZWdOQTNtQXM4SWs1TUJ4QUc4UnBJc0R4R2pja1RGX1NQaTMtMmxpQ1BwQTgtUGd0NmNITHJsZ2RDekN5WWQzd3g5cmtuV1ZacTRQT24xUnRSZFd3THAweVl4X0doZGtPeU5Ec19SOEpXZjJ6X1lIaUxTWXhLX09xUjNGeE5SaVUzUjhZeXhNVVROTExCd21NZEVManZpd1I1WjV6MklFaUpEU3NsbXl3M24xRVRTS2hQQWppeEh2T2FWMUJ4c1pGc2FxNEV2cEpVcThxaFM2M2YydjRlTlhtT1IwWTZZSDVCTlRzeUlRWVJIZURXdzJXVXJJMmJrakd5dVJrRUxNcm9YMTNYaWxBb1kwVGRpQlJMbGVZM09zTHJWX005d3lSNFlBNzhRRlE3NXBIbkJEaHBQaVZ4T1cwNDA4RUhOcjc2SmdTdzVfdlNiXy1sclFzdnl0ZzlpdjQ1ODhpSm1xMngyNHBQVDVBTEN2dmtXSXRRZk44NXljSDBvaXZkT3hraVBBRVEzdnp1dFpRcGxRVmRDbmZVOUFqeW54TWhYR0lIVS15ZHVhazhyajBDTGQ2Y3pLLUU4dDhyV2xnSWNhdmZrdTA5UWxGZnFvUnhGYWdsTnlOcW9yRlMxVnBCV0Z2emVsOUljWUs4aA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-15",
-      "_missing_runs": 2
     },
     {
       "id": "live-e49d5aa1bb",
@@ -3854,7 +4021,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-3e32ba6d1a",
@@ -3894,7 +4061,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 2
+      "_missing_runs": 0
     },
     {
       "id": "live-34abf8fda6",

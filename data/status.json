@@ -1,23 +1,23 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-17 05:55:46 HKT",
+  "last_run_hkt": "2026-12-17 20:47:48 HKT",
   "next_run_hkt": "2026-12-18 05:17:00 HKT",
-  "duration_sec": 363.5,
-  "dead_links_removed": 22,
-  "expired_removed_backend": 2,
+  "duration_sec": 415.6,
+  "dead_links_removed": 21,
+  "expired_removed_backend": 1,
   "political_blocked": 0,
-  "photos_resolved": 5,
+  "photos_resolved": 6,
   "photos_borrowed": 0,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-120b)",
+    "active_provider": "Google AI Studio (gemini-3.1-flash-lite) + Groq (openai/gpt-oss-120b)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio (gemini-3.5-flash-lite)",
+        "name": "Google AI Studio (gemini-3.1-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 1889,
+        "latency_ms": 1897,
         "ok_count": 4,
         "error": null
       },
@@ -25,7 +25,7 @@
         "name": "Groq (openai/gpt-oss-120b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 4300,
+        "latency_ms": 4610,
         "ok_count": 3,
         "error": null
       },
@@ -38,8 +38,8 @@
         "error": null
       }
     ],
-    "items_cleaned": 1,
-    "geocoded_ok": 1,
+    "items_cleaned": 5,
+    "geocoded_ok": 5,
     "geocoder": "香港地政總署 ALS API"
   },
   "closure_alerts": [
@@ -111,8 +111,8 @@
       "name": "新假期香港好去處",
       "type": "香港生活網媒分類 RSS",
       "status": "ok",
-      "fetched": 4,
-      "message": "HTTP 200 OK（抓到 4 條候補）"
+      "fetched": 5,
+      "message": "HTTP 200 OK（抓到 5 條候補）"
     },
     {
       "name": "香港親子餐廳情報",
