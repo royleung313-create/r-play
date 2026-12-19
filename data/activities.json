@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-19T05:52:15+08:00",
+  "updated_at": "2026-12-20T05:48:12+08:00",
   "items": [
+    {
+      "id": "live-63e11c37ac",
+      "venue_name": "1881 Heritage",
+      "title": "尖沙咀1881巨型音樂盒 浪漫燈光騷與飄雪打卡",
+      "categories": [
+        "exhibition"
+      ],
+      "indoor_outdoor": "outdoor",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費參觀",
+      "district": "油尖旺區",
+      "address": "尖沙咀廣東道2A號1881 Heritage",
+      "transport_tip": "港鐵尖沙咀站 L5 出口步行約 5 分鐘",
+      "lat": 22.29579,
+      "lng": 114.16993,
+      "opening_hours": "每晚 18:00 開始（逢正點及半點播放）",
+      "age_groups": [
+        "0-2",
+        "3-6",
+        "6+"
+      ],
+      "age_text": "全齡適合",
+      "is_limited": true,
+      "permanent_settled": false,
+      "start_date": "2026-12-17",
+      "end_date": "2027-02-15",
+      "image_url": "https://imgs.weekendhk.com/wp-content/uploads/2026/12/ray-3_19232299046b268c97bfc40.png",
+      "summary": "尖沙咀1881今個冬天擺放巨型音樂盒「棋局綻開」，每晚舉行精緻燈光秀及石牆落雪效果，是親子拍照打卡的絕佳去處。",
+      "source_name": "新假期香港好去處",
+      "source_url": "https://www.weekendhk.com/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/1881%E5%B7%A8%E5%9E%8B%E9%9F%B3%E6%A8%82%E7%9B%92%E4%BA%AE%E7%87%88-3564899/",
+      "contact": {
+        "organizer": "1881 Heritage",
+        "booking_url": "https://www.weekendhk.com/%E9%A6%99%E6%B8%AF%E5%A5%BD%E5%8E%BB%E8%99%95/1881%E5%B7%A8%E5%9E%8B%E9%9F%B3%E6%A8%82%E7%9B%92%E4%BA%AE%E7%87%88-3564899/",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-20",
+      "_missing_runs": 0
+    },
+    {
+      "id": "live-259d81ca91",
+      "venue_name": "建造業零碳天地",
+      "title": "九龍灣零碳天地聖誕精靈村 免費STEAM工作坊",
+      "categories": [
+        "diy",
+        "exhibition"
+      ],
+      "indoor_outdoor": "both",
+      "price_type": "free",
+      "price_min": 0,
+      "price_text": "免費入場及參與工作坊",
+      "district": "觀塘區",
+      "address": "九龍灣常怡道8號建造業零碳天地",
+      "transport_tip": "港鐵九龍灣站 A 出口步行約 10 分鐘",
+      "lat": 22.32121,
+      "lng": 114.20817,
+      "opening_hours": "10:00 - 20:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3-12歲及家長",
+      "is_limited": true,
+      "permanent_settled": false,
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-03",
+      "image_url": "https://imgs.sundaykiss.com/wp-content/uploads/2026/12/8_11026614646b26365eb21b1.jpg",
+      "summary": "九龍灣零碳天地化身聖誕精靈村，特設10項免費建造業與STEAM工作坊，包括砌馬賽克及遙控挖掘機體驗，讓小朋友開心過節。",
+      "source_name": "Sunday Kiss 親子好去處",
+      "source_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%81%96%E8%AA%95-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E9%9B%B6%E7%A2%B3%E5%A4%A9%E5%9C%B0-2467264/",
+      "contact": {
+        "organizer": "發展局與建造業議會",
+        "booking_url": "https://www.sundaykiss.com/%E8%A6%AA%E5%AD%90%E5%A5%BD%E5%8E%BB%E8%99%95/%E8%81%96%E8%AA%95-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E9%9B%B6%E7%A2%B3%E5%A4%A9%E5%9C%B0-2467264/",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-20",
+      "_missing_runs": 0
+    },
     {
       "id": "live-d31234e638",
       "venue_name": "啟德體育園",
@@ -167,7 +251,7 @@
         "instagram": null
       },
       "created_at": "2026-12-18",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-d26c89b870",
@@ -251,7 +335,7 @@
         "instagram": null
       },
       "created_at": "2026-12-15",
-      "_missing_runs": 0
+      "_missing_runs": 1
     },
     {
       "id": "live-bea9b3f8d3",
@@ -418,7 +502,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "eg-zero-carbon-park",
@@ -459,7 +543,7 @@
         "facebook": "https://www.facebook.com/CICZeroCarbonPark/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-yuenlong-park",
@@ -499,7 +583,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-yoho-mall",
@@ -541,7 +625,7 @@
         "facebook": "https://www.facebook.com/YOHOMALLHK/",
         "instagram": "yohomallhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-whitehead-bbq",
@@ -582,7 +666,7 @@
         "facebook": "https://www.facebook.com/whiteheadbbq/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-wetland-park",
@@ -624,7 +708,7 @@
         "facebook": "https://www.facebook.com/hongkongwetlandpark/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-westk-art-park",
@@ -665,7 +749,7 @@
         "facebook": "https://www.facebook.com/westkowloon/",
         "instagram": "westk.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-wanchai-harbourchill",
@@ -706,7 +790,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-victoria-park",
@@ -746,7 +830,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-velodrome-park-tko",
@@ -786,7 +870,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tuen-mun-park",
@@ -826,7 +910,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tsuen-wan-park",
@@ -866,7 +950,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-the-mills",
@@ -908,7 +992,7 @@
         "facebook": "https://www.facebook.com/themillshk/",
         "instagram": "themills_hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-taipo-waterfront-park",
@@ -948,7 +1032,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-taipo-arts-centre",
@@ -988,7 +1072,7 @@
         "facebook": "https://www.facebook.com/TaiPoArtsCentre/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tai-tong-ecopark",
@@ -1029,7 +1113,7 @@
         "facebook": "https://www.facebook.com/TaiTongOrganicEcoPark/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tai-o-boats",
@@ -1070,7 +1154,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tai-kwun",
@@ -1110,7 +1194,7 @@
         "facebook": "https://www.facebook.com/taikwun.hk/",
         "instagram": "taikwun.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-super-sports-park",
@@ -1149,7 +1233,7 @@
         "facebook": "https://www.facebook.com/SuperSportsParkHK/",
         "instagram": "supersportspark"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-snoopy-world-shatin",
@@ -1190,7 +1274,7 @@
         "facebook": "https://www.facebook.com/newtownplaza/",
         "instagram": "newtownplazahk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-salted-pig",
@@ -1231,7 +1315,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-goldcoast-lagoon",
@@ -1271,7 +1355,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-feast-east",
@@ -1311,7 +1395,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-pmq-central",
@@ -1352,7 +1436,7 @@
         "facebook": "https://www.facebook.com/PMQHK/",
         "instagram": "pmqhkdesign"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-sooper-yoo",
@@ -1391,7 +1475,7 @@
         "facebook": "https://www.facebook.com/sooperyoohk/",
         "instagram": "sooperyoo"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-ryze-hk",
@@ -1430,7 +1514,7 @@
         "facebook": "https://www.facebook.com/ryzehongkong/",
         "instagram": "ryzehongkong"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-powerplay-d2",
@@ -1469,7 +1553,7 @@
         "facebook": "https://www.facebook.com/PowerPlayArenaHK/",
         "instagram": "powerplayarena"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-namco-tmtplaza",
@@ -1508,7 +1592,7 @@
         "facebook": "https://www.facebook.com/namco.hk/",
         "instagram": "namco.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-namco-telford",
@@ -1547,7 +1631,7 @@
         "facebook": "https://www.facebook.com/namco.hk/",
         "instagram": "namco.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-namco-langham",
@@ -1586,7 +1670,7 @@
         "facebook": "https://www.facebook.com/namco.hk/",
         "instagram": "namco.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-lohas-rink",
@@ -1625,7 +1709,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-kiztopia-hopewell",
@@ -1665,7 +1749,7 @@
         "facebook": "https://www.facebook.com/kiztopiahk/",
         "instagram": "kiztopiahk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-hkcdm-northpoint",
@@ -1706,7 +1790,7 @@
         "facebook": "https://www.facebook.com/HKCDM/",
         "instagram": "hkcdm"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-bimbo-pp",
@@ -1745,7 +1829,7 @@
         "facebook": null,
         "instagram": "bimboconcept"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-park-ngongping360",
@@ -1786,7 +1870,7 @@
         "facebook": "https://www.facebook.com/np360/",
         "instagram": "np360hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-park-hk-wheel",
@@ -1827,7 +1911,7 @@
         "facebook": "https://www.facebook.com/hkowofficial/",
         "instagram": "hkowofficial"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-olympian-city",
@@ -1868,7 +1952,7 @@
         "facebook": "https://www.facebook.com/OlympianCity/",
         "instagram": "olympiancity"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ocean-park",
@@ -1909,7 +1993,7 @@
         "facebook": "https://www.facebook.com/hkoceanpark/",
         "instagram": "hkoceanpark"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-noahs-ark",
@@ -1951,7 +2035,7 @@
         "facebook": "https://www.facebook.com/noahsarkhk/",
         "instagram": "noahsarkhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-nina-park",
@@ -1992,7 +2076,7 @@
         "facebook": "https://www.facebook.com/NinaParkHK/",
         "instagram": "ninaparkhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-namco-asobi-park",
@@ -2031,7 +2115,7 @@
         "facebook": "https://www.facebook.com/namco.hk/",
         "instagram": "namco.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ma-on-shan-park",
@@ -2071,7 +2155,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-lions-nature-edu",
@@ -2112,7 +2196,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-legoland-hk",
@@ -2152,7 +2236,7 @@
         "facebook": "https://www.facebook.com/ldchongkong/",
         "instagram": "ldchongkong"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-lamma-fisherfolk",
@@ -2192,7 +2276,7 @@
         "facebook": "https://www.facebook.com/LammaFisherfolksVillage/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-lake-egret-bbq",
@@ -2233,7 +2317,7 @@
         "facebook": "https://www.facebook.com/LakeEgretNaturePark/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kiztopia-shatin",
@@ -2273,7 +2357,7 @@
         "facebook": "https://www.facebook.com/kiztopiahk/",
         "instagram": "kiztopiahk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kai-tak-station-square",
@@ -2313,7 +2397,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kadoorie-farm",
@@ -2354,7 +2438,7 @@
         "facebook": "https://www.facebook.com/kadooriefarmandbotanicgarden/",
         "instagram": "kadooriefarm"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jti-culture-park",
@@ -2395,7 +2479,7 @@
         "facebook": "https://www.facebook.com/JaoTsungIAcademy/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jordan-valley-park",
@@ -2435,7 +2519,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jccac-shekkipmei",
@@ -2475,7 +2559,7 @@
         "facebook": "https://www.facebook.com/jccacpage/",
         "instagram": "jccachk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-zoo-botanical",
@@ -2516,7 +2600,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-space-museum",
@@ -2555,7 +2639,7 @@
         "facebook": "https://www.facebook.com/hkspacem/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-science-museum",
@@ -2596,7 +2680,7 @@
         "facebook": "https://www.facebook.com/hksciencemuseum/",
         "instagram": "hksciencemuseum"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-railway-museum",
@@ -2637,7 +2721,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-park-playground",
@@ -2677,7 +2761,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-maritime-museum",
@@ -2717,7 +2801,7 @@
         "facebook": "https://www.facebook.com/HKMaritimeMuseum/",
         "instagram": "hkmaritimemuseum"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-heritage-museum",
@@ -2758,7 +2842,7 @@
         "facebook": "https://www.facebook.com/hkheritagemuseum/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-hk-disneyland",
@@ -2798,7 +2882,7 @@
         "facebook": "https://www.facebook.com/disneyland.hk/",
         "instagram": "hkdisneyland"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-harbour-city-kidX",
@@ -2839,7 +2923,7 @@
         "facebook": "https://www.facebook.com/HarbourCity/",
         "instagram": "harbourcity"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-golden-beach",
@@ -2880,7 +2964,7 @@
         "facebook": "https://www.facebook.com/GoldCoastPiazza/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-fireboat-alexander",
@@ -2921,7 +3005,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-epicland-db",
@@ -2961,7 +3045,7 @@
         "facebook": "https://www.facebook.com/epiclandhk/",
         "instagram": "epiclandhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-edu-yakult-taipo",
@@ -3001,7 +3085,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-east-point-city",
@@ -3042,7 +3126,7 @@
         "facebook": "https://www.facebook.com/EastPointCity/",
         "instagram": "eastpointcity"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-dpark-tsuen-wan",
@@ -3083,7 +3167,7 @@
         "facebook": "https://www.facebook.com/dparkhk/",
         "instagram": "dparkhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-donut-playhouse",
@@ -3122,7 +3206,7 @@
         "facebook": "https://www.facebook.com/K11MUSEA/",
         "instagram": "k11musea"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-city-gallery-central",
@@ -3161,7 +3245,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cha-kwo-ling-promenade",
@@ -3201,7 +3285,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-central-market",
@@ -3242,7 +3326,7 @@
         "facebook": "https://www.facebook.com/CentralMarketHK/",
         "instagram": "centralmarkethk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cattle-depot",
@@ -3283,7 +3367,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-bouncetopia-airside",
@@ -3322,7 +3406,7 @@
         "facebook": "https://www.facebook.com/kiztopiahk/",
         "instagram": "kiztopiahk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-bbq-taimeituk-carnival",
@@ -3363,7 +3447,7 @@
         "facebook": "https://www.facebook.com/bbqpartyhk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-airside-kaitak",
@@ -3398,13 +3482,13 @@
       "source_url": "https://www.airside.com.hk/",
       "contact": {
         "organizer": "AIRSIDE",
-        "booking_url": "https://www.airside.com.hk/",
+        "booking_url": null,
         "phone": "2117 2368",
         "whatsapp": null,
         "facebook": "https://www.facebook.com/AIRSIDEHK/",
         "instagram": "airsidehk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-aberdeen-sampan",
@@ -3445,7 +3529,48 @@
         "facebook": "https://www.facebook.com/aberdeen1773/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
+    },
+    {
+      "id": "live-76567bdeb6",
+      "venue_name": "歡樂天地",
+      "title": "九龍灣歡樂天地親子遊樂好去處",
+      "categories": [
+        "playroom"
+      ],
+      "indoor_outdoor": "indoor",
+      "price_type": "paid",
+      "price_min": 100,
+      "price_text": "按遊戲收費",
+      "district": "觀塘區",
+      "address": "九龍灣九龍灣常悅道企業廣場",
+      "transport_tip": "港鐵九龍灣站 A 出口",
+      "lat": 22.32203,
+      "lng": 114.20786,
+      "opening_hours": "星期一至日 10:00 - 22:00",
+      "age_groups": [
+        "3-6",
+        "6+"
+      ],
+      "age_text": "3歲或以上",
+      "is_limited": false,
+      "permanent_settled": true,
+      "start_date": null,
+      "end_date": null,
+      "image_url": null,
+      "summary": "重溫童年回憶！九龍灣歡樂天地設有各款經典及全新遊戲機、VR體驗及攤位遊戲，最適合一家大細周末去玩樂放電，度過歡樂時光。",
+      "source_name": "U Lifestyle",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOeFBGOWRsRm90QkFVQTN4QVhMQk1fTi1CeGtoOTcyRVkzaE9ha2xob0ZnNURDd0R5R3U1N0EyZ1RjY1MwV2ZuSDd0Q0k0TGRYSVJkbXk4T0U0MC1PV1NnMVQwN2JpZFE5T1o4eG9icTN5WU1GYmZSZElHdW5sUHhSVHJQeW9zc1FtLUN6dnJFRlUtLWRXaXpiWVo0aTFIbmRZZDdMYmhtYTdvNUlhd2psYUpTQ0NPNVA3a05hVTBmWUY5a2djRXdXZkM4WXRyQUhSb0Q4N1Y2YWM1WVpTOGM5VUx1LVZCTHBUekRqR0ZpRHFFNUgwTENYMjZ1YVV6TzFVZEdfeVdOd3VHVV9UWlM4dzkzUjR1RmNVSHFrLVh1Z2FqZXpCOTlId0xDYWUxWGVnd3ZHU2NJV3hEdW1ITjFMS29XSmVsdlpyX1FCbnM3M250SEZIMmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contact": {
+        "organizer": "歡樂天地",
+        "booking_url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOeFBGOWRsRm90QkFVQTN4QVhMQk1fTi1CeGtoOTcyRVkzaE9ha2xob0ZnNURDd0R5R3U1N0EyZ1RjY1MwV2ZuSDd0Q0k0TGRYSVJkbXk4T0U0MC1PV1NnMVQwN2JpZFE5T1o4eG9icTN5WU1GYmZSZElHdW5sUHhSVHJQeW9zc1FtLUN6dnJFRlUtLWRXaXpiWVo0aTFIbmRZZDdMYmhtYTdvNUlhd2psYUpTQ0NPNVA3a05hVTBmWUY5a2djRXdXZkM4WXRyQUhSb0Q4N1Y2YWM1WVpTOGM5VUx1LVZCTHBUekRqR0ZpRHFFNUgwTENYMjZ1YVV6TzFVZEdfeVdOd3VHVV9UWlM4dzkzUjR1RmNVSHFrLVh1Z2FqZXpCOTlId0xDYWUxWGVnd3ZHU2NJV3hEdW1ITjFMS29XSmVsdlpyX1FCbnM3M250SEZIMmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "phone": null,
+        "whatsapp": null,
+        "facebook": null,
+        "instagram": null
+      },
+      "created_at": "2026-12-20",
+      "_missing_runs": 0
     },
     {
       "id": "live-daead16607",
@@ -3486,7 +3611,7 @@
         "instagram": null
       },
       "created_at": "2026-12-18",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-e814b92509",
@@ -3948,47 +4073,6 @@
       "_missing_runs": 0
     },
     {
-      "id": "live-ccb73ee56a",
-      "venue_name": "100FUN 樂滿紛激",
-      "title": "100FUN 10,000呎室內兒童遊樂場",
-      "categories": [
-        "playroom"
-      ],
-      "indoor_outdoor": "indoor",
-      "price_type": "paid",
-      "price_min": 7,
-      "price_text": "HK$7 起",
-      "district": "荃灣區",
-      "address": "荃灣海濱花園",
-      "transport_tip": "荃灣站 A 出口步行約5分鐘",
-      "lat": 22.36286,
-      "lng": 114.11433,
-      "opening_hours": "10:00-20:00",
-      "age_groups": [
-        "3-6",
-        "6+"
-      ],
-      "age_text": "3-12歲",
-      "is_limited": true,
-      "permanent_settled": false,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-31",
-      "image_url": null,
-      "summary": "100FUN 佔地10,000呎的室內主題遊樂場，提供滑梯、球池及互動設施，適合全家同玩，成人與兒童套票僅HK$7起，歡迎即日預訂。",
-      "source_name": "Oh!爸媽",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNT1h6RXNGUERJcm5ZZWRvT0lEcnZ0NDBna21zQ2E2OEVSeFZESTVseTViRkhBbWxnZVNnMXVTNjk1ekJPTU9mYTdPOENuTjYyRl91YlJSWkx6TG5iRUxrcDlkdWItSU42NGFrdVpSaGdmQnVtWG82ajhNN19aTll5bzdwTGs5aWNhLW9QUWI1WS11Z05wbTZJcmtvWDVTRVFIQl9UWnhjV09pbWtkM09GcmdZUXpnRTVXdG4tT3JGZDNIVllDLUJPeW9vNkZwWU5FQzBfNHdOYkJiWi1Qc25NcVo3WlJrUDEwOXkyVWRpVHV1NU9iME9aeUFaR0g0anF5UVoteWVfSjRRRS1aaE5sWGJKbTlwWGRGYnBVc1ZYNXpOelFKTEk5Y3hUS0dBMW00UEttWVYtU0ZQdlNKakVXbU1HOVNYOWUxZFhHenF1anZBcjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "contact": {
-        "organizer": "100FUN",
-        "booking_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNT1h6RXNGUERJcm5ZZWRvT0lEcnZ0NDBna21zQ2E2OEVSeFZESTVseTViRkhBbWxnZVNnMXVTNjk1ekJPTU9mYTdPOENuTjYyRl91YlJSWkx6TG5iRUxrcDlkdWItSU42NGFrdVpSaGdmQnVtWG82ajhNN19aTll5bzdwTGs5aWNhLW9QUWI1WS11Z05wbTZJcmtvWDVTRVFIQl9UWnhjV09pbWtkM09GcmdZUXpnRTVXdG4tT3JGZDNIVllDLUJPeW9vNkZwWU5FQzBfNHdOYkJiWi1Qc25NcVo3WlJrUDEwOXkyVWRpVHV1NU9iME9aeUFaR0g0anF5UVoteWVfSjRRRS1aaE5sWGJKbTlwWGRGYnBVc1ZYNXpOelFKTEk5Y3hUS0dBMW00UEttWVYtU0ZQdlNKakVXbU1HOVNYOWUxZFhHenF1anZBcjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "phone": null,
-        "whatsapp": null,
-        "facebook": null,
-        "instagram": null
-      },
-      "created_at": "2026-12-12",
-      "_missing_runs": 2
-    },
-    {
       "id": "live-a68c5a4bf2",
       "venue_name": "香港迪士尼樂園",
       "title": "迪士尼樂園1日門票半價優惠 人均低至$305",
@@ -4148,7 +4232,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-34abf8fda6",
@@ -4232,7 +4316,7 @@
         "instagram": null
       },
       "created_at": "2026-12-12",
-      "_missing_runs": 1
+      "_missing_runs": 2
     },
     {
       "id": "live-126849b540",
@@ -4311,7 +4395,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tsw-green-world",
@@ -4352,7 +4436,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-the-wai-taiwai",
@@ -4393,7 +4477,7 @@
         "facebook": "https://www.facebook.com/TheWaiHK/",
         "instagram": "thewaihk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tai-po-old-farmer",
@@ -4433,7 +4517,7 @@
         "facebook": "https://www.facebook.com/oldfarmerorganicfarm/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-tai-mei-tuk-bbq",
@@ -4473,7 +4557,7 @@
         "facebook": "https://www.facebook.com/TaiMeiTukBBQKing/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-siu-lam-bbq",
@@ -4512,7 +4596,7 @@
         "facebook": "https://www.facebook.com/bbqbeach/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-sam-mun-tsai-raft",
@@ -4551,7 +4635,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-sai-yuen-cheung-chau",
@@ -4591,7 +4675,7 @@
         "facebook": "https://www.facebook.com/saiyuenfarm/",
         "instagram": "saiyuenfarm"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-subtle-island",
@@ -4630,7 +4714,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-shentang-tm",
@@ -4671,7 +4755,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-senye-chaiwan",
@@ -4713,7 +4797,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-qtime-cafe",
@@ -4754,7 +4838,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-pizzaexpress-stanley",
@@ -4794,7 +4878,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-origami-kaitak",
@@ -4835,7 +4919,7 @@
         "facebook": "https://www.facebook.com/origamikidscafe/",
         "instagram": "origamikidscafe"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-one-small-step",
@@ -4875,7 +4959,7 @@
         "facebook": null,
         "instagram": "onesmallstep.hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-mrtree-lck",
@@ -4915,7 +4999,7 @@
         "facebook": "https://www.facebook.com/Mr.Tree38HK/",
         "instagram": "mrtree38hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-mro-csw",
@@ -4955,7 +5039,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-momo-shatin",
@@ -4995,7 +5079,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-meokbang-kwuntong",
@@ -5036,7 +5120,7 @@
         "facebook": "https://www.facebook.com/meokbangkidzone/",
         "instagram": "meokbangkidzone"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-meokbang-dpark",
@@ -5077,7 +5161,7 @@
         "facebook": "https://www.facebook.com/meokbangkidzone/",
         "instagram": "meokbangkidzone"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-marina-oceanpark",
@@ -5118,7 +5202,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-jello-mellow",
@@ -5159,7 +5243,7 @@
         "facebook": "https://www.facebook.com/jelloandmellowhk/",
         "instagram": "jelloandmellowhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-hyatt-shatin",
@@ -5199,7 +5283,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-harvest-noahsark",
@@ -5239,7 +5323,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-fullerton-lighthouse",
@@ -5279,7 +5363,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-farmhouse-northpoint",
@@ -5319,7 +5403,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-enchanted-disney",
@@ -5359,7 +5443,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-donut-cafe-k11",
@@ -5400,7 +5484,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-crowne-tko",
@@ -5440,7 +5524,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-cafe-med-megabox",
@@ -5480,7 +5564,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-billow-lakeegret",
@@ -5520,7 +5604,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-bigbay-kerry",
@@ -5560,7 +5644,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-rest-aubergedb-cafe",
@@ -5600,7 +5684,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-pineapple-land",
@@ -5641,7 +5725,7 @@
         "facebook": "https://www.facebook.com/gogreenlife.hk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-wondervalley-csw",
@@ -5681,7 +5765,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-triangle-plus",
@@ -5720,7 +5804,7 @@
         "facebook": "https://www.facebook.com/triangleplushk/",
         "instagram": "triangleplushk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-real-expert-tm",
@@ -5760,7 +5844,7 @@
         "facebook": "https://www.facebook.com/realexpertplayhouse/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-real-expert-cwb",
@@ -5800,7 +5884,7 @@
         "facebook": "https://www.facebook.com/realexpertplayhouse/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-nobinobi-yt",
@@ -5840,7 +5924,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-monopoly-peak",
@@ -5880,7 +5964,7 @@
         "facebook": "https://www.facebook.com/MonopolyDreamsHK/",
         "instagram": "monopolydreamshk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-lcsd-tsingyi",
@@ -5920,7 +6004,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-lcsd-tkl",
@@ -5960,7 +6044,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-lcsd-pingshan",
@@ -6000,7 +6084,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-lcsd-hkpark",
@@ -6040,7 +6124,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-explorers-fullerton",
@@ -6080,7 +6164,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-e3club-megabox",
@@ -6120,7 +6204,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-cityplaza-ice",
@@ -6159,7 +6243,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-chill-kids-club",
@@ -6199,7 +6283,7 @@
         "facebook": "https://www.facebook.com/chillkidsclubhk/",
         "instagram": "chillkidsclub"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-childlike-dpark",
@@ -6239,7 +6323,7 @@
         "facebook": "https://www.facebook.com/childlikehk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-big-things",
@@ -6279,7 +6363,7 @@
         "facebook": "https://www.facebook.com/thebigthingshk/",
         "instagram": "thebigthingshk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-ph-100fun-lamtin",
@@ -6319,7 +6403,7 @@
         "facebook": "https://www.facebook.com/100FUNHK/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-lung-kwu-tan-bbq",
@@ -6360,7 +6444,7 @@
         "facebook": "https://www.facebook.com/lungkwutanbbq/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-long-ping-strawberry",
@@ -6400,7 +6484,7 @@
         "facebook": "https://www.facebook.com/lpsb.hk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kau-sai-wan-raft",
@@ -6440,7 +6524,7 @@
         "facebook": "https://www.facebook.com/kausaiwanfishing/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kamtin-red-brick",
@@ -6481,7 +6565,7 @@
         "facebook": "https://www.facebook.com/RedBrickHouseKamTin/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-kamtin-country-club",
@@ -6522,7 +6606,7 @@
         "facebook": "https://www.facebook.com/ktcc.hk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-yuenlong",
@@ -6568,7 +6652,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-ym2",
@@ -6613,7 +6697,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-whampoa",
@@ -6661,7 +6745,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-vwalk",
@@ -6706,7 +6790,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-tws",
@@ -6751,7 +6835,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-tsuenwanplaza",
@@ -6796,7 +6880,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-top-mk",
@@ -6841,7 +6925,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-tkoplaza",
@@ -6886,7 +6970,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-thewai",
@@ -6931,7 +7015,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-taipomega",
@@ -6976,7 +7060,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-taikoo",
@@ -7022,7 +7106,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-southside",
@@ -7067,7 +7151,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-siusaiwan",
@@ -7112,7 +7196,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-plazahollywood",
@@ -7157,7 +7241,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-pioneer",
@@ -7202,7 +7286,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-papillons",
@@ -7248,7 +7332,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-olympian",
@@ -7293,7 +7377,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-oceanterminal",
@@ -7338,7 +7422,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-northpoint",
@@ -7383,7 +7467,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-newtownplaza",
@@ -7428,7 +7512,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-moko",
@@ -7473,7 +7557,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-metrotown",
@@ -7518,7 +7602,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-metroplaza",
@@ -7563,7 +7647,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-mcp2",
@@ -7608,7 +7692,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-lokfu",
@@ -7653,7 +7737,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-liberteria",
@@ -7698,7 +7782,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-leiyuemun",
@@ -7743,7 +7827,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-leepalace",
@@ -7788,7 +7872,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-kaitin",
@@ -7833,7 +7917,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-kaitak-sport",
@@ -7878,7 +7962,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-k11musea",
@@ -7923,7 +8007,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-k11artmall",
@@ -7968,7 +8052,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-islandbeverley",
@@ -8013,7 +8097,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-festivalwalk",
@@ -8058,7 +8142,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-eastpoint",
@@ -8103,7 +8187,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-dragoncentre",
@@ -8148,7 +8232,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-citywalk",
@@ -8193,7 +8277,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-citygate",
@@ -8238,7 +8322,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-amoy",
@@ -8283,7 +8367,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-jg-airside",
@@ -8328,7 +8412,7 @@
         "facebook": "https://www.facebook.com/jumpingymusa/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-holiday-farm-sheungshui",
@@ -8368,7 +8452,7 @@
         "facebook": "https://www.facebook.com/holidayfarmhk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-harrys-kitchen",
@@ -8407,7 +8491,7 @@
         "facebook": "https://www.facebook.com/harryskitchenhk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-happy-garden-farm",
@@ -8448,7 +8532,7 @@
         "facebook": "https://www.facebook.com/HappyGardenFarm/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-diy-pottery-kwuntong",
@@ -8488,7 +8572,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-diy-cupnoodles-tst",
@@ -8529,7 +8613,7 @@
         "facebook": "https://www.facebook.com/cupnoodlesmuseumhk/",
         "instagram": "cupnoodlesmuseumhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-d2-place-market",
@@ -8569,7 +8653,7 @@
         "facebook": "https://www.facebook.com/D2Place/",
         "instagram": "d2place"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cube-o-tsuenwan",
@@ -8610,7 +8694,7 @@
         "facebook": "https://www.facebook.com/CubeODiscoveryPark/",
         "instagram": "cubeodiscoverypark"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cook-keewah-wanchai",
@@ -8650,7 +8734,7 @@
         "facebook": "https://www.facebook.com/keewahstudio/",
         "instagram": "keewahstudio"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cook-homebaking-d2",
@@ -8690,7 +8774,7 @@
         "facebook": "https://www.facebook.com/homebakingdayhk/",
         "instagram": "homebakingdayhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cook-byo-cwb",
@@ -8730,7 +8814,7 @@
         "facebook": "https://www.facebook.com/bakeyourownhk/",
         "instagram": "bakeyourownhk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cook-abc-k11",
@@ -8769,7 +8853,7 @@
         "facebook": "https://www.facebook.com/abccooking.hk/",
         "instagram": "abccookingstudio_hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-cityplaza-taikoo",
@@ -8810,7 +8894,7 @@
         "facebook": "https://www.facebook.com/cityplazahk/",
         "instagram": "cityplazahk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-butterfly-valley",
@@ -8851,7 +8935,7 @@
         "facebook": "https://www.facebook.com/butterflyvalleyhk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-bunny-wonderland",
@@ -8892,7 +8976,7 @@
         "facebook": "https://www.facebook.com/bunnywonderlandhk/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-bbq-tailam-yl",
@@ -8932,7 +9016,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-bakebe-hk",
@@ -8972,7 +9056,7 @@
         "facebook": "https://www.facebook.com/bakebehk/",
         "instagram": "bakebe_hk"
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-art-aura-cwb",
@@ -9012,7 +9096,7 @@
         "facebook": null,
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     },
     {
       "id": "eg-448-farm",
@@ -9052,7 +9136,7 @@
         "facebook": "https://www.facebook.com/448farm/",
         "instagram": null
       },
-      "created_at": "2026-12-19"
+      "created_at": "2026-12-20"
     }
   ]
 }
