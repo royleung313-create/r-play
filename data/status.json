@@ -1,12 +1,12 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-20 05:48:12 HKT",
-  "next_run_hkt": "2026-12-21 05:17:00 HKT",
-  "duration_sec": 260.1,
+  "last_run_hkt": "2026-12-21 06:00:11 HKT",
+  "next_run_hkt": "2026-12-22 05:17:00 HKT",
+  "duration_sec": 213.5,
   "dead_links_removed": 22,
-  "expired_removed_backend": 2,
+  "expired_removed_backend": 5,
   "political_blocked": 0,
-  "photos_resolved": 10,
+  "photos_resolved": 8,
   "photos_borrowed": 0,
   "ai_pipeline": {
     "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (openai/gpt-oss-20b)",
@@ -17,7 +17,7 @@
         "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 3491,
+        "latency_ms": 3024,
         "ok_count": 4,
         "error": null
       },
@@ -25,7 +25,7 @@
         "name": "Groq (openai/gpt-oss-20b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 1346,
+        "latency_ms": 2348,
         "ok_count": 4,
         "error": null
       },
@@ -38,18 +38,26 @@
         "error": null
       }
     ],
-    "items_cleaned": 3,
-    "geocoded_ok": 3,
+    "items_cleaned": 5,
+    "geocoded_ok": 7,
     "geocoder": "香港地政總署 ALS API"
   },
   "closure_alerts": [
+    {
+      "venue_id": "eg-bbq-tailam-yl",
+      "venue_name": "元朗大欖燒烤場 TLC BBQ",
+      "reason": "新聞疑似結業報道",
+      "news_title": "結業潮｜大尾篤5萬呎BBQ場結業 吹氣水上樂園成絕響 家長嘆再失親子好去處",
+      "news_url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQN21kbGZrTkxCNTBHSG9vaS1fMWdWVjJHNkZ4cFZOeTdja1Y1LUZjS2NReUFsd0oydDlDcjd0ZGQ0S19mZUM3WFVDSnQzeTNsYjZKOGlKdlFwaEE5YXBqQXZZWkJ0WUJlS1lIYVhXQ21aa0VVMVhZdUhsZlZkS2lBbGJ6MzUzX3M5X2NKeUxvVXhmU3Z4UjIwUkFQblh6SWxkLUp5QkR3Z0VxUHhHaGFlZlhEYjBvQ3lnbldwaVBQLVpDaEp3ajcxalBLZmdIdVBnTlN3NjZTaENyVTVGa0VwODM3UWpMS3lrUFplWG9xcjVzaHQzY0xwS0FHOWdLMlVVcWZwNi1CRE5jWkZrTURFUEFPM0JDekNjZ01TNlJLMVlwSmFkekpFRTU3ZTlpQWNaR2tXQ3JqS1lYeVBQWHlSSXBUSHlfQ2hrbVpodGEzZFJiN1FYdnVhY0s1RDF0MkpwbjBqYnBKbmQwNFRfcU5nRGNiR0w2YmR0TGxXMTZQYm55Smljb0dONDlSV2ZOaWRxbUl0bVVXWTZjd0M2ZnhOMWRfRnpMRnQ4RTNJbG9PYmtxNkhRT05yaWtYNTZKaEhTZ0dkM0loaVdXcXdwT244U1h2M3oxb19zX1YyTV9ieHpTSWs?oc=5",
+      "detected_at": "2026-12-21"
+    },
     {
       "venue_id": "eg-hk-park-playground",
       "venue_name": "香港公園兒童遊樂場",
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-20"
+      "detected_at": "2026-12-21"
     },
     {
       "venue_id": "eg-tsuen-wan-park",
@@ -57,7 +65,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-20"
+      "detected_at": "2026-12-21"
     },
     {
       "venue_id": "eg-ph-chill-kids-club",
@@ -65,15 +73,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-20"
-    },
-    {
-      "venue_id": "eg-ph-100fun-lamtin",
-      "venue_name": "100FUN 樂滿紛 啟田商場",
-      "reason": "新聞疑似結業報道",
-      "news_title": "不敵同場冒險樂園！100FUN樂滿紛宣告全線落幕 藍田店1月結業",
-      "news_url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOR1N0S2ZLVlpVMG05S0phZVhnc2xqbUhIWVBvT2pmWXdnNGJkN19qYWVhRmFTQUU3OS1DY2pjMFRlV0kxTTlJUVV6NjR3M1htdEZDT0J2S3ZnX3RlSk5LQVR1LTU3VjF2U1NXQXV0a0VTckloYWd3eFFlTnhaRWI1T0p3aWNGcHB3a1Z0bjZjX2E2ZVZMTUxodXVzM2ZGV2dTRTFMRU0zRHBrTE9OcUJ5VGZqbXJkMmcxTDRPTUx2TXVmMmx2MmZzODhaS2trb0d6MkY4T2tCWmpMczFlRTJFdngwOEtnSjZwZE8zOXF6Tkp5ODB5MmJ1WEhjdU9aVHBteFJrYURnaUt0Tk84bTVDcnQwMU0tTHNXakRrai1RaUdobmt3MVNzc1k3bTRRMGsxOHJQSDJHVmh1bE1NOWZLSFF0d3o0UnhQd3ZLUnozaWxmM2NjN1FmTC0yVEZYQVZ1ZWJIa29HNHpHQlhrQ3kycldvdnM2bDYzbDczOXFtRzZKZTFrUW5DQkRNakJlNUdIMWZ1RHZB?oc=5",
-      "detected_at": "2026-12-20"
+      "detected_at": "2026-12-21"
     },
     {
       "venue_id": "eg-ph-real-expert-cwb",
@@ -81,7 +81,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "親子遊樂場結業潮？「大樹先生」銅鑼灣店低調離場 餘下1分店傳頂手 上環百田遊園開業2年執笠",
       "news_url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPcGZFbWEwaFl4Y2NFWkpyLWFPMFZLbVJOQnIzTWlDaTBZOW9YbUMyN1ZPTTE1RVVMalNPRmhWcnpZYUdYdWNfSmpPdEhtbV8tajIxRlRQVklwYjVNRXMxYTN0QWlORWl3RlNsaTRQdHN0WUozNDJwaFRTQlQxLXVFWHZkVjBVd29oQ2VnQXZsSVJsT1hzYlFFdHZPbzQ2U2dPX2JSLXRabzcyLTI4aUVvdjVpbC0xSmZPb3ZxRm0xZkw2VnZvWUtPQnJ0UFEweGNIVkFIX085WlhkM0hlV3BOTndaX0ZJR3FES3ZnWHc0OVN3TlBhS0wyakl1Yjd5Y2VaT1FMRnFaOWpvWkNxcGY3YWtpcDhjZTRpeHhDU1RvSjJlRmttNUNpQ0QxdVl0amRCbGxMbDYzZFRRcC1SUnZnM2NFa2MyYktRNW9sZFBSWFUzTkl2UzMyNHdvdnVQV0xmWUJ1MnU0R3BBSXJGX01wN0FUcjhCZXlFSm9fX1lnT28ybFJEeDYweWt4N0RPMDRJTVhWdU9NaVp2X2Q2elhKY0hFTHRZYWVGUEhydHBTcmF4SktCWGxmLXpHRWt4WGdRb2E5c3pUa2cxeGh5UVo2MnNKODNNM2VqU3Z2XzlhcEtjZkpEOUpZNWR2RmJEOVhwY0Rpcy1kSlA5amtzSTQ4ZnFkWHZQRUM0VHIta2xXQVcteVgyVlBlZFpwYUVjRzhCcjA1WA?oc=5",
-      "detected_at": "2026-12-20"
+      "detected_at": "2026-12-21"
     },
     {
       "venue_id": "eg-ph-real-expert-tm",
@@ -89,15 +89,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "親子遊樂場結業潮？「大樹先生」銅鑼灣店低調離場 餘下1分店傳頂手 上環百田遊園開業2年執笠",
       "news_url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPcGZFbWEwaFl4Y2NFWkpyLWFPMFZLbVJOQnIzTWlDaTBZOW9YbUMyN1ZPTTE1RVVMalNPRmhWcnpZYUdYdWNfSmpPdEhtbV8tajIxRlRQVklwYjVNRXMxYTN0QWlORWl3RlNsaTRQdHN0WUozNDJwaFRTQlQxLXVFWHZkVjBVd29oQ2VnQXZsSVJsT1hzYlFFdHZPbzQ2U2dPX2JSLXRabzcyLTI4aUVvdjVpbC0xSmZPb3ZxRm0xZkw2VnZvWUtPQnJ0UFEweGNIVkFIX085WlhkM0hlV3BOTndaX0ZJR3FES3ZnWHc0OVN3TlBhS0wyakl1Yjd5Y2VaT1FMRnFaOWpvWkNxcGY3YWtpcDhjZTRpeHhDU1RvSjJlRmttNUNpQ0QxdVl0amRCbGxMbDYzZFRRcC1SUnZnM2NFa2MyYktRNW9sZFBSWFUzTkl2UzMyNHdvdnVQV0xmWUJ1MnU0R3BBSXJGX01wN0FUcjhCZXlFSm9fX1lnT28ybFJEeDYweWt4N0RPMDRJTVhWdU9NaVp2X2Q2elhKY0hFTHRZYWVGUEhydHBTcmF4SktCWGxmLXpHRWt4WGdRb2E5c3pUa2cxeGh5UVo2MnNKODNNM2VqU3Z2XzlhcEtjZkpEOUpZNWR2RmJEOVhwY0Rpcy1kSlA5amtzSTQ4ZnFkWHZQRUM0VHIta2xXQVcteVgyVlBlZFpwYUVjRzhCcjA1WA?oc=5",
-      "detected_at": "2026-12-20"
-    },
-    {
-      "venue_id": "eg-bbq-tailam-yl",
-      "venue_name": "元朗大欖燒烤場 TLC BBQ",
-      "reason": "新聞疑似結業報道",
-      "news_title": "結業潮｜大尾篤5萬呎BBQ場結業 吹氣水上樂園成絕響 家長嘆再失親子好去處",
-      "news_url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQN21kbGZrTkxCNTBHSG9vaS1fMWdWVjJHNkZ4cFZOeTdja1Y1LUZjS2NReUFsd0oydDlDcjd0ZGQ0S19mZUM3WFVDSnQzeTNsYjZKOGlKdlFwaEE5YXBqQXZZWkJ0WUJlS1lIYVhXQ21aa0VVMVhZdUhsZlZkS2lBbGJ6MzUzX3M5X2NKeUxvVXhmU3Z4UjIwUkFQblh6SWxkLUp5QkR3Z0VxUHhHaGFlZlhEYjBvQ3lnbldwaVBQLVpDaEp3ajcxalBLZmdIdVBnTlN3NjZTaENyVTVGa0VwODM3UWpMS3lrUFplWG9xcjVzaHQzY0xwS0FHOWdLMlVVcWZwNi1CRE5jWkZrTURFUEFPM0JDekNjZ01TNlJLMVlwSmFkekpFRTU3ZTlpQWNaR2tXQ3JqS1lYeVBQWHlSSXBUSHlfQ2hrbVpodGEzZFJiN1FYdnVhY0s1RDF0MkpwbjBqYnBKbmQwNFRfcU5nRGNiR0w2YmR0TGxXMTZQYm55Smljb0dONDlSV2ZOaWRxbUl0bVVXWTZjd0M2ZnhOMWRfRnpMRnQ4RTNJbG9PYmtxNkhRT05yaWtYNTZKaEhTZ0dkM0loaVdXcXdwT244U1h2M3oxb19zX1YyTV9ieHpTSWs?oc=5",
-      "detected_at": "2026-12-20"
+      "detected_at": "2026-12-21"
     }
   ],
   "sources": [
@@ -168,8 +160,8 @@
       "name": "香港親子場地結業監察雷達",
       "type": "免費 Google News 結業掃描",
       "status": "ok",
-      "fetched": 7,
-      "message": "已掃描 20 條結業資訊 · 發現 7 項待確認警示"
+      "fetched": 6,
+      "message": "已掃描 20 條結業資訊 · 發現 6 項待確認警示"
     }
   ]
 }
