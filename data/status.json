@@ -1,31 +1,31 @@
 {
   "system_mode": "PRODUCTION_AUTO_CRAWL",
-  "last_run_hkt": "2026-12-23 05:54:38 HKT",
-  "next_run_hkt": "2026-12-24 05:17:00 HKT",
-  "duration_sec": 367.1,
+  "last_run_hkt": "2026-12-24 09:32:25 HKT",
+  "next_run_hkt": "2026-12-25 05:17:00 HKT",
+  "duration_sec": 231.8,
   "dead_links_removed": 21,
   "expired_removed_backend": 3,
   "political_blocked": 0,
-  "photos_resolved": 4,
+  "photos_resolved": 3,
   "photos_borrowed": 0,
   "ai_pipeline": {
-    "active_provider": "Google AI Studio (gemini-3.6-flash) + Groq (openai/gpt-oss-120b)",
+    "active_provider": "Google AI Studio (gemini-3.5-flash-lite) + Groq (qwen/qwen3.8-27b)",
     "status": "ok",
     "fallback_triggered": false,
     "fallback_chain": [
       {
-        "name": "Google AI Studio (gemini-3.6-flash)",
+        "name": "Google AI Studio (gemini-3.5-flash-lite)",
         "role": "輪替分流 #1",
         "status": "ok",
-        "latency_ms": 20295,
-        "ok_count": 4,
+        "latency_ms": 3048,
+        "ok_count": 3,
         "error": null
       },
       {
-        "name": "Groq (openai/gpt-oss-120b)",
+        "name": "Groq (qwen/qwen3.8-27b)",
         "role": "輪替分流 #2",
         "status": "ok",
-        "latency_ms": 4041,
+        "latency_ms": 2755,
         "ok_count": 3,
         "error": null
       },
@@ -39,7 +39,7 @@
       }
     ],
     "items_cleaned": 1,
-    "geocoded_ok": 3,
+    "geocoded_ok": 1,
     "geocoder": "香港地政總署 ALS API"
   },
   "closure_alerts": [
@@ -49,7 +49,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-tsuen-wan-park",
@@ -57,7 +57,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-ph-chill-kids-club",
@@ -65,7 +65,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜11 SKIES開幕近4年淪死城 2大兒童遊樂場齊離場 Kidzania疑等足2年未開業即結業",
       "news_url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNckhfUWpkdWFjQ19iWnpUM0N2TFFzVXZKRFZLS2VOYW1YTHZhQnR6d2ZscWx5UTRON3JldDJ0RDJQaERnMm9CVGM5OG1Ub3hfQ0FETUFVSnRTUHlCUGQxUjZnb3NkRTd5WVVqU2xOTFRNTG1hTU1LUFZENmprWDhJLVBSVTQ2RWV6LVBVdXZFYlhQdnFqS28yWU9ncXMzZExqUmN5SjlrYnBnMnZ5SDhEem9qNXBYUTlwV0xoWlViUGV6MHRHR3lCZTFHY0pmZXdQYVJvclhGLUVwZjZoVE5Rd0g5U00xeU8tNG10Y2FWS2g3UmVDVDVSczkyYUI4bnFCQS12OU05VTJKQS1jdGQ5bGhPNEdGX3VvUVY0MkQ2bFdsNW9wQS1OTGdWS0p4eWZJQjU1TXBEZ3J1eU9BU0xjN1l2SW5TOUtxSHo1SFNkYWVwN25FSllYU0ZpOF9TT3VuWFl5ZnlYTmVDczQydWU4TXJwVlRsN0dDQnM2R0tTNmRXc0NRN0ZDN2pCR240cElLNElwa2lSZXptVVNYRlRWZnROaXAxZlRqejFJSzlUNTVHRXh2MFJDN1BUMlBtTU5DZnNSUzI5MkxHd1RKLWlnSzVpNG12TnZkYXBJOEdVRnVvdmJlT3Y5VUFsR0JnZw?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-ph-real-expert-cwb",
@@ -73,7 +73,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "親子遊樂場結業潮？「大樹先生」銅鑼灣店低調離場 餘下1分店傳頂手 上環百田遊園開業2年執笠",
       "news_url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPcGZFbWEwaFl4Y2NFWkpyLWFPMFZLbVJOQnIzTWlDaTBZOW9YbUMyN1ZPTTE1RVVMalNPRmhWcnpZYUdYdWNfSmpPdEhtbV8tajIxRlRQVklwYjVNRXMxYTN0QWlORWl3RlNsaTRQdHN0WUozNDJwaFRTQlQxLXVFWHZkVjBVd29oQ2VnQXZsSVJsT1hzYlFFdHZPbzQ2U2dPX2JSLXRabzcyLTI4aUVvdjVpbC0xSmZPb3ZxRm0xZkw2VnZvWUtPQnJ0UFEweGNIVkFIX085WlhkM0hlV3BOTndaX0ZJR3FES3ZnWHc0OVN3TlBhS0wyakl1Yjd5Y2VaT1FMRnFaOWpvWkNxcGY3YWtpcDhjZTRpeHhDU1RvSjJlRmttNUNpQ0QxdVl0amRCbGxMbDYzZFRRcC1SUnZnM2NFa2MyYktRNW9sZFBSWFUzTkl2UzMyNHdvdnVQV0xmWUJ1MnU0R3BBSXJGX01wN0FUcjhCZXlFSm9fX1lnT28ybFJEeDYweWt4N0RPMDRJTVhWdU9NaVp2X2Q2elhKY0hFTHRZYWVGUEhydHBTcmF4SktCWGxmLXpHRWt4WGdRb2E5c3pUa2cxeGh5UVo2MnNKODNNM2VqU3Z2XzlhcEtjZkpEOUpZNWR2RmJEOVhwY0Rpcy1kSlA5amtzSTQ4ZnFkWHZQRUM0VHIta2xXQVcteVgyVlBlZFpwYUVjRzhCcjA1WA?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-ph-real-expert-tm",
@@ -81,7 +81,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "親子遊樂場結業潮？「大樹先生」銅鑼灣店低調離場 餘下1分店傳頂手 上環百田遊園開業2年執笠",
       "news_url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPcGZFbWEwaFl4Y2NFWkpyLWFPMFZLbVJOQnIzTWlDaTBZOW9YbUMyN1ZPTTE1RVVMalNPRmhWcnpZYUdYdWNfSmpPdEhtbV8tajIxRlRQVklwYjVNRXMxYTN0QWlORWl3RlNsaTRQdHN0WUozNDJwaFRTQlQxLXVFWHZkVjBVd29oQ2VnQXZsSVJsT1hzYlFFdHZPbzQ2U2dPX2JSLXRabzcyLTI4aUVvdjVpbC0xSmZPb3ZxRm0xZkw2VnZvWUtPQnJ0UFEweGNIVkFIX085WlhkM0hlV3BOTndaX0ZJR3FES3ZnWHc0OVN3TlBhS0wyakl1Yjd5Y2VaT1FMRnFaOWpvWkNxcGY3YWtpcDhjZTRpeHhDU1RvSjJlRmttNUNpQ0QxdVl0amRCbGxMbDYzZFRRcC1SUnZnM2NFa2MyYktRNW9sZFBSWFUzTkl2UzMyNHdvdnVQV0xmWUJ1MnU0R3BBSXJGX01wN0FUcjhCZXlFSm9fX1lnT28ybFJEeDYweWt4N0RPMDRJTVhWdU9NaVp2X2Q2elhKY0hFTHRZYWVGUEhydHBTcmF4SktCWGxmLXpHRWt4WGdRb2E5c3pUa2cxeGh5UVo2MnNKODNNM2VqU3Z2XzlhcEtjZkpEOUpZNWR2RmJEOVhwY0Rpcy1kSlA5amtzSTQ4ZnFkWHZQRUM0VHIta2xXQVcteVgyVlBlZFpwYUVjRzhCcjA1WA?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-bbq-tailam-yl",
@@ -89,7 +89,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜大尾篤5萬呎BBQ場結業 吹氣水上樂園成絕響 家長嘆再失親子好去處",
       "news_url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQN21kbGZrTkxCNTBHSG9vaS1fMWdWVjJHNkZ4cFZOeTdja1Y1LUZjS2NReUFsd0oydDlDcjd0ZGQ0S19mZUM3WFVDSnQzeTNsYjZKOGlKdlFwaEE5YXBqQXZZWkJ0WUJlS1lIYVhXQ21aa0VVMVhZdUhsZlZkS2lBbGJ6MzUzX3M5X2NKeUxvVXhmU3Z4UjIwUkFQblh6SWxkLUp5QkR3Z0VxUHhHaGFlZlhEYjBvQ3lnbldwaVBQLVpDaEp3ajcxalBLZmdIdVBnTlN3NjZTaENyVTVGa0VwODM3UWpMS3lrUFplWG9xcjVzaHQzY0xwS0FHOWdLMlVVcWZwNi1CRE5jWkZrTURFUEFPM0JDekNjZ01TNlJLMVlwSmFkekpFRTU3ZTlpQWNaR2tXQ3JqS1lYeVBQWHlSSXBUSHlfQ2hrbVpodGEzZFJiN1FYdnVhY0s1RDF0MkpwbjBqYnBKbmQwNFRfcU5nRGNiR0w2YmR0TGxXMTZQYm55Smljb0dONDlSV2ZOaWRxbUl0bVVXWTZjd0M2ZnhOMWRfRnpMRnQ4RTNJbG9PYmtxNkhRT05yaWtYNTZKaEhTZ0dkM0loaVdXcXdwT244U1h2M3oxb19zX1YyTV9ieHpTSWs?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     },
     {
       "venue_id": "eg-ph-100fun-lamtin",
@@ -97,7 +97,7 @@
       "reason": "新聞疑似結業報道",
       "news_title": "結業潮｜100FUN樂滿紛2027年1月全線結業 近萬呎啟田店兩年半退場 拆解三大原因 |香港經濟日報",
       "news_url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNbXRlaXNNS3V1akZ6R3VCaU4zTC1idEtZektCWFVYOTVSU0dxdmtzdEhrM1dYR1BhbmtnbjBPbmN4ZlZwTzF5Z182YW1sTFU3dkxDbXdYMXJrMlBzcThmN3pFRHBxNTFMQVpVdVgzWFZDSFZPRXAzeWl3LWl2Z1NEUExiZFZHQ25kNGFPX1hrNWJRUWFEOUdLSVplVXcwbHdzeGQtZXd4RmR2NWcyRTJCQndmaWJSdUNQS2kzQW9TSjhNazdVWk9FSWhrTE41Y1NCbUxCRXpJSnFySFdYeDZ1X0pKNEw0UlNJT0RnbkJlY3hVeFlGOVEwTWxZS0tQTnB2U2tER1J2bkg1SjZxSms5akxnSllDNTZQT245OVYxa21ZZUhNT3VPelROM1pabkJLNktiV0o4NnpnVWtEMkRCeVRDZlBlT080SzlDUWZwTW5XNzRLd1BOYlhieE16X2pVaW5zTFVabDNCQ0cwX09wT3V2d1ZGU1E1ZmFsNVVXUU5Fd0Y4bTQ4NlowLTFHZU9XU0NTTHJZVG5MaFJWV0hCSGVYYWN1ZnF3NDV5LXJRbDR5VVNMcjF1dHhCLXpWMUxSaTFuRlVoVmUwWEU?oc=5",
-      "detected_at": "2026-12-23"
+      "detected_at": "2026-12-24"
     }
   ],
   "sources": [
@@ -112,8 +112,8 @@
       "name": "Sunday Kiss 親子好去處",
       "type": "香港親子網媒分類 RSS",
       "status": "ok",
-      "fetched": 6,
-      "message": "HTTP 200 OK（抓到 6 條候補）"
+      "fetched": 5,
+      "message": "HTTP 200 OK（抓到 5 條候補）"
     },
     {
       "name": "新假期香港好去處",
